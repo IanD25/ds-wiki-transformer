@@ -86,6 +86,8 @@ Claude's standing instructions when working on this platform:
 >   - STAT3's Machta citation.
 > - 7 anchors upgraded, 4 added (Zamir → T1; Prokopenko → IT10/IT05/BR04), 5 calibration rows (labels unchanged).
 > - **Follow-up, same day** `gsw-fisher-glossary-2026-12-14`: the glossary now separates six senses of "Fisher information" (new: the location / fluctuation-density form used by EWS6, Fath's orbit-speed index, and the gap-position matrix, flagged as an internal construction). T1 carries a scope note: its theorem covers none of the objects its wiki applications compute. Scan report: [SEMANTIC_GAP_SCAN_2026_12_14.md](docs/prior_art_reviews/SEMANTIC_GAP_SCAN_2026_12_14.md); gaps G3–G6 not yet gated.
+> - **RGG d + 1 gated** ([report](docs/prior_art_reviews/RGG_PLUS_ONE_GATES_2026_12_14.md)): FOLD (`known-estimator-artefact`, the class of harmonic/repeated eigendirections); mechanism unidentified.
+> - **Peach fold-in** `gsw-peach-fold-in-2026-12-14`: **NET1** (Peach, Arnaudon & Barahona 2022) is a published, validated, diffusion-based realisation of Ax2's D_eff intuition. Ax2 is bannered: its novelty lies only in choosing a Fisher rank, which has not held up. [Reading note](docs/prior_art_reviews/PEACH_2022_READING_NOTE_2026_12_14.md).
 >
 > The latest per-pass hand-over notes are these reports; no newer `SESSION_HANDOVER` file exists.
 
@@ -182,15 +184,15 @@ Claude's standing instructions when working on this platform:
 Before any new experimental or conjecture work: read Transtrum-Machta-Sethna 2015, Quinn et al. 2022, Janke-Johnston-Kenna 2004, Prokopenko-Lizier 2011 (prior-art reading list in M0).
 
 **Wiki scale (2026-10-19):**
-- **366 entries** = 322 content entries + **44 glossary entries** (21 disambiguation pages, 23 defined terms; 3 Fisher senses added 2026-12-14).
+- **367 entries** = 323 content entries (NET1 added 2026-12-14) + **44 glossary entries** (21 disambiguation pages, 23 defined terms; 3 Fisher senses added 2026-12-14).
   - The 322 content entries: 257 reference_law, 18 method, 15 law, 9 instantiation, 8 open question, 5 constraint, 3 axiom, 3 parameter, 3 theorem, 1 mechanism.
   - The reference_law count includes recent fold-ins: on 2026-10-18, 12 prior-art entries, 10 early-warning-signal entries (EWS1–EWS10) and 13 QR-004 thermodynamic-limits entries (NE07–NE10, BIO17–BIO25); on 2026-10-19, 6 QR-005 gravity-test entries (GT12–GT17) and 3 QR-010 machine-learning entries (ML1, ML2, ML5; the wiki's first ML generalisation entries).
-- **1,004 links** (2026-12-14), **1,302 property rows**, **2,320 ChromaDB chunks**
+- **1,009 links** (2026-12-14), **1,302 property rows**, **2,320 ChromaDB chunks**
 - **23 conjectures (P1–P23)**, **12 gates (G1–G12)**
 - **587 tests** — all pass (2026-10-19, run after the QR-010 fold-in commit `4f4d436`)
 
 **Provenance (2026-10-19):**
-- **1,075 external anchors over 322 entities** (2026-12-14; was 1,070 over 320 on 2026-10-19), plus **47 internal constructions**
+- **1,080 external anchors over 326 entities** (2026-12-14; was 1,070 over 320 on 2026-10-19), plus **48 internal constructions**
 - Every non-glossary entry has an anchor or an internal-construction flag (the last orphan, GT05, was anchored 2026-10-18). The 21 glossary disambiguation pages have neither, by design.
 - History: 42% provenance on 2026-04-18; full non-glossary coverage from commit `89a989d` (2026-04-20).
 
