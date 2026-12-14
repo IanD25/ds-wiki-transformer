@@ -119,3 +119,9 @@ Run `run_confirmatory --only S1,S2,S3,SM --variants window0.5`, commit `2b977f0`
 3. The S3 Fisher-index lead-time lead: Speculative. Parked unless the owner wants a prior-art check and a pre-registered follow-up on fresh seeds.
 4. ~~§6.5 gap~~ — labelled **"NO in all decidable regimes"** (owner, 2026-10-19; protocol §11 D3).
 5. QR-008 stage 2 receives the type-by-indicator table: for every regime tested, the best warning indicator is a non-information one.
+
+---
+
+> **VERIFICATION-PASS NOTE 2026-12-14 (`gsw-verification-pass-2026-12-14`).** Corrections from full texts obtained 2026-12-14; report `docs/prior_art_reviews/WIKI_VERIFICATION_PASS_2026_12_14.md`. Text above unchanged.
+
+- 'The Fisher index tracks variance' overstates. In S2 (α-stable noise) the Fisher index's AUC is 0.791 against variance 0.674 (results.json), and A5 itself says the estimator 'is not an estimator of 1/σ²'. Read it as 'tracks dispersion (near-ties with variance in S1 and S3; not in S2)'. **The verdict is unchanged:** MAD (0.890) beat it in S2, so no information indicator won.

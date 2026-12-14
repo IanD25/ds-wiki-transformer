@@ -166,3 +166,9 @@ The name "phase coherence" is now wrong under the resolved definition and should
 The earlier version of this document listed three blockers: an endpoint **decision**, a λ **definition** blocked on it, and Q4 as a **specification**. It leaned toward [2/3, 3/4] and put "decide the endpoints" second in the suggested order.
 
 That framing treated the endpoints as something to choose. The two-process derivation shows they are something to *derive*, once the processes are identified. The blocker was never a decision — it was a missing mechanism, and the mechanism turned out to be addition.
+
+---
+
+> **VERIFICATION-PASS NOTE 2026-12-14 (`gsw-verification-pass-2026-12-14`).** Corrections from full texts obtained 2026-12-14; report `docs/prior_art_reviews/WIKI_VERIFICATION_PASS_2026_12_14.md`. Text above unchanged.
+
+- Kolokotrones 2010 read in full. Its pulsatile-to-smooth variants (FH, PT) are offered 'in principle'; FH fits about as poorly as WBE. PT is not an additive two-process decomposition, and WBE's implicit sum gives *concave* curvature, so 'sums ⇒ convex' holds only if B is the sum. Griebeler's R² charge does not match how Kolokotrones selected the model; check Griebeler.

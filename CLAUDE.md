@@ -73,6 +73,20 @@ Claude's standing instructions when working on this platform:
 > - **Podcast:** the Season 3 working files live in the podcast folder (`Season 3/`); start with `Season 3/RH_S3_Status.md`.
 >   - Episode 1 is "Too Clever by Half" (built on QR-009); Episode 2 is planned on QR-010.
 >
+> **2026-12-14, verification pass** `gsw-verification-pass-2026-12-14` ([report](docs/prior_art_reviews/WIKI_VERIFICATION_PASS_2026_12_14.md)): owner-approved; corrections, anchor upgrades and new anchors only; no label changes.
+> - Eleven sources the wiki had read only as abstracts, or not at all, were obtained in full (Rutgers–Camden). The PDFs are kept outside the repo.
+> - Fixed:
+>   - X1's curvature prediction had the wrong sign;
+>   - P7's unbannered stale text;
+>   - EWS2's Dai experiment (fixed replicates, not a drift);
+>   - R-tipping overstated as "CSD fails" (Ashwin leaves it open);
+>   - Fath 2003 is a different object from the Karunanithi index EWS6 uses;
+>   - M0's Prokopenko attributions are not in the paper;
+>   - the 2D Potts magnetisation jump is Baxter 1982, not Wu;
+>   - STAT3's Machta citation.
+> - 7 anchors upgraded, 4 added (Zamir → T1; Prokopenko → IT10/IT05/BR04), 5 calibration rows (labels unchanged).
+> - **Follow-up, same day** `gsw-fisher-glossary-2026-12-14`: the glossary now separates six senses of "Fisher information" (new: the location / fluctuation-density form used by EWS6, Fath's orbit-speed index, and the gap-position matrix, flagged as an internal construction). T1 carries a scope note: its theorem covers none of the objects its wiki applications compute. Scan report: [SEMANTIC_GAP_SCAN_2026_12_14.md](docs/prior_art_reviews/SEMANTIC_GAP_SCAN_2026_12_14.md); gaps G3–G6 not yet gated.
+>
 > The latest per-pass hand-over notes are these reports; no newer `SESSION_HANDOVER` file exists.
 
 **Mission state:** M0 audit complete (2026-04-08). **M1 compiled 2026-10-18** — [`docs/M1_MILESTONE_COMPILATION.md`](docs/M1_MILESTONE_COMPILATION.md). Nothing has been promoted since M0. Every pass since (2026-10-18/19) made corrections, fold-ins, retirements and falsifications only.
@@ -113,12 +127,12 @@ Claude's standing instructions when working on this platform:
     - **QR-005b is open in the literature; Gate 2 DROP in-house** (`undecidable-with-obtainable-data`). **Parked 2026-10-19 (owner)**; resume conditions are in the log.
     - **Plávala 2026** (*PRD* 113:085004) argues that an indirect single-mass test is possible now, under stated assumptions. So "7.5–10 orders" applies to the direct experiment only. GT12 now records this route (note and anchor, `gsw-qr005-gates-2026-10-19`).
 - **Early-warning signals (QR-006 / QR-006b)** — answered 2026-10-19 by a pre-registered benchmark ([results](docs/experiments/QR006B_CONFIRMATORY_RESULTS_2026_10_19.md)):
-  - **NO in all decidable regimes (Supported).** No information indicator (lagged MI, transfer entropy, permutation and sample entropy, Fisher index, RPDE) beat the best non-information indicator by ΔAUC ≥ 0.05 in multiplicative noise, α-stable noise, flickering, or the multivariate network. The near-ties are near-copies: the Fisher index tracks variance, and MI tracks autocorrelation.
+  - **NO in all decidable regimes (Supported).** No information indicator (lagged MI, transfer entropy, permutation and sample entropy, Fisher index, RPDE) beat the best non-information indicator by ΔAUC ≥ 0.05 in multiplicative noise, α-stable noise, flickering, or the multivariate network. The near-ties are near-copies: the Fisher index tracks dispersion (near-ties with variance in S1/S3, but it beat variance under α-stable noise, while MAD beat it; corrected 2026-12-14), and MI tracks autocorrelation.
   - **Two strata gave no decision.** S4 (noise-induced tipping) is undetectable by any indicator. S5 (rate-induced) is inconclusive, with every indicator near chance.
   - **Window-0.5 sensitivity (done 2026-10-19):** with doubled windows the information indicators did not improve in S1, S2, S3 or SM (most fell), so the NO is not a data-length effect.
   - **Lead-time scores are unreliable in ramped strata** (causal-detrending artefact, found in the post-hoc audit). One Speculative lead remains: the Fisher index's online detection under flickering.
   - **For QR-008 (exploratory, not pre-registered):** the best *classical* indicator varies by regime. AC1 wins under multiplicative noise, MAD under α-stable noise, variance under flickering.
-- **Glossary** — 41 entries; lint punch list 611 flags across 122 entries; `[[g:slug]]` markup not yet applied.
+- **Glossary** — 44 entries (3 Fisher-information senses added 2026-12-14, `gsw-fisher-glossary-2026-12-14`); lint punch list 611 flags across 122 entries; `[[g:slug]]` markup not yet applied.
 
 **Open items:**
 1. *Relatively Human* podcast — **direction changed 2026-10-19 (owner).**
@@ -168,15 +182,15 @@ Claude's standing instructions when working on this platform:
 Before any new experimental or conjecture work: read Transtrum-Machta-Sethna 2015, Quinn et al. 2022, Janke-Johnston-Kenna 2004, Prokopenko-Lizier 2011 (prior-art reading list in M0).
 
 **Wiki scale (2026-10-19):**
-- **363 entries** = 322 content entries + **41 glossary entries** (21 disambiguation pages, 20 defined terms).
+- **366 entries** = 322 content entries + **44 glossary entries** (21 disambiguation pages, 23 defined terms; 3 Fisher senses added 2026-12-14).
   - The 322 content entries: 257 reference_law, 18 method, 15 law, 9 instantiation, 8 open question, 5 constraint, 3 axiom, 3 parameter, 3 theorem, 1 mechanism.
   - The reference_law count includes recent fold-ins: on 2026-10-18, 12 prior-art entries, 10 early-warning-signal entries (EWS1–EWS10) and 13 QR-004 thermodynamic-limits entries (NE07–NE10, BIO17–BIO25); on 2026-10-19, 6 QR-005 gravity-test entries (GT12–GT17) and 3 QR-010 machine-learning entries (ML1, ML2, ML5; the wiki's first ML generalisation entries).
-- **994 links**, **1,302 property rows**, **2,320 ChromaDB chunks**
+- **1,004 links** (2026-12-14), **1,302 property rows**, **2,320 ChromaDB chunks**
 - **23 conjectures (P1–P23)**, **12 gates (G1–G12)**
 - **587 tests** — all pass (2026-10-19, run after the QR-010 fold-in commit `4f4d436`)
 
 **Provenance (2026-10-19):**
-- **1,070 external anchors over 320 entities**, plus **47 internal constructions**
+- **1,075 external anchors over 322 entities** (2026-12-14; was 1,070 over 320 on 2026-10-19), plus **47 internal constructions**
 - Every non-glossary entry has an anchor or an internal-construction flag (the last orphan, GT05, was anchored 2026-10-18). The 21 glossary disambiguation pages have neither, by design.
 - History: 42% provenance on 2026-04-18; full non-glossary coverage from commit `89a989d` (2026-04-20).
 

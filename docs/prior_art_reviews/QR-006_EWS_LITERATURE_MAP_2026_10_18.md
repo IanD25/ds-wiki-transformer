@@ -169,3 +169,11 @@ Weinans et al. state the no-winner finding directly: "there is not one method ou
 | Fath et al. 2003 *JTB* 222:517; Karunanithi 2008; Mayer 2006; Dakos 2012 *PLoS ONE*; Dakos & Soler-Toscano 2017; Ditlevsen & Johnsen 2010; Lenton 2011; Scheffer 2012; Kritzman 2011; Brock & Carpenter 2006 | **Bibliographic or secondary only; not read** |
 
 Local PDF copies were kept in the research session scratchpad only (not in the repo).
+
+---
+
+> **VERIFICATION-PASS NOTE 2026-12-14 (`gsw-verification-pass-2026-12-14`).** Corrections from full texts obtained 2026-12-14; report `docs/prior_art_reviews/WIKI_VERIFICATION_PASS_2026_12_14.md`. Text above unchanged.
+
+- Lines ~102 and ~109 ('CSD fails … through noise- or rate-induced tipping … nucleation'; 'blind to N- and R-tipping'): wrong for R-tipping. R-tipping is deterministic and needs no fold or metastability, and Ashwin et al. 2012 leave its predictability open (some cases 'may be expected to be predictable'). Nucleation applies to N-tipping only.
+- §A, Fisher Information index 'proposed as early or better warning': Fath 2003 proposes a detector *during* transients, not a leading indicator. The early-warning use comes from later work by the same group.
+- Mormann 2005 is mixed, not negative. It is negative on nonlinear superiority, but concludes 'statistically significant evidence for the existence of a preictal state', and an information-type measure (surrogate-corrected Lempel–Ziv) was among the best univariate measures.

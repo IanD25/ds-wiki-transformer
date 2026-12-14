@@ -258,3 +258,9 @@ Proposed text edits (same approval): CLAUDE.md status and conjecture summary; a 
 - **`fisher_diagnostics` EPS guard.** The 10⁻¹⁰ cut perturbs spectra at large α (§2.2). It is harmless here, but it is a known numerical artefact for any large-α use of the tool.
 - **STAT3** "FDS SV2/SV1" diagnostic (row 99, item 5): likely the same gap-ratio family as Phases C/D, so possibly the same energy reduction. Untested.
 - After this, no CCA item is labelled Supported. CCA-1b-magnitude, CCA-1c and CCA-2 would all be Retired; CCA-1 and CCA-1b-scaling Falsified.
+
+---
+
+> **VERIFICATION-PASS NOTE 2026-12-14 (`gsw-verification-pass-2026-12-14`).** Corrections from full texts obtained 2026-12-14; report `docs/prior_art_reviews/WIKI_VERIFICATION_PASS_2026_12_14.md`. Text above unchanged.
+
+- Limitation item 4 ('venues not checked') is closed for Baxter 1973a: J. Phys. C 6, L445 (doi 10.1088/0022-3719/6/23/005; Crossref-checked; confirmed by Wu 1982's reference list). First-order for q > 4 in 2D and the latent heat are confirmed in Wu 1982 §V.B.

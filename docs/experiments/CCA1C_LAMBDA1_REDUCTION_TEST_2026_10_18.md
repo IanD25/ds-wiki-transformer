@@ -156,3 +156,11 @@ Nothing remains that is distinctive to CCA. Under the owner's Folded-vs-Falsifie
 
 - `CCA_brown_mechanism_question` (Speculative, 2026-04-08) asks whether pure two-point CCA can reproduce GTE's discrimination. This result answers its d_eff half: it does, through the order parameter, which any order-parameter measure does. Its row is not updated here (owner's call).
 - STAT3 label review, given the withdrawn Phase E strengthening.
+
+---
+
+> **VERIFICATION-PASS NOTE 2026-12-14 (`gsw-verification-pass-2026-12-14`).** Corrections from full texts obtained 2026-12-14; report `docs/prior_art_reviews/WIKI_VERIFICATION_PASS_2026_12_14.md`. Text above unchanged.
+
+- §1.2/§3.2 'discontinuous order parameter (Wu 1982)': Wu derives the 2D *energy* discontinuity (latent heat, §V.B, Eq. 5.15). The order-parameter jump appears in Wu only in mean field (p. 239). The 2D magnetisation jump is Baxter 1982, J. Phys. A 15:3329, doi 10.1088/0305-4470/15/10/035.
+- A precise anchor for identity I2: Wu Eq. (1.14), p. 237. The long-range two-point function → (q−1)(m₀/q)², which is (q−1)m₀² in the code's χ convention.
+- Limitation: the latent heat vanishes with an essential singularity as q → 4⁺, so at L ≤ 32 the q = 5 'discontinuity' is plausibly finite-size rounding. Read 'discontinuity resolved' as q = 7 and 10 only. The reduction (I1, I2) is unaffected.

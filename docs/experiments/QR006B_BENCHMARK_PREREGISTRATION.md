@@ -493,3 +493,11 @@ The pilot ran on 2026-10-18 (code at commit `e42b6c5`; report `docs/experiments/
 - primary analysis + C0g (everything the decision rules use): **≈ 32 CPU-hours, ≈ 3.5 hours wall-clock**; half of it is Lever 20D;
 - the §5.7 sensitivity analyses add ≈ 130 CPU-hours (window 0.5 ≈ 2× primary; Gaussian and no detrending ≈ 0.5× each, offline only; buffer 50 ≈ 1×; observation noise on C0 and S2; Null-B on ramped families);
 - **total ≈ 160 CPU-hours, ≈ 18 hours wall-clock.** The §8 figure (90–100) covered less than the full sensitivity set. `run_confirmatory.py --variants primary,C0g` runs the decisive part alone; the sensitivities can follow.
+
+---
+
+> **VERIFICATION-PASS NOTE 2026-12-14 (`gsw-verification-pass-2026-12-14`).** Corrections from full texts obtained 2026-12-14; report `docs/prior_art_reviews/WIKI_VERIFICATION_PASS_2026_12_14.md`. Text above unchanged.
+
+- §2.2 / amendment A11 ('not in Ashwin et al. 2012'): partly wrong. The S5(a) vector field is Ashwin's Eq. (3.1) with μ = 1, and r_c = μ comes from Eq. (3.3); only the tanh ramp and r_c = 2 come from Ritchie & Sieber.
+- Provenance: §2.2/§10 say Ashwin was 'not read in full', A11 says 'full text read', and anchor 941 said abstract plus front matter. Ashwin was read in full on 2026-12-14.
+- S4 = N-tipping and S5 = noise-assisted R-tipping are confirmed against Ashwin's definitions. Results are unaffected.

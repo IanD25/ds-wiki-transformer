@@ -167,3 +167,9 @@ The map file was not edited. It is the agent's record and carries its own proven
   - My first draft used link tiers 2.5 and 3, outside the wiki's {1, 1.5, 2}; normalised to 2.
   - My first draft had an EWS2 → X5 `tests` link that overstated the connection. Removed.
   - `data/chroma_db/chroma.sqlite3` showed as modified before the sync, most likely from the baseline test run; the sync then rewrote it.
+
+---
+
+> **VERIFICATION-PASS NOTE 2026-12-14 (`gsw-verification-pass-2026-12-14`).** Corrections from full texts obtained 2026-12-14; report `docs/prior_art_reviews/WIKI_VERIFICATION_PASS_2026_12_14.md`. Text above unchanged.
+
+- §4 item 4 and the drafting note (line ~166): 'Allee effect', 'cooperative growth' and 'diluted' are in Dai et al.'s body text (pp. 1175–1176). They were correct and can be restored. Dai's design is stationary replicates at fixed dilution factors, not a slow approach (EWS2 bannered).

@@ -251,3 +251,9 @@ A secondary search summary says decorrelation time separated the periods, and th
 - **Re-open the verdict if either is read later.** If Dakos & Soler-Toscano 2017 contains a matched-false-alarm comparison against AR1 and variance, the overlapping strata are recorded as replications (`found-under-other-vocabulary`), not new answers.
 
 **Tag:** the verdict is a process record, not a scientific claim. Nothing is promoted.
+
+---
+
+> **VERIFICATION-PASS NOTE 2026-12-14 (`gsw-verification-pass-2026-12-14`).** Corrections from full texts obtained 2026-12-14; report `docs/prior_art_reviews/WIKI_VERIFICATION_PASS_2026_12_14.md`. Text above unchanged.
+
+- §8.3: Dakos & Soler-Toscano 2017 read in full. It is *not* the study: a quasi-static sweep with one realization, no AC1/variance comparison, no null and no ROC; the trend reverses under a different binarization. Mormann 2005: mixed, not negative (see the QR-006 map note).

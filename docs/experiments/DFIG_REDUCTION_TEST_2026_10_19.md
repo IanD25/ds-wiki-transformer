@@ -276,3 +276,9 @@ audit_ref `gsw-dfig-reduction-2026-10-19`, append-only, one row each:
 3. New pattern tag **`local-geometry-coincidence`** accepted (P6).
 
 Resulting counts (`claim_status_latest`, 47 claims): **25 Speculative · 4 Supported · 7 Established · 7 Falsified · 4 Retired**.
+
+---
+
+> **VERIFICATION-PASS NOTE 2026-12-14 (`gsw-verification-pass-2026-12-14`).** Corrections from full texts obtained 2026-12-14; report `docs/prior_art_reviews/WIKI_VERIFICATION_PASS_2026_12_14.md`. Text above unchanged.
+
+- (D3) The statement of Zamir 1998 is confirmed against the full text (Eqs. 6–7, Lemma 3): close the 'to verify' flag. Rank non-increase follows in one line from the Loewner inequality; Zamir does not state it. A second reason the theorem is not engaged: the Phase 1 matrix is an uncentred finite-difference matrix, not the score covariance Zamir treats.

@@ -927,6 +927,8 @@ In priority order:
 
 This is the M0 audit's sixth and (hopefully) final iteration. Further sharpening requires the q=2,5,7,10 experiment with both observables, which is owner-action experimental work.
 
+---
 
+> **VERIFICATION-PASS NOTE 2026-12-14 (`gsw-verification-pass-2026-12-14`).** Corrections from full texts obtained 2026-12-14; report `docs/prior_art_reviews/WIKI_VERIFICATION_PASS_2026_12_14.md`. Text above unchanged.
 
-
+- Lines ~25, ~37 and ~62 credit Prokopenko et al. 2011 with first-order vs continuous FIM discrimination, scalar-curvature divergence and consistency with P8's 'SV degeneracy swap'. **None is in the paper** (read in full 2026-12-14). It says Fisher terms 'cannot be defined' at first-order transitions, computes no curvature, and has nothing on spectra or rank. Its four authors are Prokopenko, Lizier, Obst & Wang.
