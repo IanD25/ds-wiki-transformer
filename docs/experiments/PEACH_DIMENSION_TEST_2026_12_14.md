@@ -72,6 +72,63 @@ No early peaks were missed. The measure reads **low at these sizes and rises wit
 - **"d + 1" on an RGG:** the +1 is a property of the graph as a diffusive space. This is surprising; it reopens the item, prior-art gate first.
 - **Kagome FAIL:** the diffusion measure also sees local geometry at these sizes. This is a caution on using it as a dimension at N ≈ 5000.
 
-## 4. Results
+## 4. Results (added after running; §1–§3 unchanged from commit `9bb8d6c`, tag `peach-dim-prereg-frozen`)
 
-*(Not yet run. Filled in only after this protocol is committed.)*
+**Run:** `python3 scripts/peach_dimension_2026_12_14.py test`. Outputs in `data/reports/peach_dimension_2026_12/` (`test_results.json`, `test_log.txt`). No early peaks were missed in any object.
+
+### 4.1 Pre-registered verdicts
+
+| Object | Statistic | Calibration, matched N | Calibration, matched hop diameter | Verdict | Prediction |
+|---|---|---|---|---|---|
+| **RGG d = 2** (N = 5000, diameter ≈ 31) | R = 2.067 (seeds 2.029, 2.119, 2.052) | T₂(71²) = 1.820, T₃(17³) = 2.416; midpoint 2.118 → **d** | T₂(30²) = 1.766, T₃(20³) = 2.449; midpoint 2.107 → **d** | **d** | Correct |
+| **RGG d = 3** (N = 5000, diameter 13) | R = 2.476 (seeds 2.476, 2.476, 2.476) | T₃(17³) = 2.416, T₄(8⁴) = 2.794; midpoint 2.605 → **d** | T₃(8³) = 2.197, T₄(6⁴) = 2.625; midpoint 2.411 → **d + 1** | **INCONCLUSIVE** | Wrong as stated, in the failure mode named as likeliest |
+| **Kagome** (N = 4800) | K = 1.788 | square torus 69²: S = 1.819; triangular 69²: 1.854 | — | **PASS** (\|K − S\| = 0.030 ≤ 0.10) | Correct |
+
+**Gasket (descriptive):**
+
+| Level | N | max 𝔇 (raw) | scaled by 2/T₂(N) |
+|---|---|---|---|
+| 5 | 366 | 1.318 | 1.532 |
+| 6 | 1095 | 1.342 | 1.514 |
+| 7 | 3282 | 1.346 | 1.489 |
+
+Reference values: spectral dimension d_s = 1.365, Hausdorff dimension d_H = 1.585.
+- **First half of prediction 3 correct:** the raw values are below d_H.
+- **Second half wrong:** the scaled values are nearer d_H than d_s at every level (level 7: 0.096 from d_H, 0.124 from d_s), though they fall with size.
+- The raw values sit within 0.02–0.05 of d_s and rise slowly. Given the uncontrolled size bias, no conclusion is drawn.
+
+### 4.2 Deviation found after running (reported, verdicts unchanged)
+
+**What differed.** In the authors' code, `compute_global_dimension` takes a plain mean over sources. So 𝔇(τ) is undefined until **every** source has a peaked node. The frozen script used `nanmean`, which averages only over the sources that have a value. The pre-registered "conventions copied from DynGDim" claim was therefore inaccurate on this point.
+
+**Recomputed with the strict convention** (`scripts/peach_dimension_strict_mean.py` → `strict_mean.json`):
+- **RGG d = 2:** 1.948, 1.952, 1.962, giving **R = 1.954**. That reads **d** under both matchings, with margins of 0.15 instead of 0.04–0.05.
+- **RGG d = 3, kagome and gasket:** unchanged. Their maxima lie at scales where every source is already defined.
+
+**So the deviation only affected the 2D RGG, and in the direction against the prediction.** The loose mean was inflated by an early transient (§4.3).
+
+### 4.3 Post-hoc diagnostics (not pre-registered; no verdict rests on them)
+
+`scripts/peach_dimension_posthoc_curves.py` → `posthoc_curves.json`.
+
+**2D RGG.**
+- The loose maximum (2.03 for seed 0) occurs at τ ≈ 0.0036, where only 14 of 50 sources have any peaked node (median 0 nodes per source). It is a small-sample transient.
+- Once every source contributes, the curve sits at **1.93–1.95 for τ from 0.03 to 1**. That is closer to 2 than the 2D torus of matched size (1.82), plausibly because a graph with mean degree ≈ 14 discretises the plane more finely (Speculative).
+
+**3D RGG.**
+- The curve has the shape of the 3D torus of matched N, slightly higher: 2.40 vs 2.25 at τ = 0.3, and 2.48 vs 2.41 at τ = 1.
+- It lies well above the 3D torus of matched diameter (8³: 2.18 at τ = 1) and below both 4D tori (6⁴: 2.61; 8⁴: 2.78).
+- **The two matchings disagree because they disagree about what "the same size" means.** The RGG packs 5000 nodes into 13 hops; a 3D torus with 13 hops has 512 nodes. This test cannot say which matching is the fair one. Choosing now would mean picking the rule after seeing the answer.
+
+## 5. Reading
+
+1. **2D: Peach's measure reads the random geometric graph as two-dimensional,** where the Phase 1 gap rank read three. In 2D the "+1" is a property of the Phase 1 construction, not of the graph. (Supported: one measure, three seeds, one size; robust to the averaging deviation.)
+2. **3D: undecided.** The RGG reads like a 3D torus of the same node count, but like something between 3D and 4D against a torus of the same hop width. A follow-up would need a matching justified independently of this result, for example a size series on the RGG itself to see where max 𝔇 converges. That is the owner's call; it is not urgent.
+3. **Kagome: no 60° artefact.** The diffusion dimension of the kagome lattice matches the square and triangular lattices (1.79 vs 1.82 and 1.85). The kagome PR of 1.61 that falsified P6 is specific to the Phase 1 construction.
+4. **Gasket: unresolved.** The diffusion measure reads about 1.35 at these sizes, near the spectral dimension, but the size correction pre-registered here points towards d_H instead. The point for the owner's intuition stands as theory only: a heat-kernel-peak dimension converges to d_s on fractals (peak height ∝ t̂^(−d_s/2)). Whether this implementation is close to its asymptote is not settled.
+
+**Labels:** none changed and none proposed.
+- The RGG "+1" FOLD stands. Its 2D half is now shown to be specific to the Phase 1 construction; its 3D half is inconclusive under the pre-registered rule.
+- P6 stays Falsified, with its kagome counter-test corroborated by an independent measure.
+
+**Calibration of my predictions:** 2 of 3 decisive predictions correct (RGG 2D, kagome). The third failed as INCONCLUSIVE, the mode named in advance as likeliest. The descriptive gasket prediction was half wrong.
