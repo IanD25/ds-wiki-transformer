@@ -92,6 +92,7 @@ Claude's standing instructions when working on this platform:
 > - **BIO26** (von Bertalanffy growth balance) and **BIO27** (Charnov marginal value theorem) folded in (`gsw-growth-balance-mvt-2026-12-14`). These are the established homes of the owner's 'oyster index' (gain vs cost sets surface-to-volume). Key distinction: the *difference* of the surface and volume terms sets size; their *sum* gives a convex metabolic curve; a *minimum* gives a concave one.
 > - **DEB check** ([note](docs/prior_art_reviews/DEB_CHECK_2026_12_14.md), `gsw-deb-check-2026-12-14`): DEB was already in the wiki as BIO15; added BIO15 → BIO26 (`generalizes`) and a caveat that DEB's own interspecific result (Maino 2014) bends the other way (concave), so the convex sum is Ballesteros's fit, not DEB's.
 > - **Peach dimension test** ([report](docs/experiments/PEACH_DIMENSION_TEST_2026_12_14.md), pre-registered, tag `peach-dim-prereg-frozen`): Peach's diffusion dimension reads 2D RGGs as d (the Phase 1 '+1' is construction-specific in 2D); 3D INCONCLUSIVE; kagome PASS (no 60° artefact). No labels changed.
+> - **Spectral dimension entry** `gsw-spectral-dimension-2026-12-15` (2026-12-15): **STAT7** (Alexander & Orbach 1982; Rammal & Toulouse 1983), the wiki's first reference entry for dimension measured from inside by diffusion; links to BR05, NET1 and Ax2, 4 medium anchors (Crossref-checked, not read in full). The owner's D_eff intuition is this, not a Fisher rank ([map](docs/prior_art_reviews/INSIDE_DIMENSION_MAP_2026_12_14.md), [primer](docs/primers/SPECTRAL_DIMENSION_PRIMER_2026_12_14.md)). No labels changed.
 >
 > The latest per-pass hand-over notes are these reports; no newer `SESSION_HANDOVER` file exists.
 
@@ -188,15 +189,15 @@ Claude's standing instructions when working on this platform:
 Before any new experimental or conjecture work: read Transtrum-Machta-Sethna 2015, Quinn et al. 2022, Janke-Johnston-Kenna 2004, Prokopenko-Lizier 2011 (prior-art reading list in M0).
 
 **Wiki scale (2026-10-19):**
-- **369 entries** = 325 content entries (NET1, BIO26, BIO27 added 2026-12-14) + **44 glossary entries** (21 disambiguation pages, 23 defined terms; 3 Fisher senses added 2026-12-14).
+- **370 entries** = 326 content entries (NET1, BIO26, BIO27 added 2026-12-14; STAT7 2026-12-15) + **44 glossary entries** (21 disambiguation pages, 23 defined terms; 3 Fisher senses added 2026-12-14).
   - The 322 content entries: 257 reference_law, 18 method, 15 law, 9 instantiation, 8 open question, 5 constraint, 3 axiom, 3 parameter, 3 theorem, 1 mechanism.
   - The reference_law count includes recent fold-ins: on 2026-10-18, 12 prior-art entries, 10 early-warning-signal entries (EWS1–EWS10) and 13 QR-004 thermodynamic-limits entries (NE07–NE10, BIO17–BIO25); on 2026-10-19, 6 QR-005 gravity-test entries (GT12–GT17) and 3 QR-010 machine-learning entries (ML1, ML2, ML5; the wiki's first ML generalisation entries).
-- **1,014 links** (2026-12-14), **1,302 property rows**, **2,320 ChromaDB chunks**
+- **1,018 links** (2026-12-15), **1,318 property rows**, **2,356 ChromaDB chunks**
 - **23 conjectures (P1–P23)**, **12 gates (G1–G12)**
 - **587 tests** — all pass (2026-10-19, run after the QR-010 fold-in commit `4f4d436`)
 
 **Provenance (2026-10-19):**
-- **1,089 external anchors over 328 entities** (2026-12-14; was 1,070 over 320 on 2026-10-19), plus **48 internal constructions**
+- **1,093 external anchors over 329 entities** (2026-12-15; was 1,070 over 320 on 2026-10-19), plus **48 internal constructions**
 - Every non-glossary entry has an anchor or an internal-construction flag (the last orphan, GT05, was anchored 2026-10-18). The 21 glossary disambiguation pages have neither, by design.
 - History: 42% provenance on 2026-04-18; full non-glossary coverage from commit `89a989d` (2026-04-20).
 
