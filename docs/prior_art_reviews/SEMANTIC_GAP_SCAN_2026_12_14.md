@@ -74,7 +74,7 @@
   - 10 'disambiguates from' links and 3 anchors.
 - All 587 tests pass.
 - G3–G6 are open and ungated.
-- **Update 2026-12-15:** G3 gated 2026-12-14 (FOLD; see its report). G5 gated 2026-12-15: **FOLD** (`G5_LZ_COMPLEXITY_GATES_2026_12_15.md`). G4 and G6 remain ungated.
+- **Update 2026-12-15:** G3 gated 2026-12-14 (FOLD; see its report). G5 gated 2026-12-15: **FOLD** (`G5_LZ_COMPLEXITY_GATES_2026_12_15.md`). G6 gated 2026-12-15 with QR-008: **FOLD** (`QR-008_GATES_2026_12_15.md`; the co-moving-frame indicator is Ritchie, Kachhara & Ashwin 2026's geometric R-tipping indicator). G4 remains ungated.
 
 ## 4. Recommended order
 

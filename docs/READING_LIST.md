@@ -50,6 +50,13 @@ Added after the 2026-12-15 frontier scan (`docs/prior_art_reviews/GRAVITY_FRONTI
 | C3 | L. von Bertalanffy, "Quantitative laws in metabolism and growth", *Q. Rev. Biol.* **32**, 217–231 (1957) | 10.1086/401873 | library | The surface-minus-volume growth balance as he wrote it | BIO26 |
 | C4 | E. L. Charnov, "Optimal foraging, the marginal value theorem", *Theor. Pop. Biol.* **9**, 129–136 (1976) | 10.1016/0040-5809(76)90040-x | library | The theorem as first stated | BIO27 |
 
+## D. Early warning (EWS3, EWS9; QR-008)
+
+| # | Citation | DOI / arXiv | Access | What to check | Wiki entry |
+|---|---|---|---|---|---|
+| D1 | P. D. L. Ritchie, S. Kachhara & P. Ashwin, "Evaluating the skill of a geometric early warning for tipping in a rapidly forced nonlinear system", *J. Phys. Complexity* **7**, 035015 (2026); arXiv:2605.16128 | 10.1088/2632-072X/aea2ff | free (open access) | How the R-tipping threshold is approximated, how much forcing knowledge it needs, and what "compares favourably" means in numbers | EWS3 |
+| D2 | P. A. Sanders, C. Kuehn, B. Hilder & R. Bastiaansen, "Early warning of critical transitions: distinguishing supercritical and subcritical bifurcations from noisy observations", arXiv:2610.38866 (2026) | arXiv:2610.38866 | free (arXiv) | Classification accuracy against observation length, and where the noise-induced-tipping risk cuts in; watch for publication | EWS9 |
+
 ## Notes
 
 - Section A was checked at the abstract level on 2026-12-15. Items A3 and A4 were seen only as titles and metadata.
