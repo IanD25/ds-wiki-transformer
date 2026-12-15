@@ -338,6 +338,7 @@
     - Plávala's indirect single-mass test (*PRD* 113:085004) being done, and its inference accepted or rebutted in print;
     - publication or rebuttal of Fabiano et al. 2026;
     - a peer-reviewed resolution of Aziz & Howl 2025.
+  - **Resume check 2026-12-15 ([frontier scan](prior_art_reviews/GRAVITY_FRONTIER_SCAN_2026_12_15.md)): none met; stays parked.** Closest is the last: three peer-reviewed rebuttals of Aziz & Howl and no reply, but no closed exchange. Fabiano et al. is still a preprint, now joined by a second group's preprint (Braccini et al. 2026). GT12, GT14, GT15 and GT17 updated with dated notes (`gsw-gravity-frontier-2026-12-15`); new reading in [READING_LIST.md](READING_LIST.md) §A.
   - **Possible Mode A follow-up, if wanted:** check which classical models in the wiki (GT13–GT16) break both of Plávala's assumptions. Run the prior-art gate first.
   - **As worded the question is ill-posed.** "Quantum vs thermodynamic" is a false choice, and the wording itself shows the `emergent-read-as-classical` pattern. Re-scoped to **QR-005b**: *does gravity entangle two masses, or, equivalently within stated model classes, is it quieter than the noise any non-entangling gravity must add?*
   - **Gate 1:**

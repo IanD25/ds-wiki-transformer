@@ -93,6 +93,9 @@ Claude's standing instructions when working on this platform:
 > - **DEB check** ([note](docs/prior_art_reviews/DEB_CHECK_2026_12_14.md), `gsw-deb-check-2026-12-14`): DEB was already in the wiki as BIO15; added BIO15 → BIO26 (`generalizes`) and a caveat that DEB's own interspecific result (Maino 2014) bends the other way (concave), so the convex sum is Ballesteros's fit, not DEB's.
 > - **Peach dimension test** ([report](docs/experiments/PEACH_DIMENSION_TEST_2026_12_14.md), pre-registered, tag `peach-dim-prereg-frozen`): Peach's diffusion dimension reads 2D RGGs as d (the Phase 1 '+1' is construction-specific in 2D); 3D INCONCLUSIVE; kagome PASS (no 60° artefact). No labels changed.
 > - **Spectral dimension entry** `gsw-spectral-dimension-2026-12-15` (2026-12-15): **STAT7** (Alexander & Orbach 1982; Rammal & Toulouse 1983), the wiki's first reference entry for dimension measured from inside by diffusion; links to BR05, NET1 and Ax2, 4 medium anchors (Crossref-checked, not read in full). The owner's D_eff intuition is this, not a Fisher rank ([map](docs/prior_art_reviews/INSIDE_DIMENSION_MAP_2026_12_14.md), [primer](docs/primers/SPECTRAL_DIMENSION_PRIMER_2026_12_14.md)). No labels changed.
+> - **G5 gates** (2026-12-15, [report](docs/prior_art_reviews/G5_LZ_COMPLEXITY_GATES_2026_12_15.md)): Lempel–Ziv complexity as an early-warning indicator → FOLD (scale-blind; a rank-AC1 proxy under critical slowing down).
+> - **Gravity frontier scan** `gsw-gravity-frontier-2026-12-15` (2026-12-15, [report](docs/prior_art_reviews/GRAVITY_FRONTIER_SCAN_2026_12_15.md)): none of QR-005b's five resume conditions is met; it stays parked. Dated notes on GT12 (7.6 mg smallest measured source mass, so ~9 orders; three peer-reviewed rebuttals of Aziz & Howl, no reply; Plávala correction unread), GT14 (covariant theory published in *PRX*; Oppenheim's "~5 orders open" is a different parameterisation from Janse's), GT15 (R₀ convention; coloured noise unbounded), GT17 (second noise-floor group, both preprints); 12 anchors, abstract level. No labels changed.
+> - **Reading list** started: [`docs/READING_LIST.md`](docs/READING_LIST.md), the wiki papers read only as abstracts (gravity, spectral dimension, growth and metabolism), all citations checked.
 >
 > The latest per-pass hand-over notes are these reports; no newer `SESSION_HANDOVER` file exists.
 
@@ -197,7 +200,7 @@ Before any new experimental or conjecture work: read Transtrum-Machta-Sethna 201
 - **587 tests** — all pass (2026-10-19, run after the QR-010 fold-in commit `4f4d436`)
 
 **Provenance (2026-10-19):**
-- **1,093 external anchors over 329 entities** (2026-12-15; was 1,070 over 320 on 2026-10-19), plus **48 internal constructions**
+- **1,105 external anchors over 329 entities** (2026-12-15; was 1,070 over 320 on 2026-10-19), plus **48 internal constructions**
 - Every non-glossary entry has an anchor or an internal-construction flag (the last orphan, GT05, was anchored 2026-10-18). The 21 glossary disambiguation pages have neither, by design.
 - History: 42% provenance on 2026-04-18; full non-glossary coverage from commit `89a989d` (2026-04-20).
 
