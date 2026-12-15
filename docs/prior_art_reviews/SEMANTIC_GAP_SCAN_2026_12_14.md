@@ -74,6 +74,7 @@
   - 10 'disambiguates from' links and 3 anchors.
 - All 587 tests pass.
 - G3–G6 are open and ungated.
+- **Update 2026-12-15:** G3 gated 2026-12-14 (FOLD; see its report). G5 gated 2026-12-15: **FOLD** (`G5_LZ_COMPLEXITY_GATES_2026_12_15.md`). G4 and G6 remain ungated.
 
 ## 4. Recommended order
 
