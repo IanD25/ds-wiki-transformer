@@ -437,6 +437,7 @@ Each entry: number, date, what changed, why, whether made before or after openin
   - *Known limits.* About 8 independent anoxia events. Paleoclimate windows are as short as 24 points (19 at the 80% cut), so sample entropy and KSG mutual information may be undefined there; undefined values count as ties (A20).
   - *Predictions* (frozen with this entry; drafted in the plan before Step 0 ran): Step 0 passes, 85% (it passed); no information indicator flagged, 85%; against Bury's nulls only, at least one information indicator beats AC1 and variance by ≥ 0.05 in 2 of 3 records, 30% (if so, the IAAFT null is predicted to remove it); thermoacoustic is the record where the information indicators do least badly, 50%.
   - *Affects:* stratum E only.
+  - *Implementation note (2026-12-15, after the freeze tag, before any E indicator was computed).* The Kramers–Moyal baselines (B10–B12) bin a window's points into 20 bins and divide by zero when a window has fewer than 21 points, which never happened in the simulated strata. In E it happens only for the shortest paleoclimate series (98 points) at the 80% cut (19-point windows), and its nulls. There B10–B12 are treated as undefined (NaN, so ties under A20) by a guard in `stratum_e/run_e.py`; the frozen estimator is not edited.
 
 ## 12. Amendments (2026-10-18, pipeline build; before any pilot or confirmatory result)
 
