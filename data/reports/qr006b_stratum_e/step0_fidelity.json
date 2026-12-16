@@ -1,0 +1,125 @@
+{
+  "anoxia": {
+    "auc": {
+      "late": {
+        "Variance": {
+          "ours": 0.8992899408284024,
+          "published": 0.8992899408284024,
+          "diff": 0.0
+        },
+        "Lag-1 AC": {
+          "ours": 0.5936538461538462,
+          "published": 0.5936538461538462,
+          "diff": 0.0
+        }
+      },
+      "early": {
+        "Variance": {
+          "ours": 0.796336,
+          "published": 0.7963360000000002,
+          "diff": -1.1102230246251565e-16
+        },
+        "Lag-1 AC": {
+          "ours": 0.450768,
+          "published": 0.450768,
+          "diff": 0.0
+        }
+      }
+    },
+    "loader_max_abs_diff": 0.0,
+    "ktau_regenerated_vs_shipped": {
+      "forced": {
+        "ktau_variance": 0.0,
+        "ktau_ac": 0.0
+      },
+      "null": {
+        "ktau_variance": 0.0,
+        "ktau_ac": 0.0
+      }
+    }
+  },
+  "paleoclimate": {
+    "auc": {
+      "late": {
+        "Variance": {
+          "ours": 0.5879285714285715,
+          "published": 0.5879285714285714,
+          "diff": 1.1102230246251565e-16
+        },
+        "Lag-1 AC": {
+          "ours": 0.7492142857142857,
+          "published": 0.7492142857142856,
+          "diff": 1.1102230246251565e-16
+        }
+      },
+      "early": {
+        "Variance": {
+          "ours": 0.6362551020408164,
+          "published": 0.6362551020408163,
+          "diff": 1.1102230246251565e-16
+        },
+        "Lag-1 AC": {
+          "ours": 0.6747244897959184,
+          "published": 0.6747244897959184,
+          "diff": 0.0
+        }
+      }
+    },
+    "loader_max_abs_diff": 5.684341886080802e-14,
+    "ktau_regenerated_vs_shipped": {
+      "forced": {
+        "ktau_variance": 0.0,
+        "ktau_ac": 0.0
+      },
+      "null": {
+        "ktau_variance": 0.0,
+        "ktau_ac": 0.0
+      }
+    }
+  },
+  "thermoacoustic": {
+    "auc": {
+      "late": {
+        "Variance": {
+          "ours": 0.9327105263157894,
+          "published": 0.9327105263157892,
+          "diff": 2.220446049250313e-16
+        },
+        "Lag-1 AC": {
+          "ours": 0.9522631578947368,
+          "published": 0.9522631578947368,
+          "diff": 0.0
+        }
+      },
+      "early": {
+        "Variance": {
+          "ours": 0.8089736842105263,
+          "published": 0.8089736842105263,
+          "diff": 0.0
+        },
+        "Lag-1 AC": {
+          "ours": 0.8488947368421053,
+          "published": 0.8488947368421054,
+          "diff": -1.1102230246251565e-16
+        }
+      }
+    },
+    "loader_max_abs_diff": 0.0,
+    "ktau_regenerated_vs_shipped": {
+      "forced": {
+        "ktau_variance": 0.0,
+        "ktau_ac": 0.0
+      },
+      "null": {
+        "ktau_variance": 0.0,
+        "ktau_ac": 0.0
+      }
+    }
+  },
+  "_verdict": {
+    "worst_auc_diff": 2.220446049250313e-16,
+    "auc_pass": true,
+    "loader_pass": true,
+    "PASS": true
+  }
+}
