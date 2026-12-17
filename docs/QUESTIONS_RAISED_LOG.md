@@ -442,3 +442,7 @@
   - The planned home counterexample search is therefore done. Residue: the current-based bound (Santolin & Falasco 2025; Kolchinsky 2026) is open beyond weak noise, but seven groups published on it in 2026; DROP in-house, watch item.
   - Applied 2026-12-16 (owner): a dated note and 4 anchors on NE10 (`gsw-obs-gates-2026-12-16`).
   - Report: `prior_art_reviews/OBS_COHERENCE_COST_GATES_2026_12_16.md`.
+- **2026-12-16** — How the lifetime of spiral-wave chaos diverges near the single-spiral threshold gated, not logged as a QR. Source: candidate #5 of the owner's private scoping report (2026-12-16). **FOLD (mechanism) / DROP in-house (divergence law).**
+  - Mulimani & Rappel 2025 (PRE 112:034203, read in full): one model (Fenton–Karma), one size; mean termination time rises ~1,000-fold between τ_w⁻ = 150 and 200 ms; they could not compute past 200 of the 330 ms threshold. They attribute the rise to fewer low-tip-number states, which is the Vidmar–Rappel 2019 birth–death framework (`answered`).
+  - The divergence law, its size scaling and model dependence are open but compute-bound (`undecidable-with-obtainable-data`). Watch item: the Rappel group's planned multi-model extension.
+  - Report: `prior_art_reviews/SPIRAL_CHAOS_LIFETIME_GATES_2026_12_16.md`.
