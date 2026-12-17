@@ -1,0 +1,4 @@
+{"gammas": ["0.1", "1.8"], "sizes_log2": [12, 13, 14, 15, 16, 17, 18], "n_max_log2": 18,
+ "W_max": 32, "m": 32, "workers": {"default": 8},
+ "c4": {"gammas": ["0.1"], "sizes_log2": [12, 13, 14, 15, 16], "m": 128, "fraction": 0.25},
+ "out": "data/reports/lqg_dimension_2026_12/pilot_e2e"}

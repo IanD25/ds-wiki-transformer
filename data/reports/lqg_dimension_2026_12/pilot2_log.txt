@@ -1,0 +1,14 @@
+stack_edges: OK (50 random sequences vs brute force)
+cell minimum law: OK (m = 1, 8, 32 vs reflection principle)
+exactness gamma=0.1: OK (86 radii matched the 2x larger window)
+exactness gamma=1.8: OK (102 radii matched the 2x larger window)
+cyclic visibility: OK (40 random cycles vs brute force)
+bridge minimum law: OK (m = 1, 8 vs exp(-2y^2))
+0.1 n=2^20 {'workers': 8, 'windows': 16, 'wall_s': 48.65241312980652, 'windows_per_hour': 1183.9083879831608, 'mean_window_s': 23.548589661717415, 'ecc_median': 675}
+1.8 n=2^20 {'workers': 8, 'windows': 16, 'wall_s': 43.59312200546265, 'windows_per_hour': 1321.3093568472145, 'mean_window_s': 20.951877266168594, 'ecc_median': 143}
+0.1 n=2^22 {'workers': 8, 'windows': 8, 'wall_s': 95.11056900024414, 'windows_per_hour': 302.80546423737695, 'mean_window_s': 93.04660752415657, 'ecc_median': 1549}
+1.8 n=2^22 {'workers': 8, 'windows': 8, 'wall_s': 83.04477071762085, 'windows_per_hour': 346.8008852469391, 'mean_window_s': 81.04666617512703, 'ecc_median': 184}
+0.1 n=2^24 {'workers': 5, 'windows': 5, 'wall_s': 249.15818166732788, 'windows_per_hour': 72.2432628121894, 'mean_window_s': 246.19269814491273, 'ecc_median': 2130}
+1.8 n=2^24 {'workers': 5, 'windows': 5, 'wall_s': 234.05631279945374, 'windows_per_hour': 76.90456960852376, 'mean_window_s': 232.28023285865783, 'ecc_median': 264}
+
+[exited with code 0]

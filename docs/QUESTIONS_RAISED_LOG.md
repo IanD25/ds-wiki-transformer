@@ -430,3 +430,10 @@
   - In-house closed form: for the average of n independent AR(1) parts, Ψ = −½ln(1−a²) + (n/2)ln(1−a²/n) > 0 for n ≥ 2, tending to a function of the autocorrelation a alone.
   - Residue: surrogate-subtracted Ψ for boids and fish schools; optional, not started.
   - Report: `prior_art_reviews/PSI_EMERGENCE_AUDIT_GATES_2026_12_16.md`.
+- **2026-12-16** — The dimension of 2D random-surface quantum gravity (d_γ) at small γ gated, not logged as a QR. Source: candidate #3 of the owner's private scoping report (2026-12-16). **PROCEED (RE-SCOPED)**.
+  - Open in the literature: no formula for γ ≠ √(8/3); Ding–Gwynne's 2 + γ²/2 + γ/√6 is a guess fitted to bounds.
+  - At γ < 1 the two numerical studies deviate from it in opposite directions: Barkley & Budd 2019 below; Budd & Castro 2022 about 2σ above at γ = 3/8–5/8 (correlated points).
+  - The 4 Dec 2026 bounds (arXiv:2612.08222) are non-explicit and give no numbers to check against.
+  - Re-scoped project: calibrated ball-growth measurement on whole-plane mated-CRT maps, at sizes beyond Budd & Castro. A pre-registration is to be frozen before any code.
+  - Report: `prior_art_reviews/LQG_DIMENSION_GATES_2026_12_16.md`.
+  - **Parked 2026-12-16 (same day)** after the pre-freeze power check: σ_total = 0.062 at a practice γ, against a pre-set limit of 0.03 (`undecidable-with-obtainable-data`). Never frozen; no test γ run. Draft: `experiments/LQG_DIMENSION_TEST_2026_12_16.md` §5.
