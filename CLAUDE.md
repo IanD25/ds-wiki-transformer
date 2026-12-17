@@ -97,6 +97,11 @@ Claude's standing instructions when working on this platform:
 > - **Gravity frontier scan** `gsw-gravity-frontier-2026-12-15` (2026-12-15, [report](docs/prior_art_reviews/GRAVITY_FRONTIER_SCAN_2026_12_15.md)): none of QR-005b's five resume conditions is met; it stays parked. Dated notes on GT12 (7.6 mg smallest measured source mass, so ~9 orders; three peer-reviewed rebuttals of Aziz & Howl, no reply; Plávala correction unread), GT14 (covariant theory published in *PRX*; Oppenheim's "~5 orders open" is a different parameterisation from Janse's), GT15 (R₀ convention; coloured noise unbounded), GT17 (second noise-floor group, both preprints); 12 anchors, abstract level. No labels changed.
 > - **QR-008 gated** (2026-12-15, [report](docs/prior_art_reviews/QR-008_GATES_2026_12_15.md), G6 folded in): FOLD. Bifurcation type is prior art (EWS9 and successors); the mechanism (B / N / R) is `ill-posed`, since the literature predicts tipping probability instead; G6's co-moving-frame indicator is Ritchie, Kachhara & Ashwin 2026. Dated notes on EWS9 and EWS3 plus 7 anchors, abstract level (`gsw-qr008-gates-2026-12-15`). No labels changed.
 > - **QR-006b stratum E** (2026-12-15, [results](docs/experiments/QR006B_STRATUM_E_RESULTS_2026_12_15.md), design frozen as D4, tag `qr006b-stratumE-frozen`): on Bury et al. 2021's three real records, no information indicator beat AC1 and variance by 0.05 in any record, under Bury's nulls or IAAFT surrogates. Consistent with QR-006b's NO; descriptive only, no labels changed.
+> - **Home-computation shortlist gated** (2026-12-16; candidates from the owner's private scoping report):
+>   - inside-dimension benchmark → FOLD ([report](docs/prior_art_reviews/INSIDE_DIMENSION_BENCHMARK_GATES_2026_12_16.md));
+>   - Ψ emergence audit → FOLD; Ψ > 0 for non-interacting parts, so it largely measures persistence ([report](docs/prior_art_reviews/PSI_EMERGENCE_AUDIT_GATES_2026_12_16.md));
+>   - 2D LQG dimension at small γ → PROCEED, then **parked** at the pre-freeze power check (σ 0.062 against a 0.03 limit; never frozen; [draft](docs/experiments/LQG_DIMENSION_TEST_2026_12_16.md));
+>   - OBS coherence-cost conjecture → FOLD: disproved in its spectral form by Shiraishi 2026 (arXiv:2609.34352). NE10 dated note and 4 anchors (`gsw-obs-gates-2026-12-16`; [report](docs/prior_art_reviews/OBS_COHERENCE_COST_GATES_2026_12_16.md)). No labels changed.
 > - **Reading list** started: [`docs/READING_LIST.md`](docs/READING_LIST.md), the wiki papers read only as abstracts (gravity, spectral dimension, growth and metabolism), all citations checked.
 >
 > The latest per-pass hand-over notes are these reports; no newer `SESSION_HANDOVER` file exists.
@@ -202,7 +207,7 @@ Before any new experimental or conjecture work: read Transtrum-Machta-Sethna 201
 - **587 tests** — all pass (2026-10-19, run after the QR-010 fold-in commit `4f4d436`)
 
 **Provenance (2026-10-19):**
-- **1,112 external anchors over 329 entities** (2026-12-15; was 1,070 over 320 on 2026-10-19), plus **48 internal constructions**
+- **1,116 external anchors over 329 entities** (2026-12-16; was 1,070 over 320 on 2026-10-19), plus **48 internal constructions**
 - Every non-glossary entry has an anchor or an internal-construction flag (the last orphan, GT05, was anchored 2026-10-18). The 21 glossary disambiguation pages have neither, by design.
 - History: 42% provenance on 2026-04-18; full non-glossary coverage from commit `89a989d` (2026-04-20).
 

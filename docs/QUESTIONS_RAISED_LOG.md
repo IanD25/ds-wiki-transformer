@@ -437,3 +437,8 @@
   - Re-scoped project: calibrated ball-growth measurement on whole-plane mated-CRT maps, at sizes beyond Budd & Castro. A pre-registration is to be frozen before any code.
   - Report: `prior_art_reviews/LQG_DIMENSION_GATES_2026_12_16.md`.
   - **Parked 2026-12-16 (same day)** after the pre-freeze power check: σ_total = 0.062 at a practice γ, against a pre-set limit of 0.03 (`undecidable-with-obtainable-data`). Never frozen; no test γ run. Draft: `experiments/LQG_DIMENSION_TEST_2026_12_16.md` §5.
+- **2026-12-16** — A minimum entropy cost per coherent oscillation (the Oberreiter–Seifert–Barato conjecture) gated, not logged as a QR. Source: candidate #4 of the owner's private scoping report (2026-12-16). **FOLD (`answered`).**
+  - Disproved in its spectral form by Shiraishi 2026 (arXiv:2609.34352, preprint, read in full): a rare, strongly driven oscillating layer gives a finite coherent number with vanishing entropy production. A second, 12-state numerical counterexample is on Zenodo (Jason 2026, unreviewed).
+  - The planned home counterexample search is therefore done. Residue: the current-based bound (Santolin & Falasco 2025; Kolchinsky 2026) is open beyond weak noise, but seven groups published on it in 2026; DROP in-house, watch item.
+  - Applied 2026-12-16 (owner): a dated note and 4 anchors on NE10 (`gsw-obs-gates-2026-12-16`).
+  - Report: `prior_art_reviews/OBS_COHERENCE_COST_GATES_2026_12_16.md`.
