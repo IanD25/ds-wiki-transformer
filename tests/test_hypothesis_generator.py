@@ -485,3 +485,43 @@ class TestDataclasses:
         )
         assert len(sp.research_prompts) == 1
         assert sp.has_existing_link is True
+
+
+# ── Glossary "Distinguished From" exclusion (2026-12-18) ───────────────────────
+
+class TestDistinguishedFromExclusion:
+    """Glossary sense pages' Distinguished From chunks must not enter centroids."""
+
+    def test_helper(self):
+        from analysis.hypothesis_generator import _excluded_chunk
+        assert _excluded_chunk("gloss_observer_thermodynamic", "gloss_observer_thermodynamic_Distinguished_From")
+        assert not _excluded_chunk("gloss_observer_thermodynamic", "gloss_observer_thermodynamic_Definition")
+        # Only glossary entries are affected
+        assert not _excluded_chunk("TD3", "TD3_Distinguished_From")
+
+    def test_centroid_ignores_distinguished_from(self, tmp_path):
+        from analysis.hypothesis_generator import HypothesisGenerator
+        src = tmp_path / "src.db"; sqlite3.connect(src).close()
+        hist = tmp_path / "hist.db"
+        conn = sqlite3.connect(hist)
+        conn.executescript("""
+            CREATE TABLE wiki_snapshots (snapshot_id TEXT PRIMARY KEY, created_at TEXT NOT NULL,
+                trigger TEXT NOT NULL, chunk_count INTEGER NOT NULL, notes TEXT);
+            CREATE TABLE chunk_embedding_history (id INTEGER PRIMARY KEY AUTOINCREMENT,
+                snapshot_id TEXT NOT NULL, chunk_id TEXT NOT NULL, entry_id TEXT NOT NULL,
+                content_hash TEXT NOT NULL, embedding BLOB NOT NULL, top5_neighbors TEXT NOT NULL,
+                centroid_distance REAL NOT NULL);
+        """)
+        conn.execute("INSERT INTO wiki_snapshots VALUES ('s1', '2026-12-18T00:00:00+00:00', 'test', 3, NULL)")
+        v_def = np.zeros(8, dtype=np.float32); v_def[0] = 1.0
+        v_df = np.zeros(8, dtype=np.float32); v_df[1] = 1.0
+        for cid, eid, v in (("gloss_x_Definition", "gloss_x", v_def),
+                            ("gloss_x_Distinguished_From", "gloss_x", v_df),
+                            ("E1_Distinguished_From", "E1", v_df)):
+            conn.execute("INSERT INTO chunk_embedding_history (snapshot_id, chunk_id, entry_id, content_hash, "
+                         "embedding, top5_neighbors, centroid_distance) VALUES ('s1', ?, ?, 'h', ?, '[]', 0)",
+                         (cid, eid, v.tobytes()))
+        conn.commit(); conn.close()
+        cents = HypothesisGenerator(src, hist)._load_entry_centroids({"gloss_x", "E1"})
+        assert np.allclose(cents["gloss_x"], v_def)   # Distinguished From left out
+        assert np.allclose(cents["E1"], v_df)         # non-glossary entries unaffected

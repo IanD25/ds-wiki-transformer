@@ -12,6 +12,8 @@ Algorithm
 ---------
 1. Load embeddings from the latest snapshot in wiki_history.db.
 2. Group chunks by entry_id → compute per-entry centroid (L2-normalised mean).
+   Glossary sense pages' "Distinguished From" chunks are left out (see
+   EXCLUDED_GLOSSARY_SECTIONS below).
 3. Load entity metadata (title, type, domain) from ds_wiki.db.
 4. Compute the N×N pairwise cosine similarity matrix across entry centroids.
 5. For each (entity_type_A, entity_type_B) combination compute a baseline
@@ -48,6 +50,26 @@ if str(_SRC) not in sys.path:
     sys.path.insert(0, str(_SRC))
 
 from config import SOURCE_DB, HISTORY_DB  # noqa: E402  (after path bootstrap)
+
+
+# ── Chunks left out of entry centroids ─────────────────────────────────────────
+# Glossary sense pages describe the other senses of the same name, by name, in a
+# "Distinguished From" section. Embedding that section makes the senses look alike,
+# so the generator surfaces them as discoveries. On the analogy benchmark, leaving
+# it out raised shared-maths vs false-friend separation from 0.62 to 0.78 (glossary
+# pairs 0.53 to 0.80), with shared maths vs metaphor unchanged at 0.90, and cut
+# glossary-glossary "surprising pairs" from 30 to 14. See
+# docs/experiments/SENSE_MASKING_RESULTS_2026_12_18.md and
+# data/reports/analogy_benchmark_2026_12/generator_df_exclusion_check.txt. Excluded 2026-12-18.
+GLOSSARY_PREFIX = "gloss_"
+EXCLUDED_GLOSSARY_SECTIONS: Tuple[str, ...] = ("Distinguished_From",)
+
+
+def _excluded_chunk(entry_id: str, chunk_id: str) -> bool:
+    """True for chunks that must not enter an entry's centroid."""
+    if not entry_id.startswith(GLOSSARY_PREFIX):
+        return False
+    return any(chunk_id == f"{entry_id}_{sec}" for sec in EXCLUDED_GLOSSARY_SECTIONS)
 
 
 # ── Data classes ───────────────────────────────────────────────────────────────
@@ -301,6 +323,7 @@ class HypothesisGenerator:
         Load chunk embeddings from wiki_history.db (latest snapshot).
         For each entry_id, average all its chunk embeddings → L2-normalised centroid.
         Only entities in `entry_ids` are considered (skips conj_*, gate_*, bridge).
+        Glossary "Distinguished From" chunks are skipped (_excluded_chunk).
         """
         conn = sqlite3.connect(self.history_db)
         snap_id = self._latest_snapshot_id(conn)
@@ -309,15 +332,15 @@ class HypothesisGenerator:
             raise RuntimeError("No snapshots found in wiki_history.db. Run sync first.")
 
         rows = conn.execute(
-            "SELECT entry_id, embedding FROM chunk_embedding_history WHERE snapshot_id = ?",
+            "SELECT entry_id, chunk_id, embedding FROM chunk_embedding_history WHERE snapshot_id = ?",
             (snap_id,),
         ).fetchall()
         conn.close()
 
         # Accumulate embeddings per entry
         bucket: Dict[str, List[np.ndarray]] = {}
-        for entry_id, blob in rows:
-            if entry_id not in entry_ids:
+        for entry_id, chunk_id, blob in rows:
+            if entry_id not in entry_ids or _excluded_chunk(entry_id, chunk_id):
                 continue
             emb = np.frombuffer(blob, dtype=np.float32).copy()
             bucket.setdefault(entry_id, []).append(emb)

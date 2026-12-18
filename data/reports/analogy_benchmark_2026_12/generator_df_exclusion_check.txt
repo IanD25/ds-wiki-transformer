@@ -1,0 +1,9 @@
+# Effect of excluding glossary 'Distinguished From' chunks from the hypothesis generator (2026-12-18).
+# Exploratory check of an implemented change, not pre-registered. No masking. Benchmark: analogy_benchmark_v1.json.
+# AUC [95% bootstrap range]; T1 SHARED vs MET, T2 SHARED vs FALSE_FRIEND, T3 SHARED vs UNRELATED.
+snapshot snap_20261218_174717; glossary Distinguished From chunks excluded: 23
+before  T1 0.902 [0.834, 0.955]  T2 0.623 [0.492, 0.749]  glossary 0.528 [0.378, 0.683]  content 0.758 [0.607, 0.885]  T3 0.982 [0.965, 0.995]
+after   T1 0.902 [0.834, 0.955]  T2 0.783 [0.671, 0.883]  glossary 0.796 [0.664, 0.904]  content 0.764 [0.615, 0.887]  T3 0.983 [0.966, 0.996]
+(corrected) benchmark pairs whose score changed by > 1e-5: 67/349; all involve a glossary entry: True
+surprising pairs at default thresholds, without exclusion: total 913, glossary-glossary 30
+surprising pairs at default thresholds, with exclusion:    total 886, glossary-glossary 14

@@ -1,0 +1,844 @@
+{
+ "meta": {
+  "prereg_sha256": "d8b6d772e4a9843ec335e9a3733a10a1c9b2e369216ffbacd1fa05c0333bdc04",
+  "population": 239,
+  "pool_pairs": 20803,
+  "top_score_range": [
+   0.8116464614868164,
+   0.8916563987731934
+  ],
+  "control_score_range": [
+   0.5911343693733215,
+   0.7455522418022156
+  ]
+ },
+ "prereg_sha256_now": "d8b6d772e4a9843ec335e9a3733a10a1c9b2e369216ffbacd1fa05c0333bdc04",
+ "codes_TOP": {
+  "REL": 16,
+  "MET": 11,
+  "NONE": 8,
+  "BND": 2,
+  "PAR": 1,
+  "EQ": 1,
+  "FF": 1
+ },
+ "codes_CONTROL": {
+  "NONE": 38,
+  "MET": 2
+ },
+ "P1_shared_maths": {
+  "TOP": 4,
+  "CONTROL": 0,
+  "p": 0.057783988163735,
+  "rule_pass": false
+ },
+ "P2_missing_links": {
+  "TOP": 20,
+  "CONTROL": 0,
+  "p": 3.899128770241874e-08,
+  "rule_pass": true
+ },
+ "P3_not_obvious_both": [],
+ "pairs": [
+  {
+   "group": "CONTROL",
+   "rank": null,
+   "score": 0.7303056716918945,
+   "a": "AM3",
+   "b": "MATH7",
+   "pair_no": 1,
+   "code": "NONE",
+   "reason": "Hamilton's flow and complex exponential share no stated equation or construction"
+  },
+  {
+   "group": "CONTROL",
+   "rank": null,
+   "score": 0.6202025413513184,
+   "a": "BIO17",
+   "b": "CM6",
+   "pair_no": 2,
+   "code": "NONE",
+   "reason": "Kinetic proofreading error bound and rigid-body dynamics are unrelated"
+  },
+  {
+   "group": "CONTROL",
+   "rank": null,
+   "score": 0.6510099172592163,
+   "a": "EM5",
+   "b": "KC9",
+   "pair_no": 3,
+   "code": "NONE",
+   "reason": "Charge continuity and integer combining ratios share nothing beyond conservation vocabulary"
+  },
+  {
+   "group": "CONTROL",
+   "rank": null,
+   "score": 0.7027051448822021,
+   "a": "BIO10",
+   "b": "STAT1",
+   "pair_no": 4,
+   "code": "NONE",
+   "reason": "Feedback-controller ODE and MaxEnt variational inference are unrelated"
+  },
+  {
+   "group": "TOP",
+   "rank": 22,
+   "score": 0.8198255300521851,
+   "a": "KC5",
+   "b": "TD7",
+   "pair_no": 5,
+   "code": "NONE",
+   "reason": "Gibbs-Helmholtz relation and Boltzmann kinetic equation share no form; neither uses the other"
+  },
+  {
+   "group": "TOP",
+   "rank": 21,
+   "score": 0.8201065063476562,
+   "a": "KC5",
+   "b": "TD3",
+   "pair_no": 6,
+   "code": "REL",
+   "reason": "The dG<0 spontaneity criterion is derived from the second law at constant T,P"
+  },
+  {
+   "group": "TOP",
+   "rank": 6,
+   "score": 0.8470034599304199,
+   "a": "GL5",
+   "b": "TD14",
+   "pair_no": 7,
+   "code": "REL",
+   "reason": "van der Waals reduces to the ideal gas law at low density, which contains Avogadro's law"
+  },
+  {
+   "group": "CONTROL",
+   "rank": null,
+   "score": 0.6281638741493225,
+   "a": "BIO21",
+   "b": "GT06",
+   "pair_no": 8,
+   "code": "NONE",
+   "reason": "Sensory adaptation cost and induced gravity are unrelated"
+  },
+  {
+   "group": "CONTROL",
+   "rank": null,
+   "score": 0.6636070013046265,
+   "a": "CS5",
+   "b": "EM12",
+   "pair_no": 9,
+   "code": "NONE",
+   "reason": "Recurrence asymptotics and magnetostatics are unrelated"
+  },
+  {
+   "group": "TOP",
+   "rank": 18,
+   "score": 0.8207455277442932,
+   "a": "BIO19",
+   "b": "NE10",
+   "pair_no": 10,
+   "code": "MET",
+   "reason": "Both are free-energy costs of biochemical function; bound forms differ (kT*I vs coherence ~ dissipation)"
+  },
+  {
+   "group": "CONTROL",
+   "rank": null,
+   "score": 0.691402018070221,
+   "a": "MATH7",
+   "b": "NE03",
+   "pair_no": 11,
+   "code": "NONE",
+   "reason": "Shared exponential symbol only; no shared equation"
+  },
+  {
+   "group": "TOP",
+   "rank": 14,
+   "score": 0.8239201903343201,
+   "a": "KC4",
+   "b": "TD5",
+   "pair_no": 12,
+   "code": "REL",
+   "reason": "Hess's law follows from enthalpy being a state function, i.e. the exact differential of the fundamental relation/first law"
+  },
+  {
+   "group": "TOP",
+   "rank": 28,
+   "score": 0.816940188407898,
+   "a": "GL3",
+   "b": "KC5",
+   "pair_no": 13,
+   "code": "NONE",
+   "reason": "Isobaric V/T law and G/T temperature derivative share no form"
+  },
+  {
+   "group": "TOP",
+   "rank": 34,
+   "score": 0.8127220273017883,
+   "a": "KC3",
+   "b": "TD8",
+   "pair_no": 14,
+   "code": "NONE",
+   "reason": "Transition-state rule and engine efficiency bound are unrelated"
+  },
+  {
+   "group": "CONTROL",
+   "rank": null,
+   "score": 0.6643223762512207,
+   "a": "CHEM3",
+   "b": "FL13",
+   "pair_no": 15,
+   "code": "NONE",
+   "reason": "Electrolysis and inference rules are unrelated"
+  },
+  {
+   "group": "TOP",
+   "rank": 38,
+   "score": 0.8120023608207703,
+   "a": "CHEM3",
+   "b": "EM9",
+   "pair_no": 16,
+   "code": "MET",
+   "reason": "Faraday's law and Ohm's law share only 'a linear law with current'."
+  },
+  {
+   "group": "CONTROL",
+   "rank": null,
+   "score": 0.7266051173210144,
+   "a": "CS10",
+   "b": "CS13",
+   "pair_no": 17,
+   "code": "NONE",
+   "reason": "Optimisation averaging theorem and matrix spectral theorem are unrelated"
+  },
+  {
+   "group": "CONTROL",
+   "rank": null,
+   "score": 0.660447895526886,
+   "a": "AM2",
+   "b": "FL22",
+   "pair_no": 18,
+   "code": "NONE",
+   "reason": "Variational mechanics and non-classical logic are unrelated"
+  },
+  {
+   "group": "CONTROL",
+   "rank": null,
+   "score": 0.629521906375885,
+   "a": "BIO8",
+   "b": "CM6",
+   "pair_no": 19,
+   "code": "NONE",
+   "reason": "Neutral substitution rate and rigid-body dynamics are unrelated"
+  },
+  {
+   "group": "CONTROL",
+   "rank": null,
+   "score": 0.6522083282470703,
+   "a": "BIO16",
+   "b": "ES9",
+   "pair_no": 20,
+   "code": "NONE",
+   "reason": "Fisher information in selection and stratigraphic horizontality are unrelated"
+  },
+  {
+   "group": "TOP",
+   "rank": 4,
+   "score": 0.852932333946228,
+   "a": "HB09",
+   "b": "IT06",
+   "pair_no": 21,
+   "code": "MET",
+   "reason": "Both say total entropy never decreases, but the GSL proofs do not use the trajectory KL identity (the wiki's own 2026-10-19 correction); a shared second-law idea, not a shared bound derivation."
+  },
+  {
+   "group": "CONTROL",
+   "rank": null,
+   "score": 0.6585996150970459,
+   "a": "EM12",
+   "b": "FL18",
+   "pair_no": 22,
+   "code": "NONE",
+   "reason": "Magnetostatics and quantifier rules are unrelated"
+  },
+  {
+   "group": "TOP",
+   "rank": 7,
+   "score": 0.8419371843338013,
+   "a": "B5",
+   "b": "BIO19",
+   "pair_no": 23,
+   "code": "BND",
+   "reason": "Both state a work/free-energy floor of the form kT x information (ln2 per bit vs I in nats)"
+  },
+  {
+   "group": "CONTROL",
+   "rank": null,
+   "score": 0.7011662125587463,
+   "a": "AM4",
+   "b": "FL6",
+   "pair_no": 24,
+   "code": "NONE",
+   "reason": "HJ PDE and truth valuations are unrelated"
+  },
+  {
+   "group": "TOP",
+   "rank": 33,
+   "score": 0.8143070340156555,
+   "a": "KC1",
+   "b": "TD1",
+   "pair_no": 25,
+   "code": "MET",
+   "reason": "Shared word 'equilibrium'; Le Chatelier's response rule and zeroth-law transitivity share no form"
+  },
+  {
+   "group": "CONTROL",
+   "rank": null,
+   "score": 0.6307066082954407,
+   "a": "ML1",
+   "b": "RD2",
+   "pair_no": 26,
+   "code": "NONE",
+   "reason": "Double descent and blackbody radiation are unrelated"
+  },
+  {
+   "group": "CONTROL",
+   "rank": null,
+   "score": 0.6391631960868835,
+   "a": "ES13",
+   "b": "EWS2",
+   "pair_no": 27,
+   "code": "NONE",
+   "reason": "Geological age rule and early-warning experiments are unrelated"
+  },
+  {
+   "group": "CONTROL",
+   "rank": null,
+   "score": 0.7443704009056091,
+   "a": "BIO4",
+   "b": "CM11",
+   "pair_no": 28,
+   "code": "NONE",
+   "reason": "Exponential cell growth and energy conservation are unrelated"
+  },
+  {
+   "group": "TOP",
+   "rank": 37,
+   "score": 0.8124982714653015,
+   "a": "IT04",
+   "b": "NE09",
+   "pair_no": 29,
+   "code": "REL",
+   "reason": "TUR has information-theoretic derivations through Fisher information / Cramer-Rao, and quantum TURs use quantum Fisher information, the Hessian of A's divergence (settler's knowledge, not checked)."
+  },
+  {
+   "group": "CONTROL",
+   "rank": null,
+   "score": 0.7057351469993591,
+   "a": "BIO2",
+   "b": "HB02",
+   "pair_no": 30,
+   "code": "NONE",
+   "reason": "Genotype frequency identity and black-hole entropy are unrelated"
+  },
+  {
+   "group": "CONTROL",
+   "rank": null,
+   "score": 0.6470543742179871,
+   "a": "EM4",
+   "b": "FL15",
+   "pair_no": 31,
+   "code": "NONE",
+   "reason": "Maxwell's equation and PL metatheory are unrelated"
+  },
+  {
+   "group": "TOP",
+   "rank": 15,
+   "score": 0.823861837387085,
+   "a": "GL2",
+   "b": "KC7",
+   "pair_no": 32,
+   "code": "MET",
+   "reason": "Both are ideal-limit pressure laws; PV = const and C = kP share no equation or parent."
+  },
+  {
+   "group": "TOP",
+   "rank": 29,
+   "score": 0.8167469501495361,
+   "a": "FL16",
+   "b": "MATH4",
+   "pair_no": 33,
+   "code": "REL",
+   "reason": "Godel's theorems concern formal systems built on first-order quantificational logic"
+  },
+  {
+   "group": "TOP",
+   "rank": 17,
+   "score": 0.822152853012085,
+   "a": "BIO19",
+   "b": "NE08",
+   "pair_no": 34,
+   "code": "BND",
+   "reason": "Both state a work floor kT x information measure; BIO19's kT*I is a case of the generalised Landauer/Sagawa-Ueda bound"
+  },
+  {
+   "group": "TOP",
+   "rank": 24,
+   "score": 0.8184932470321655,
+   "a": "KC5",
+   "b": "TD13",
+   "pair_no": 35,
+   "code": "NONE",
+   "reason": "Gibbs-Helmholtz and the Carnot definition of temperature share no form or derivation"
+  },
+  {
+   "group": "CONTROL",
+   "rank": null,
+   "score": 0.6981438398361206,
+   "a": "FL5",
+   "b": "KC8",
+   "pair_no": 36,
+   "code": "NONE",
+   "reason": "Propositional logic and definite proportions are unrelated"
+  },
+  {
+   "group": "CONTROL",
+   "rank": null,
+   "score": 0.6873971819877625,
+   "a": "CHEM4",
+   "b": "ES3",
+   "pair_no": 37,
+   "code": "NONE",
+   "reason": "Buffer pH equation and rock resistivity power law are unrelated"
+  },
+  {
+   "group": "TOP",
+   "rank": 35,
+   "score": 0.81269371509552,
+   "a": "GL1",
+   "b": "KC7",
+   "pair_no": 38,
+   "code": "REL",
+   "reason": "Henry's law derivation equates dissolved-solute and ideal-gas chemical potentials (ideal gas phase)"
+  },
+  {
+   "group": "TOP",
+   "rank": 3,
+   "score": 0.8571918606758118,
+   "a": "EWS2",
+   "b": "EWS3",
+   "pair_no": 39,
+   "code": "REL",
+   "reason": "EWS3 delimits when the critical-slowing-down signals tested in EWS2 apply"
+  },
+  {
+   "group": "TOP",
+   "rank": 23,
+   "score": 0.8191269040107727,
+   "a": "KC4",
+   "b": "TD3",
+   "pair_no": 40,
+   "code": "NONE",
+   "reason": "Hess's law rests on the first law, not the second; no shared form"
+  },
+  {
+   "group": "TOP",
+   "rank": 12,
+   "score": 0.8252975344657898,
+   "a": "KC6",
+   "b": "TD14",
+   "pair_no": 41,
+   "code": "MET",
+   "reason": "Both framed as 'deviation from ideality signals intermolecular forces'; different objects and equations"
+  },
+  {
+   "group": "CONTROL",
+   "rank": null,
+   "score": 0.6677982211112976,
+   "a": "BIO17",
+   "b": "FL4",
+   "pair_no": 42,
+   "code": "NONE",
+   "reason": "Kinetic proofreading and logical counterexamples are unrelated"
+  },
+  {
+   "group": "TOP",
+   "rank": 32,
+   "score": 0.8144133687019348,
+   "a": "HB01",
+   "b": "IT04",
+   "pair_no": 43,
+   "code": "REL",
+   "reason": "Casini 2008 derives the Bekenstein bound from positivity of quantum relative entropy"
+  },
+  {
+   "group": "TOP",
+   "rank": 11,
+   "score": 0.826009213924408,
+   "a": "GL3",
+   "b": "KC7",
+   "pair_no": 44,
+   "code": "MET",
+   "reason": "Both are ideal-limit linear laws; no shared equation or parent."
+  },
+  {
+   "group": "CONTROL",
+   "rank": null,
+   "score": 0.6125096678733826,
+   "a": "IT08",
+   "b": "KC2",
+   "pair_no": 45,
+   "code": "NONE",
+   "reason": "Information metric and detailed balance share no form"
+  },
+  {
+   "group": "TOP",
+   "rank": 30,
+   "score": 0.8166071176528931,
+   "a": "IT06",
+   "b": "TD3",
+   "pair_no": 46,
+   "code": "REL",
+   "reason": "IT06 derives the second law (mean entropy production >= 0) from the fluctuation theorem"
+  },
+  {
+   "group": "TOP",
+   "rank": 40,
+   "score": 0.8116464614868164,
+   "a": "GL5",
+   "b": "TD1",
+   "pair_no": 47,
+   "code": "NONE",
+   "reason": "Avogadro's law and zeroth-law transitivity are unrelated"
+  },
+  {
+   "group": "CONTROL",
+   "rank": null,
+   "score": 0.625142514705658,
+   "a": "EM10",
+   "b": "IT09",
+   "pair_no": 48,
+   "code": "NONE",
+   "reason": "Circuit laws and sloppy-model Fisher spectra are unrelated"
+  },
+  {
+   "group": "TOP",
+   "rank": 20,
+   "score": 0.8206658959388733,
+   "a": "DM4",
+   "b": "GL2",
+   "pair_no": 49,
+   "code": "PAR",
+   "reason": "Dalton's partial pressures and Boyle's law are both consequences of PV=nRT"
+  },
+  {
+   "group": "CONTROL",
+   "rank": null,
+   "score": 0.6831464171409607,
+   "a": "D2",
+   "b": "KC4",
+   "pair_no": 50,
+   "code": "NONE",
+   "reason": "Period-doubling constants and enthalpy additivity are unrelated"
+  },
+  {
+   "group": "CONTROL",
+   "rank": null,
+   "score": 0.6685647964477539,
+   "a": "BIO21",
+   "b": "GL2",
+   "pair_no": 51,
+   "code": "NONE",
+   "reason": "Adaptation energetics and Boyle's law are unrelated"
+  },
+  {
+   "group": "CONTROL",
+   "rank": null,
+   "score": 0.5942781567573547,
+   "a": "CS6",
+   "b": "KC7",
+   "pair_no": 52,
+   "code": "NONE",
+   "reason": "Sampling theorem and gas solubility are unrelated"
+  },
+  {
+   "group": "TOP",
+   "rank": 9,
+   "score": 0.8326652646064758,
+   "a": "B5",
+   "b": "NE09",
+   "pair_no": 53,
+   "code": "MET",
+   "reason": "Both thermodynamic cost floors but different forms (kT ln2 vs 2kT/eps^2)"
+  },
+  {
+   "group": "TOP",
+   "rank": 31,
+   "score": 0.8150200247764587,
+   "a": "BR04",
+   "b": "IT03",
+   "pair_no": 54,
+   "code": "EQ",
+   "reason": "Ruppeiner metric (-Hessian of S) equals the Fisher metric, which is the Hessian of KL; same object for Gibbs ensembles"
+  },
+  {
+   "group": "CONTROL",
+   "rank": null,
+   "score": 0.6598373055458069,
+   "a": "BIO4",
+   "b": "GV4",
+   "pair_no": 55,
+   "code": "MET",
+   "reason": "Only the definition of a relative rate (N'/N, a'/a) is shared; the Hubble law itself is linear in distance."
+  },
+  {
+   "group": "TOP",
+   "rank": 16,
+   "score": 0.8225332498550415,
+   "a": "GL2",
+   "b": "KC5",
+   "pair_no": 56,
+   "code": "NONE",
+   "reason": "Boyle's law and Gibbs-Helmholtz share no form"
+  },
+  {
+   "group": "TOP",
+   "rank": 25,
+   "score": 0.8183635473251343,
+   "a": "CHEM1",
+   "b": "CR1",
+   "pair_no": 57,
+   "code": "REL",
+   "reason": "Moseley's law was measured with Bragg X-ray spectroscopy (wavelength via n*lambda=2d sin theta)"
+  },
+  {
+   "group": "TOP",
+   "rank": 26,
+   "score": 0.8178065419197083,
+   "a": "IT02",
+   "b": "QM2",
+   "pair_no": 58,
+   "code": "REL",
+   "reason": "Entropic uncertainty relations restate the uncertainty principle in entropies, including von Neumann conditional entropy with quantum memory (settler's knowledge, not checked)."
+  },
+  {
+   "group": "CONTROL",
+   "rank": null,
+   "score": 0.7438037395477295,
+   "a": "EM13",
+   "b": "IT04",
+   "pair_no": 59,
+   "code": "NONE",
+   "reason": "Wiedemann-Franz ratio and quantum relative entropy are unrelated"
+  },
+  {
+   "group": "CONTROL",
+   "rank": null,
+   "score": 0.5911343693733215,
+   "a": "CS7",
+   "b": "OP4",
+   "pair_no": 60,
+   "code": "NONE",
+   "reason": "Distributed-systems impossibility and optics are unrelated"
+  },
+  {
+   "group": "CONTROL",
+   "rank": null,
+   "score": 0.6931688785552979,
+   "a": "CM7",
+   "b": "IT08",
+   "pair_no": 61,
+   "code": "NONE",
+   "reason": "Buoyancy and information metric are unrelated"
+  },
+  {
+   "group": "TOP",
+   "rank": 13,
+   "score": 0.8240119218826294,
+   "a": "GL3",
+   "b": "KC6",
+   "pair_no": 62,
+   "code": "MET",
+   "reason": "Both are ideal-limit linear laws; no shared equation."
+  },
+  {
+   "group": "TOP",
+   "rank": 36,
+   "score": 0.812589168548584,
+   "a": "BIO19",
+   "b": "NE09",
+   "pair_no": 63,
+   "code": "MET",
+   "reason": "Both are accuracy-dissipation trade-offs, but bound forms differ (kT*I vs 2kT/eps^2)"
+  },
+  {
+   "group": "TOP",
+   "rank": 19,
+   "score": 0.8207113146781921,
+   "a": "CM11",
+   "b": "KC4",
+   "pair_no": 64,
+   "code": "REL",
+   "reason": "Hess's law is a consequence of energy conservation (enthalpy as state function)"
+  },
+  {
+   "group": "TOP",
+   "rank": 1,
+   "score": 0.8916563987731934,
+   "a": "EWS2",
+   "b": "EWS4",
+   "pair_no": 65,
+   "code": "REL",
+   "reason": "EWS4's error-rate analysis applies to the indicators EWS2 tested"
+  },
+  {
+   "group": "CONTROL",
+   "rank": null,
+   "score": 0.6225982308387756,
+   "a": "ES14",
+   "b": "STAT1",
+   "pair_no": 66,
+   "code": "NONE",
+   "reason": "Facies law and MaxEnt are unrelated"
+  },
+  {
+   "group": "CONTROL",
+   "rank": null,
+   "score": 0.7455522418022156,
+   "a": "CS2",
+   "b": "FL5",
+   "pair_no": 67,
+   "code": "MET",
+   "reason": "Shared concept of decidability; neither result uses the other."
+  },
+  {
+   "group": "TOP",
+   "rank": 10,
+   "score": 0.8325612545013428,
+   "a": "EWS4",
+   "b": "EWS7",
+   "pair_no": 68,
+   "code": "REL",
+   "reason": "EWS4 error-rate/ROC limits apply to EWS7's multivariate indicators"
+  },
+  {
+   "group": "TOP",
+   "rank": 39,
+   "score": 0.8119357824325562,
+   "a": "KC5",
+   "b": "TD14",
+   "pair_no": 69,
+   "code": "NONE",
+   "reason": "Gibbs-Helmholtz relation and van der Waals equation of state share no form"
+  },
+  {
+   "group": "CONTROL",
+   "rank": null,
+   "score": 0.6552912592887878,
+   "a": "CS9",
+   "b": "RG01",
+   "pair_no": 70,
+   "code": "NONE",
+   "reason": "Little's law and renormalisation group are unrelated"
+  },
+  {
+   "group": "TOP",
+   "rank": 2,
+   "score": 0.8579128384590149,
+   "a": "EWS2",
+   "b": "EWS7",
+   "pair_no": 71,
+   "code": "REL",
+   "reason": "EWS7 indicators are multivariate implementations of the critical-slowing-down signals EWS2 tests"
+  },
+  {
+   "group": "CONTROL",
+   "rank": null,
+   "score": 0.5926112532615662,
+   "a": "CM5",
+   "b": "FL12",
+   "pair_no": 72,
+   "code": "NONE",
+   "reason": "Orbital scaling and natural deduction are unrelated"
+  },
+  {
+   "group": "CONTROL",
+   "rank": null,
+   "score": 0.7092934250831604,
+   "a": "AM2",
+   "b": "ES5",
+   "pair_no": 73,
+   "code": "NONE",
+   "reason": "Euler-Lagrange equations and empirical seismic velocity law are unrelated"
+  },
+  {
+   "group": "CONTROL",
+   "rank": null,
+   "score": 0.7059627175331116,
+   "a": "EM7",
+   "b": "FL13",
+   "pair_no": 74,
+   "code": "NONE",
+   "reason": "Biot-Savart and inference rules are unrelated"
+  },
+  {
+   "group": "TOP",
+   "rank": 8,
+   "score": 0.8341882228851318,
+   "a": "EWS3",
+   "b": "EWS4",
+   "pair_no": 75,
+   "code": "REL",
+   "reason": "Both are limits of early-warning detection of the same EWS1 indicators (missed vs false alarms)"
+  },
+  {
+   "group": "CONTROL",
+   "rank": null,
+   "score": 0.6931071877479553,
+   "a": "BIO6",
+   "b": "IT03",
+   "pair_no": 76,
+   "code": "NONE",
+   "reason": "Saturating enzyme kinetics and KL divergence are unrelated"
+  },
+  {
+   "group": "CONTROL",
+   "rank": null,
+   "score": 0.7027418613433838,
+   "a": "BIO27",
+   "b": "KC3",
+   "pair_no": 77,
+   "code": "NONE",
+   "reason": "Foraging optimum and transition-state rule are unrelated"
+  },
+  {
+   "group": "CONTROL",
+   "rank": null,
+   "score": 0.703759491443634,
+   "a": "EM8",
+   "b": "INFO4",
+   "pair_no": 78,
+   "code": "NONE",
+   "reason": "Lenz's law and data processing inequality share no form"
+  },
+  {
+   "group": "TOP",
+   "rank": 27,
+   "score": 0.8175962567329407,
+   "a": "CHEM3",
+   "b": "EM3",
+   "pair_no": 79,
+   "code": "FF",
+   "reason": "Same name (Faraday) but electrolysis mass-charge law and electromagnetic induction are different objects"
+  },
+  {
+   "group": "TOP",
+   "rank": 5,
+   "score": 0.8485535979270935,
+   "a": "GL2",
+   "b": "KC6",
+   "pair_no": 80,
+   "code": "MET",
+   "reason": "Both are ideal-limit pressure laws; no shared equation."
+  }
+ ]
+}

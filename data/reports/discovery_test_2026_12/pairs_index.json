@@ -1,0 +1,402 @@
+[
+ {
+  "pair_no": 1,
+  "a": "AM3",
+  "b": "MATH7"
+ },
+ {
+  "pair_no": 2,
+  "a": "BIO17",
+  "b": "CM6"
+ },
+ {
+  "pair_no": 3,
+  "a": "EM5",
+  "b": "KC9"
+ },
+ {
+  "pair_no": 4,
+  "a": "BIO10",
+  "b": "STAT1"
+ },
+ {
+  "pair_no": 5,
+  "a": "KC5",
+  "b": "TD7"
+ },
+ {
+  "pair_no": 6,
+  "a": "KC5",
+  "b": "TD3"
+ },
+ {
+  "pair_no": 7,
+  "a": "GL5",
+  "b": "TD14"
+ },
+ {
+  "pair_no": 8,
+  "a": "BIO21",
+  "b": "GT06"
+ },
+ {
+  "pair_no": 9,
+  "a": "CS5",
+  "b": "EM12"
+ },
+ {
+  "pair_no": 10,
+  "a": "BIO19",
+  "b": "NE10"
+ },
+ {
+  "pair_no": 11,
+  "a": "MATH7",
+  "b": "NE03"
+ },
+ {
+  "pair_no": 12,
+  "a": "KC4",
+  "b": "TD5"
+ },
+ {
+  "pair_no": 13,
+  "a": "GL3",
+  "b": "KC5"
+ },
+ {
+  "pair_no": 14,
+  "a": "KC3",
+  "b": "TD8"
+ },
+ {
+  "pair_no": 15,
+  "a": "CHEM3",
+  "b": "FL13"
+ },
+ {
+  "pair_no": 16,
+  "a": "CHEM3",
+  "b": "EM9"
+ },
+ {
+  "pair_no": 17,
+  "a": "CS10",
+  "b": "CS13"
+ },
+ {
+  "pair_no": 18,
+  "a": "AM2",
+  "b": "FL22"
+ },
+ {
+  "pair_no": 19,
+  "a": "BIO8",
+  "b": "CM6"
+ },
+ {
+  "pair_no": 20,
+  "a": "BIO16",
+  "b": "ES9"
+ },
+ {
+  "pair_no": 21,
+  "a": "HB09",
+  "b": "IT06"
+ },
+ {
+  "pair_no": 22,
+  "a": "EM12",
+  "b": "FL18"
+ },
+ {
+  "pair_no": 23,
+  "a": "B5",
+  "b": "BIO19"
+ },
+ {
+  "pair_no": 24,
+  "a": "AM4",
+  "b": "FL6"
+ },
+ {
+  "pair_no": 25,
+  "a": "KC1",
+  "b": "TD1"
+ },
+ {
+  "pair_no": 26,
+  "a": "ML1",
+  "b": "RD2"
+ },
+ {
+  "pair_no": 27,
+  "a": "ES13",
+  "b": "EWS2"
+ },
+ {
+  "pair_no": 28,
+  "a": "BIO4",
+  "b": "CM11"
+ },
+ {
+  "pair_no": 29,
+  "a": "IT04",
+  "b": "NE09"
+ },
+ {
+  "pair_no": 30,
+  "a": "BIO2",
+  "b": "HB02"
+ },
+ {
+  "pair_no": 31,
+  "a": "EM4",
+  "b": "FL15"
+ },
+ {
+  "pair_no": 32,
+  "a": "GL2",
+  "b": "KC7"
+ },
+ {
+  "pair_no": 33,
+  "a": "FL16",
+  "b": "MATH4"
+ },
+ {
+  "pair_no": 34,
+  "a": "BIO19",
+  "b": "NE08"
+ },
+ {
+  "pair_no": 35,
+  "a": "KC5",
+  "b": "TD13"
+ },
+ {
+  "pair_no": 36,
+  "a": "FL5",
+  "b": "KC8"
+ },
+ {
+  "pair_no": 37,
+  "a": "CHEM4",
+  "b": "ES3"
+ },
+ {
+  "pair_no": 38,
+  "a": "GL1",
+  "b": "KC7"
+ },
+ {
+  "pair_no": 39,
+  "a": "EWS2",
+  "b": "EWS3"
+ },
+ {
+  "pair_no": 40,
+  "a": "KC4",
+  "b": "TD3"
+ },
+ {
+  "pair_no": 41,
+  "a": "KC6",
+  "b": "TD14"
+ },
+ {
+  "pair_no": 42,
+  "a": "BIO17",
+  "b": "FL4"
+ },
+ {
+  "pair_no": 43,
+  "a": "HB01",
+  "b": "IT04"
+ },
+ {
+  "pair_no": 44,
+  "a": "GL3",
+  "b": "KC7"
+ },
+ {
+  "pair_no": 45,
+  "a": "IT08",
+  "b": "KC2"
+ },
+ {
+  "pair_no": 46,
+  "a": "IT06",
+  "b": "TD3"
+ },
+ {
+  "pair_no": 47,
+  "a": "GL5",
+  "b": "TD1"
+ },
+ {
+  "pair_no": 48,
+  "a": "EM10",
+  "b": "IT09"
+ },
+ {
+  "pair_no": 49,
+  "a": "DM4",
+  "b": "GL2"
+ },
+ {
+  "pair_no": 50,
+  "a": "D2",
+  "b": "KC4"
+ },
+ {
+  "pair_no": 51,
+  "a": "BIO21",
+  "b": "GL2"
+ },
+ {
+  "pair_no": 52,
+  "a": "CS6",
+  "b": "KC7"
+ },
+ {
+  "pair_no": 53,
+  "a": "B5",
+  "b": "NE09"
+ },
+ {
+  "pair_no": 54,
+  "a": "BR04",
+  "b": "IT03"
+ },
+ {
+  "pair_no": 55,
+  "a": "BIO4",
+  "b": "GV4"
+ },
+ {
+  "pair_no": 56,
+  "a": "GL2",
+  "b": "KC5"
+ },
+ {
+  "pair_no": 57,
+  "a": "CHEM1",
+  "b": "CR1"
+ },
+ {
+  "pair_no": 58,
+  "a": "IT02",
+  "b": "QM2"
+ },
+ {
+  "pair_no": 59,
+  "a": "EM13",
+  "b": "IT04"
+ },
+ {
+  "pair_no": 60,
+  "a": "CS7",
+  "b": "OP4"
+ },
+ {
+  "pair_no": 61,
+  "a": "CM7",
+  "b": "IT08"
+ },
+ {
+  "pair_no": 62,
+  "a": "GL3",
+  "b": "KC6"
+ },
+ {
+  "pair_no": 63,
+  "a": "BIO19",
+  "b": "NE09"
+ },
+ {
+  "pair_no": 64,
+  "a": "CM11",
+  "b": "KC4"
+ },
+ {
+  "pair_no": 65,
+  "a": "EWS2",
+  "b": "EWS4"
+ },
+ {
+  "pair_no": 66,
+  "a": "ES14",
+  "b": "STAT1"
+ },
+ {
+  "pair_no": 67,
+  "a": "CS2",
+  "b": "FL5"
+ },
+ {
+  "pair_no": 68,
+  "a": "EWS4",
+  "b": "EWS7"
+ },
+ {
+  "pair_no": 69,
+  "a": "KC5",
+  "b": "TD14"
+ },
+ {
+  "pair_no": 70,
+  "a": "CS9",
+  "b": "RG01"
+ },
+ {
+  "pair_no": 71,
+  "a": "EWS2",
+  "b": "EWS7"
+ },
+ {
+  "pair_no": 72,
+  "a": "CM5",
+  "b": "FL12"
+ },
+ {
+  "pair_no": 73,
+  "a": "AM2",
+  "b": "ES5"
+ },
+ {
+  "pair_no": 74,
+  "a": "EM7",
+  "b": "FL13"
+ },
+ {
+  "pair_no": 75,
+  "a": "EWS3",
+  "b": "EWS4"
+ },
+ {
+  "pair_no": 76,
+  "a": "BIO6",
+  "b": "IT03"
+ },
+ {
+  "pair_no": 77,
+  "a": "BIO27",
+  "b": "KC3"
+ },
+ {
+  "pair_no": 78,
+  "a": "EM8",
+  "b": "INFO4"
+ },
+ {
+  "pair_no": 79,
+  "a": "CHEM3",
+  "b": "EM3"
+ },
+ {
+  "pair_no": 80,
+  "a": "GL2",
+  "b": "KC6"
+ }
+]

@@ -56,6 +56,10 @@ NET1 ~ STAT7 and NET1 ~ the spectral-network sense page are the hardest case: bo
 3. **The drop is not a usable detector on its own;** a third of false friends are invisible to it.
 4. **Limits:** small classes (14 and 20); deleting words leaves slightly broken sentences; all results are on pairs someone had already linked.
 
+## Applied 2026-12-18 (owner: "Drop the Distinguished From sections from the generator")
+
+`src/analysis/hypothesis_generator.py` now leaves glossary sense pages' `Distinguished_From` chunks out of entry centroids (23 chunks). Measured afterwards without masking (exploratory; `data/reports/analogy_benchmark_2026_12/generator_df_exclusion_check.txt`): shared maths vs false friend 0.62 → **0.78** [0.671, 0.883]; glossary false friends 0.53 → 0.80; content false friends 0.76 → 0.76; shared maths vs metaphor 0.90 → 0.90; vs random 0.98 → 0.98. Only pairs involving a glossary entry changed (67 of 349). At default thresholds the generator's surprising pairs fall from 913 to 886, and glossary-glossary pairs from 30 to 14. The search index (ChromaDB) and other tools are unchanged.
+
 ## Deviations
 
 - The first run crashed while saving results (a numpy true/false value could not be written to JSON) after all embeddings were computed. The save step was fixed (`bool(...)`) and the deterministic run repeated; no analysis choice changed.

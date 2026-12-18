@@ -1,0 +1,657 @@
+{
+ "meta": {
+  "prereg_sha256": "d8b6d772e4a9843ec335e9a3733a10a1c9b2e369216ffbacd1fa05c0333bdc04",
+  "population": 239,
+  "pool_pairs": 20803,
+  "top_score_range": [
+   0.8116464614868164,
+   0.8916563987731934
+  ],
+  "control_score_range": [
+   0.5911343693733215,
+   0.7455522418022156
+  ]
+ },
+ "items": [
+  {
+   "group": "CONTROL",
+   "rank": null,
+   "score": 0.7303056716918945,
+   "a": "AM3",
+   "b": "MATH7",
+   "pair_no": 1
+  },
+  {
+   "group": "CONTROL",
+   "rank": null,
+   "score": 0.6202025413513184,
+   "a": "BIO17",
+   "b": "CM6",
+   "pair_no": 2
+  },
+  {
+   "group": "CONTROL",
+   "rank": null,
+   "score": 0.6510099172592163,
+   "a": "EM5",
+   "b": "KC9",
+   "pair_no": 3
+  },
+  {
+   "group": "CONTROL",
+   "rank": null,
+   "score": 0.7027051448822021,
+   "a": "BIO10",
+   "b": "STAT1",
+   "pair_no": 4
+  },
+  {
+   "group": "TOP",
+   "rank": 22,
+   "score": 0.8198255300521851,
+   "a": "KC5",
+   "b": "TD7",
+   "pair_no": 5
+  },
+  {
+   "group": "TOP",
+   "rank": 21,
+   "score": 0.8201065063476562,
+   "a": "KC5",
+   "b": "TD3",
+   "pair_no": 6
+  },
+  {
+   "group": "TOP",
+   "rank": 6,
+   "score": 0.8470034599304199,
+   "a": "GL5",
+   "b": "TD14",
+   "pair_no": 7
+  },
+  {
+   "group": "CONTROL",
+   "rank": null,
+   "score": 0.6281638741493225,
+   "a": "BIO21",
+   "b": "GT06",
+   "pair_no": 8
+  },
+  {
+   "group": "CONTROL",
+   "rank": null,
+   "score": 0.6636070013046265,
+   "a": "CS5",
+   "b": "EM12",
+   "pair_no": 9
+  },
+  {
+   "group": "TOP",
+   "rank": 18,
+   "score": 0.8207455277442932,
+   "a": "BIO19",
+   "b": "NE10",
+   "pair_no": 10
+  },
+  {
+   "group": "CONTROL",
+   "rank": null,
+   "score": 0.691402018070221,
+   "a": "MATH7",
+   "b": "NE03",
+   "pair_no": 11
+  },
+  {
+   "group": "TOP",
+   "rank": 14,
+   "score": 0.8239201903343201,
+   "a": "KC4",
+   "b": "TD5",
+   "pair_no": 12
+  },
+  {
+   "group": "TOP",
+   "rank": 28,
+   "score": 0.816940188407898,
+   "a": "GL3",
+   "b": "KC5",
+   "pair_no": 13
+  },
+  {
+   "group": "TOP",
+   "rank": 34,
+   "score": 0.8127220273017883,
+   "a": "KC3",
+   "b": "TD8",
+   "pair_no": 14
+  },
+  {
+   "group": "CONTROL",
+   "rank": null,
+   "score": 0.6643223762512207,
+   "a": "CHEM3",
+   "b": "FL13",
+   "pair_no": 15
+  },
+  {
+   "group": "TOP",
+   "rank": 38,
+   "score": 0.8120023608207703,
+   "a": "CHEM3",
+   "b": "EM9",
+   "pair_no": 16
+  },
+  {
+   "group": "CONTROL",
+   "rank": null,
+   "score": 0.7266051173210144,
+   "a": "CS10",
+   "b": "CS13",
+   "pair_no": 17
+  },
+  {
+   "group": "CONTROL",
+   "rank": null,
+   "score": 0.660447895526886,
+   "a": "AM2",
+   "b": "FL22",
+   "pair_no": 18
+  },
+  {
+   "group": "CONTROL",
+   "rank": null,
+   "score": 0.629521906375885,
+   "a": "BIO8",
+   "b": "CM6",
+   "pair_no": 19
+  },
+  {
+   "group": "CONTROL",
+   "rank": null,
+   "score": 0.6522083282470703,
+   "a": "BIO16",
+   "b": "ES9",
+   "pair_no": 20
+  },
+  {
+   "group": "TOP",
+   "rank": 4,
+   "score": 0.852932333946228,
+   "a": "HB09",
+   "b": "IT06",
+   "pair_no": 21
+  },
+  {
+   "group": "CONTROL",
+   "rank": null,
+   "score": 0.6585996150970459,
+   "a": "EM12",
+   "b": "FL18",
+   "pair_no": 22
+  },
+  {
+   "group": "TOP",
+   "rank": 7,
+   "score": 0.8419371843338013,
+   "a": "B5",
+   "b": "BIO19",
+   "pair_no": 23
+  },
+  {
+   "group": "CONTROL",
+   "rank": null,
+   "score": 0.7011662125587463,
+   "a": "AM4",
+   "b": "FL6",
+   "pair_no": 24
+  },
+  {
+   "group": "TOP",
+   "rank": 33,
+   "score": 0.8143070340156555,
+   "a": "KC1",
+   "b": "TD1",
+   "pair_no": 25
+  },
+  {
+   "group": "CONTROL",
+   "rank": null,
+   "score": 0.6307066082954407,
+   "a": "ML1",
+   "b": "RD2",
+   "pair_no": 26
+  },
+  {
+   "group": "CONTROL",
+   "rank": null,
+   "score": 0.6391631960868835,
+   "a": "ES13",
+   "b": "EWS2",
+   "pair_no": 27
+  },
+  {
+   "group": "CONTROL",
+   "rank": null,
+   "score": 0.7443704009056091,
+   "a": "BIO4",
+   "b": "CM11",
+   "pair_no": 28
+  },
+  {
+   "group": "TOP",
+   "rank": 37,
+   "score": 0.8124982714653015,
+   "a": "IT04",
+   "b": "NE09",
+   "pair_no": 29
+  },
+  {
+   "group": "CONTROL",
+   "rank": null,
+   "score": 0.7057351469993591,
+   "a": "BIO2",
+   "b": "HB02",
+   "pair_no": 30
+  },
+  {
+   "group": "CONTROL",
+   "rank": null,
+   "score": 0.6470543742179871,
+   "a": "EM4",
+   "b": "FL15",
+   "pair_no": 31
+  },
+  {
+   "group": "TOP",
+   "rank": 15,
+   "score": 0.823861837387085,
+   "a": "GL2",
+   "b": "KC7",
+   "pair_no": 32
+  },
+  {
+   "group": "TOP",
+   "rank": 29,
+   "score": 0.8167469501495361,
+   "a": "FL16",
+   "b": "MATH4",
+   "pair_no": 33
+  },
+  {
+   "group": "TOP",
+   "rank": 17,
+   "score": 0.822152853012085,
+   "a": "BIO19",
+   "b": "NE08",
+   "pair_no": 34
+  },
+  {
+   "group": "TOP",
+   "rank": 24,
+   "score": 0.8184932470321655,
+   "a": "KC5",
+   "b": "TD13",
+   "pair_no": 35
+  },
+  {
+   "group": "CONTROL",
+   "rank": null,
+   "score": 0.6981438398361206,
+   "a": "FL5",
+   "b": "KC8",
+   "pair_no": 36
+  },
+  {
+   "group": "CONTROL",
+   "rank": null,
+   "score": 0.6873971819877625,
+   "a": "CHEM4",
+   "b": "ES3",
+   "pair_no": 37
+  },
+  {
+   "group": "TOP",
+   "rank": 35,
+   "score": 0.81269371509552,
+   "a": "GL1",
+   "b": "KC7",
+   "pair_no": 38
+  },
+  {
+   "group": "TOP",
+   "rank": 3,
+   "score": 0.8571918606758118,
+   "a": "EWS2",
+   "b": "EWS3",
+   "pair_no": 39
+  },
+  {
+   "group": "TOP",
+   "rank": 23,
+   "score": 0.8191269040107727,
+   "a": "KC4",
+   "b": "TD3",
+   "pair_no": 40
+  },
+  {
+   "group": "TOP",
+   "rank": 12,
+   "score": 0.8252975344657898,
+   "a": "KC6",
+   "b": "TD14",
+   "pair_no": 41
+  },
+  {
+   "group": "CONTROL",
+   "rank": null,
+   "score": 0.6677982211112976,
+   "a": "BIO17",
+   "b": "FL4",
+   "pair_no": 42
+  },
+  {
+   "group": "TOP",
+   "rank": 32,
+   "score": 0.8144133687019348,
+   "a": "HB01",
+   "b": "IT04",
+   "pair_no": 43
+  },
+  {
+   "group": "TOP",
+   "rank": 11,
+   "score": 0.826009213924408,
+   "a": "GL3",
+   "b": "KC7",
+   "pair_no": 44
+  },
+  {
+   "group": "CONTROL",
+   "rank": null,
+   "score": 0.6125096678733826,
+   "a": "IT08",
+   "b": "KC2",
+   "pair_no": 45
+  },
+  {
+   "group": "TOP",
+   "rank": 30,
+   "score": 0.8166071176528931,
+   "a": "IT06",
+   "b": "TD3",
+   "pair_no": 46
+  },
+  {
+   "group": "TOP",
+   "rank": 40,
+   "score": 0.8116464614868164,
+   "a": "GL5",
+   "b": "TD1",
+   "pair_no": 47
+  },
+  {
+   "group": "CONTROL",
+   "rank": null,
+   "score": 0.625142514705658,
+   "a": "EM10",
+   "b": "IT09",
+   "pair_no": 48
+  },
+  {
+   "group": "TOP",
+   "rank": 20,
+   "score": 0.8206658959388733,
+   "a": "DM4",
+   "b": "GL2",
+   "pair_no": 49
+  },
+  {
+   "group": "CONTROL",
+   "rank": null,
+   "score": 0.6831464171409607,
+   "a": "D2",
+   "b": "KC4",
+   "pair_no": 50
+  },
+  {
+   "group": "CONTROL",
+   "rank": null,
+   "score": 0.6685647964477539,
+   "a": "BIO21",
+   "b": "GL2",
+   "pair_no": 51
+  },
+  {
+   "group": "CONTROL",
+   "rank": null,
+   "score": 0.5942781567573547,
+   "a": "CS6",
+   "b": "KC7",
+   "pair_no": 52
+  },
+  {
+   "group": "TOP",
+   "rank": 9,
+   "score": 0.8326652646064758,
+   "a": "B5",
+   "b": "NE09",
+   "pair_no": 53
+  },
+  {
+   "group": "TOP",
+   "rank": 31,
+   "score": 0.8150200247764587,
+   "a": "BR04",
+   "b": "IT03",
+   "pair_no": 54
+  },
+  {
+   "group": "CONTROL",
+   "rank": null,
+   "score": 0.6598373055458069,
+   "a": "BIO4",
+   "b": "GV4",
+   "pair_no": 55
+  },
+  {
+   "group": "TOP",
+   "rank": 16,
+   "score": 0.8225332498550415,
+   "a": "GL2",
+   "b": "KC5",
+   "pair_no": 56
+  },
+  {
+   "group": "TOP",
+   "rank": 25,
+   "score": 0.8183635473251343,
+   "a": "CHEM1",
+   "b": "CR1",
+   "pair_no": 57
+  },
+  {
+   "group": "TOP",
+   "rank": 26,
+   "score": 0.8178065419197083,
+   "a": "IT02",
+   "b": "QM2",
+   "pair_no": 58
+  },
+  {
+   "group": "CONTROL",
+   "rank": null,
+   "score": 0.7438037395477295,
+   "a": "EM13",
+   "b": "IT04",
+   "pair_no": 59
+  },
+  {
+   "group": "CONTROL",
+   "rank": null,
+   "score": 0.5911343693733215,
+   "a": "CS7",
+   "b": "OP4",
+   "pair_no": 60
+  },
+  {
+   "group": "CONTROL",
+   "rank": null,
+   "score": 0.6931688785552979,
+   "a": "CM7",
+   "b": "IT08",
+   "pair_no": 61
+  },
+  {
+   "group": "TOP",
+   "rank": 13,
+   "score": 0.8240119218826294,
+   "a": "GL3",
+   "b": "KC6",
+   "pair_no": 62
+  },
+  {
+   "group": "TOP",
+   "rank": 36,
+   "score": 0.812589168548584,
+   "a": "BIO19",
+   "b": "NE09",
+   "pair_no": 63
+  },
+  {
+   "group": "TOP",
+   "rank": 19,
+   "score": 0.8207113146781921,
+   "a": "CM11",
+   "b": "KC4",
+   "pair_no": 64
+  },
+  {
+   "group": "TOP",
+   "rank": 1,
+   "score": 0.8916563987731934,
+   "a": "EWS2",
+   "b": "EWS4",
+   "pair_no": 65
+  },
+  {
+   "group": "CONTROL",
+   "rank": null,
+   "score": 0.6225982308387756,
+   "a": "ES14",
+   "b": "STAT1",
+   "pair_no": 66
+  },
+  {
+   "group": "CONTROL",
+   "rank": null,
+   "score": 0.7455522418022156,
+   "a": "CS2",
+   "b": "FL5",
+   "pair_no": 67
+  },
+  {
+   "group": "TOP",
+   "rank": 10,
+   "score": 0.8325612545013428,
+   "a": "EWS4",
+   "b": "EWS7",
+   "pair_no": 68
+  },
+  {
+   "group": "TOP",
+   "rank": 39,
+   "score": 0.8119357824325562,
+   "a": "KC5",
+   "b": "TD14",
+   "pair_no": 69
+  },
+  {
+   "group": "CONTROL",
+   "rank": null,
+   "score": 0.6552912592887878,
+   "a": "CS9",
+   "b": "RG01",
+   "pair_no": 70
+  },
+  {
+   "group": "TOP",
+   "rank": 2,
+   "score": 0.8579128384590149,
+   "a": "EWS2",
+   "b": "EWS7",
+   "pair_no": 71
+  },
+  {
+   "group": "CONTROL",
+   "rank": null,
+   "score": 0.5926112532615662,
+   "a": "CM5",
+   "b": "FL12",
+   "pair_no": 72
+  },
+  {
+   "group": "CONTROL",
+   "rank": null,
+   "score": 0.7092934250831604,
+   "a": "AM2",
+   "b": "ES5",
+   "pair_no": 73
+  },
+  {
+   "group": "CONTROL",
+   "rank": null,
+   "score": 0.7059627175331116,
+   "a": "EM7",
+   "b": "FL13",
+   "pair_no": 74
+  },
+  {
+   "group": "TOP",
+   "rank": 8,
+   "score": 0.8341882228851318,
+   "a": "EWS3",
+   "b": "EWS4",
+   "pair_no": 75
+  },
+  {
+   "group": "CONTROL",
+   "rank": null,
+   "score": 0.6931071877479553,
+   "a": "BIO6",
+   "b": "IT03",
+   "pair_no": 76
+  },
+  {
+   "group": "CONTROL",
+   "rank": null,
+   "score": 0.7027418613433838,
+   "a": "BIO27",
+   "b": "KC3",
+   "pair_no": 77
+  },
+  {
+   "group": "CONTROL",
+   "rank": null,
+   "score": 0.703759491443634,
+   "a": "EM8",
+   "b": "INFO4",
+   "pair_no": 78
+  },
+  {
+   "group": "TOP",
+   "rank": 27,
+   "score": 0.8175962567329407,
+   "a": "CHEM3",
+   "b": "EM3",
+   "pair_no": 79
+  },
+  {
+   "group": "TOP",
+   "rank": 5,
+   "score": 0.8485535979270935,
+   "a": "GL2",
+   "b": "KC6",
+   "pair_no": 80
+  }
+ ]
+}
