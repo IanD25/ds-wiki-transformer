@@ -472,7 +472,7 @@
   - The SOC reading is not decidable from size or waiting-time distributions (Wheatland 2000; Aschwanden review 2025). Optional C3 note proposed, not applied. Abstract level.
   - Report: `prior_art_reviews/SOLAR_FLARE_POWER_LAW_GATES_2026_12_17.md`.
 - **2026-12-17** — Whether Sun-like stars really superflare about once a century (Kepler; Vasilyev et al., Science 386, 1301, 2024) and whether that applies to the Sun, gated, not logged as a QR. Source: owner's pick, the last of five public-astronomy-data candidates (2026-12-17); concrete question chosen from a recent claim. **FOLD (`answered` / `open-in-literature`) / DROP in-house.**
-  - The rate follows from the counts (≈ 226,000 star-years / 2,889 flares ≈ one per 78 years); reanalysis gives similar or higher (Gonzalez, arXiv:2507.08911, preprint). The Sun's isotope record suggests about one extreme event per 1,500–2,000 years.
+  - The rate follows from the counts (≈ 226,000 star-years / 2,889 flares ≈ one per 78 years); reanalysis gives similar or higher (Gonzalez, MNRAS 541, 3043, 2025; peer-reviewed, corrected 2026-12-17). The Sun's isotope record suggests about one extreme event per 1,500–2,000 years.
   - Why the Sun differs is open and actively worked: Herbst et al., A&A 697 (2025) find only 1 of 265 Kepler "Sun-like" stars truly comparable; Vasilyev, Krivova & Usoskin (arXiv:2602.10243, review) call the superflare–particle-event link open and probably not one-to-one.
   - Optional narrow residue, not started: check whether Vasilyev's stars without detected rotation periods are truly slow and single (Gaia DR3, LAMOST); needs its own prior-art check and download approval. Abstract level; no wiki entries affected.
   - Report: `prior_art_reviews/SUPERFLARE_RATE_KEPLER_GATES_2026_12_17.md`.
