@@ -1,0 +1,14 @@
+{
+ "358": ["wrong_identifier", "arXiv:1310.4881 is a 2013 graphene paper (Anicic & Miskovic), not Lemaitre's translation. The 2013 English republication is GRG 45:1635, doi:10.1007/s10714-013-1548-3 (Crossref-checked)."],
+ "362": ["wrong_identifier", "One-digit typo: Sakharov's GRG 2000 reprint is doi:10.1023/A:1001947813563 (Crossref-checked); ...463 does not resolve."],
+ "833": ["wrong_identifier", "Same Sakharov typo as anchor 362; correct doi:10.1023/A:1001947813563."],
+ "633": ["wrong_identifier", "10.1214/17-PS101 does not resolve. Kovchegov & Zaliapin, Random self-similar trees, Probability Surveys 17 (2020): doi:10.1214/19-PS331 (Crossref-checked). Year 2020, not 2019."],
+ "860": ["wrong_identifier", "The DOI resolves to Fisher 1925 'Theory of Statistical Estimation', not Rao 1945. Rao 1945 (Bull. Calcutta Math. Soc. 37:81) has no DOI; its 1992 reprint in Breakthroughs in Statistics is doi:10.1007/978-1-4612-0919-5_16 (Crossref-checked)."],
+ "897": ["wrong_identifier", "arXiv:2104.12695 is a Petri-net paper (Leroux). Iliesiu & Turiaci 2021 is arXiv:2003.02860, JHEP 05 (2021) 145, doi:10.1007/JHEP05(2021)145 (Crossref and arXiv checked)."],
+ "509": ["wrong_identifier", "Title and notes name Perunov, Marsland & England 2016 (PRX 6:021036) but the DOI is England 2015 (Nat. Nanotechnol. 10:919). PRX DOI: 10.1103/PhysRevX.6.021036 (Crossref-checked). Owner: fix the DOI, or keep England 2015 and retitle."],
+ "657": ["wrong_metadata", "DOI is right for KC2: Tolman, 'The Principle of Microscopic Reversibility', PNAS 11:436 (1925). The title field names Tolman's 1924 Phys. Rev. paper and the year is 1924; fix title and year."],
+ "794": ["wrong_metadata", "Identifier right (same authors, the EPL paper). Title field is wrong: the paper is 'Spectral analysis of finite-time correlation matrices near equilibrium phase transitions'."],
+ "845": ["wrong_metadata", "Identifier right. Title field says 'DESI 2024 Year 3'; the paper is 'DESI DR2 Results II: Measurements of Baryon Acoustic Oscillations and Cosmological Constraints' (2025)."],
+ "847": ["wrong_metadata", "Same DESI title as anchor 845."],
+ "1009": ["wrong_metadata", "Same authors and year; the published title is 'E. coli chemosensing accuracy is not limited by stochastic molecule arrivals' (Nat. Phys. 2026). The title field holds a different (likely preprint) title."]
+}

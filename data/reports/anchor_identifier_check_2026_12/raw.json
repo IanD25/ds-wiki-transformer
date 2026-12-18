@@ -1,0 +1,4897 @@
+{
+ "doi": {
+  "10.1002/andp.18551700105": {
+   "status": 200,
+   "title": "Ueber Diffusion",
+   "authors": [
+    "Fick"
+   ],
+   "year": 1855,
+   "type": "journal-article",
+   "container": "Annalen der Physik",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1002/andp.18652010702": {
+   "status": 200,
+   "title": "Ueber verschiedene für die Anwendung bequeme Formen der Hauptgleichungen der mechanischen Wärmetheorie",
+   "authors": [
+    "Clausius"
+   ],
+   "year": 1865,
+   "type": "journal-article",
+   "container": "Annalen der Physik",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1002/andp.19013090310": {
+   "status": 200,
+   "title": "Ueber das Gesetz der Energieverteilung im Normalspectrum",
+   "authors": [
+    "Planck"
+   ],
+   "year": 1901,
+   "type": "journal-article",
+   "container": "Annalen der Physik",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1002/andp.19053220607": {
+   "status": 200,
+   "title": "Über einen die Erzeugung und Verwandlung des Lichtes betreffenden heuristischen Gesichtspunkt",
+   "authors": [
+    "Einstein"
+   ],
+   "year": 1905,
+   "type": "journal-article",
+   "container": "Annalen der Physik",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1002/andp.19053221004": {
+   "status": 200,
+   "title": "Zur Elektrodynamik bewegter Körper",
+   "authors": [
+    "Einstein"
+   ],
+   "year": 1905,
+   "type": "journal-article",
+   "container": "Annalen der Physik",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1002/andp.19163540702": {
+   "status": 200,
+   "title": "Die Grundlage der allgemeinen Relativitätstheorie",
+   "authors": [
+    "Einstein"
+   ],
+   "year": 1916,
+   "type": "journal-article",
+   "container": "Annalen der Physik",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1002/andp.19263840404": {
+   "status": 200,
+   "title": "Quantisierung als Eigenwertproblem",
+   "authors": [
+    "Schrödinger"
+   ],
+   "year": 1926,
+   "type": "journal-article",
+   "container": "Annalen der Physik",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1002/ece3.2555": {
+   "status": 200,
+   "title": "Mass, phylogeny, and temperature are sufficient to explain differences in metabolic scaling across mammalian orders?",
+   "authors": [
+    "Griebeler",
+    "Werner"
+   ],
+   "year": 2016,
+   "type": "journal-article",
+   "container": "Ecology and Evolution",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1002/j.1538-7305.1948.tb00917.x": {
+   "status": 200,
+   "title": "A Mathematical Theory of Communication",
+   "authors": [
+    "Shannon"
+   ],
+   "year": 1948,
+   "type": "journal-article",
+   "container": "Bell System Technical Journal",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1002/j.1538-7305.1948.tb01338.x": {
+   "status": 200,
+   "title": "A Mathematical Theory of Communication",
+   "authors": [
+    "Shannon"
+   ],
+   "year": 1948,
+   "type": "journal-article",
+   "container": "Bell System Technical Journal",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1002/prop.201300020": {
+   "status": 200,
+   "title": "Cool horizons for entangled black holes",
+   "authors": [
+    "Maldacena",
+    "Susskind"
+   ],
+   "year": 2013,
+   "type": "journal-article",
+   "container": "Fortschritte der Physik",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1006/jtbi.2000.2238": {
+   "status": 200,
+   "title": "Re-examination of the “3/4-law” of Metabolism",
+   "authors": [
+    "DODDS",
+    "ROTHMAN",
+    "WEITZ"
+   ],
+   "year": 2001,
+   "type": "journal-article",
+   "container": "Journal of Theoretical Biology",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1007/978-1-4612-5056-2": {
+   "status": 200,
+   "title": "Differential-Geometrical Methods in Statistics",
+   "authors": [
+    "Amari"
+   ],
+   "year": 1985,
+   "type": "book",
+   "container": "Lecture Notes in Statistics",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1007/BF00876528": {
+   "status": 200,
+   "title": "Friction of rocks",
+   "authors": [
+    "Byerlee"
+   ],
+   "year": 1978,
+   "type": "journal-article",
+   "container": "pure and applied geophysics",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1007/BF01020332": {
+   "status": 200,
+   "title": "Quantitative universality for a class of nonlinear transformations",
+   "authors": [
+    "Feigenbaum"
+   ],
+   "year": 1978,
+   "type": "journal-article",
+   "container": "Journal of Statistical Physics",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1007/BF01201353": {
+   "status": 200,
+   "title": "Untersuchungen �ber das logische Schlie�en. I",
+   "authors": [
+    "Gentzen"
+   ],
+   "year": 1935,
+   "type": "journal-article",
+   "container": "Mathematische Zeitschrift",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1007/BF01208266": {
+   "status": 200,
+   "title": "Thermodynamics of black holes in anti-de Sitter space",
+   "authors": [
+    "Hawking",
+    "Page"
+   ],
+   "year": 1983,
+   "type": "journal-article",
+   "container": "Communications in Mathematical Physics",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1007/BF01343196": {
+   "status": 200,
+   "title": "Zur Quantentheorie des Atomkernes",
+   "authors": [
+    "Gamow"
+   ],
+   "year": 1928,
+   "type": "journal-article",
+   "container": "Zeitschrift f�r Physik",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1007/BF01397280": {
+   "status": 200,
+   "title": "�ber den anschaulichen Inhalt der quantentheoretischen Kinematik und Mechanik",
+   "authors": [
+    "Heisenberg"
+   ],
+   "year": 1927,
+   "type": "journal-article",
+   "container": "Zeitschrift f�r Physik",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1007/BF01450409": {
+   "status": 200,
+   "title": "Untersuchungen über die Grundlagen der Thermodynamik",
+   "authors": [
+    "Carathéodory"
+   ],
+   "year": 1909,
+   "type": "journal-article",
+   "container": "Mathematische Annalen",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1007/BF01646743": {
+   "status": 200,
+   "title": "Entropy, information and quantum measurements",
+   "authors": [
+    "Lindblad"
+   ],
+   "year": 1973,
+   "type": "journal-article",
+   "container": "Communications in Mathematical Physics",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1007/BF01700692": {
+   "status": 200,
+   "title": "Über formal unentscheidbare Sätze der Principia Mathematica und verwandter Systeme I",
+   "authors": [
+    "Gödel"
+   ],
+   "year": 1931,
+   "type": "journal-article",
+   "container": "Monatshefte für Mathematik und Physik",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1007/BF02084158": {
+   "status": 200,
+   "title": "The thermodynamics of computation—a review",
+   "authors": [
+    "Bennett"
+   ],
+   "year": 1982,
+   "type": "journal-article",
+   "container": "International Journal of Theoretical Physics",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1007/BF02105068": {
+   "status": 200,
+   "title": "On Gravity's role in Quantum State Reduction",
+   "authors": [
+    "Penrose"
+   ],
+   "year": 1996,
+   "type": "journal-article",
+   "container": "General Relativity and Gravitation",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1007/BF02183383": {
+   "status": 200,
+   "title": "The covariance matrix of the Potts model: A random cluster analysis",
+   "authors": [
+    "Borgs",
+    "Chayes"
+   ],
+   "year": 1996,
+   "type": "journal-article",
+   "container": "Journal of Statistical Physics",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1007/BF02345020": {
+   "status": 200,
+   "title": "Particle creation by black holes",
+   "authors": [
+    "Hawking"
+   ],
+   "year": 1975,
+   "type": "journal-article",
+   "container": "Communications In Mathematical Physics",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1007/BF02980631": {
+   "status": 200,
+   "title": "Über den Zusammenhang des Abschlusses der Elektronengruppen im Atom mit der Komplexstruktur der Spektren",
+   "authors": [
+    "Pauli"
+   ],
+   "year": 1925,
+   "type": "journal-article",
+   "container": "Zeitschrift für Physik",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1007/JHEP03(2014)051": {
+   "status": 200,
+   "title": "Gravitation from entanglement in holographic CFTs",
+   "authors": [
+    "Faulkner",
+    "Guica",
+    "Hartman",
+    "Myers"
+   ],
+   "year": 2014,
+   "type": "journal-article",
+   "container": "Journal of High Energy Physics",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1007/JHEP03(2016)194": {
+   "status": 200,
+   "title": "Comments on Jacobson’s “entanglement equilibrium and the Einstein equation”",
+   "authors": [
+    "Casini",
+    "Galante",
+    "Myers"
+   ],
+   "year": 2016,
+   "type": "journal-article",
+   "container": "Journal of High Energy Physics",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1007/JHEP04(2011)029": {
+   "status": 200,
+   "title": "On the origin of gravity and the laws of Newton",
+   "authors": [
+    "Verlinde"
+   ],
+   "year": 2011,
+   "type": "journal-article",
+   "container": "Journal of High Energy Physics",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1007/JHEP10(2011)140": {
+   "status": 200,
+   "title": "Conservative entropic forces",
+   "authors": [
+    "Visser"
+   ],
+   "year": 2011,
+   "type": "journal-article",
+   "container": "Journal of High Energy Physics",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1007/JHEP11(2017)007": {
+   "status": 200,
+   "title": "Inconsistencies in Verlinde’s emergent gravity",
+   "authors": [
+    "Dai",
+    "Stojkovic"
+   ],
+   "year": 2017,
+   "type": "journal-article",
+   "container": "Journal of High Energy Physics",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1007/JHEP12(2011)099": {
+   "status": 200,
+   "title": "On renormalization group flows in four dimensions",
+   "authors": [
+    "Komargodski",
+    "Schwimmer"
+   ],
+   "year": 2011,
+   "type": "journal-article",
+   "container": "Journal of High Energy Physics",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1007/s10714-010-1034-0": {
+   "status": 200,
+   "title": "Building up spacetime with quantum entanglement",
+   "authors": [
+    "Van Raamsdonk"
+   ],
+   "year": 2010,
+   "type": "journal-article",
+   "container": "General Relativity and Gravitation",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1007/s10955-015-1440-5": {
+   "status": 200,
+   "title": "Fundamental Limits to Cellular Sensing",
+   "authors": [
+    "ten Wolde",
+    "Becker",
+    "Ouldridge",
+    "Mugler"
+   ],
+   "year": 2016,
+   "type": "journal-article",
+   "container": "Journal of Statistical Physics",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1016/0024-3795(94)00211-8": {
+   "status": 200,
+   "title": "Monotone metrics on matrix spaces",
+   "authors": [
+    "Petz"
+   ],
+   "year": 1996,
+   "type": "journal-article",
+   "container": "Linear Algebra and its Applications",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1016/0040-5809(76)90040-x": {
+   "status": 200,
+   "title": "Optimal foraging, the marginal value theorem",
+   "authors": [
+    "Charnov"
+   ],
+   "year": 1976,
+   "type": "journal-article",
+   "container": "Theoretical Population Biology",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1016/S0006-3495(77)85544-6": {
+   "status": 200,
+   "title": "Physics of chemoreception",
+   "authors": [
+    "Berg",
+    "Purcell"
+   ],
+   "year": 1977,
+   "type": "journal-article",
+   "container": "Biophysical Journal",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1016/S0019-9958(64)90223-2": {
+   "status": 200,
+   "title": "A formal theory of inductive inference. Part I",
+   "authors": [
+    "Solomonoff"
+   ],
+   "year": 1964,
+   "type": "journal-article",
+   "container": "Information and Control",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1016/S0022-5193(03)00067-5": {
+   "status": 200,
+   "title": "Regime changes in ecological systems: an information theory approach",
+   "authors": [
+    "Fath",
+    "Cabezas",
+    "Pawlowski"
+   ],
+   "year": 2003,
+   "type": "journal-article",
+   "container": "Journal of Theoretical Biology",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1016/S0300-9084(75)80139-8": {
+   "status": 200,
+   "title": "Kinetic amplification of enzyme discrimination",
+   "authors": [
+    "Ninio"
+   ],
+   "year": 1975,
+   "type": "journal-article",
+   "container": "Biochimie",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1016/S0370-1573(98)00082-9": {
+   "status": 200,
+   "title": "The physics and mathematics of the second law of thermodynamics",
+   "authors": [
+    "Lieb",
+    "Yngvason"
+   ],
+   "year": 1999,
+   "type": "journal-article",
+   "container": "Physics Reports",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1016/S1355-2198(03)00039-X": {
+   "status": 200,
+   "title": "Notes on Landauer's principle, reversible computation, and Maxwell's Demon",
+   "authors": [
+    "Bennett"
+   ],
+   "year": 2003,
+   "type": "journal-article",
+   "container": "Studies in History and Philosophy of Science Part B: Studies in History and Philosophy of Modern Physics",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1016/j.chaos.2026.118374": {
+   "status": 200,
+   "title": "Probabilistic anticipation of AMOC transitions under critical forcing magnitudes and rates via deep learning",
+   "authors": [
+    "Zhang",
+    "Huang",
+    "Bathiany",
+    "Shin"
+   ],
+   "year": 2026,
+   "type": "journal-article",
+   "container": "Chaos, Solitons &amp; Fractals",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1016/j.jtbi.2011.02.011": {
+   "status": 200,
+   "title": "Mass scale and curvature in metabolic scaling",
+   "authors": [
+    "MacKay"
+   ],
+   "year": 2011,
+   "type": "journal-article",
+   "container": "Journal of Theoretical Biology",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1016/j.jtbi.2011.03.036": {
+   "status": 200,
+   "title": "Curvature in metabolic scaling: A reply to MacKay",
+   "authors": [
+    "Deeds",
+    "Savage",
+    "Fontana"
+   ],
+   "year": 2011,
+   "type": "journal-article",
+   "container": "Journal of Theoretical Biology",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1016/j.patter.2023.100804": {
+   "status": 200,
+   "title": "Leakage and the reproducibility crisis in machine-learning-based science",
+   "authors": [
+    "Kapoor",
+    "Narayanan"
+   ],
+   "year": 2023,
+   "type": "journal-article",
+   "container": "Patterns",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1016/j.physa.2004.01.023": {
+   "status": 200,
+   "title": "Information geometry and phase transitions",
+   "authors": [
+    "Janke",
+    "Johnston",
+    "Kenna"
+   ],
+   "year": 2004,
+   "type": "journal-article",
+   "container": "Physica A: Statistical Mechanics and its Applications",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1016/j.physrep.2005.12.001": {
+   "status": 200,
+   "title": "Maximum entropy production principle in physics, chemistry and biology",
+   "authors": [
+    "Martyushev",
+    "Seleznev"
+   ],
+   "year": 2006,
+   "type": "journal-article",
+   "container": "Physics Reports",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1017/S0305004100009580": {
+   "status": 200,
+   "title": "Theory of Statistical Estimation",
+   "authors": [
+    "Fisher"
+   ],
+   "year": 1925,
+   "type": "journal-article",
+   "container": "Mathematical Proceedings of the Cambridge Philosophical Society",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1017/S0962492921000027": {
+   "status": 200,
+   "title": "Deep learning: a statistical viewpoint",
+   "authors": [
+    "Bartlett",
+    "Montanari",
+    "Rakhlin"
+   ],
+   "year": 2021,
+   "type": "journal-article",
+   "container": "Acta Numerica",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1017/S1464793105006834": {
+   "status": 200,
+   "title": "Beyond the ‘3/4‐power law’: variation in the intra‐and interspecific scaling of metabolic rate in animals",
+   "authors": [
+    "Glazier"
+   ],
+   "year": 2005,
+   "type": "journal-article",
+   "container": "Biological Reviews",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1021/acs.jpclett.7b03197": {
+   "status": 200,
+   "title": "Energetic Costs, Precision, and Transport Efficiency of Molecular Motors",
+   "authors": [
+    "Hwang",
+    "Hyeon"
+   ],
+   "year": 2018,
+   "type": "journal-article",
+   "container": "The Journal of Physical Chemistry Letters",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1021/bi201284u": {
+   "status": 200,
+   "title": "The Original Michaelis Constant: Translation of the 1913 Michaelis–Menten Paper",
+   "authors": [
+    "Johnson",
+    "Goody"
+   ],
+   "year": 2011,
+   "type": "journal-article",
+   "container": "Biochemistry",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1021/ja01607a027": {
+   "status": 200,
+   "title": "A Correlation of Reaction Rates",
+   "authors": [
+    "Hammond"
+   ],
+   "year": 1955,
+   "type": "journal-article",
+   "container": "Journal of the American Chemical Society",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1023/A:1001947813463": {
+   "status": 404,
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1029/2004GL020972": {
+   "status": 200,
+   "title": "Detection of climate system bifurcations by degenerate fingerprinting",
+   "authors": [
+    "Held",
+    "Kleinen"
+   ],
+   "year": 2004,
+   "type": "journal-article",
+   "container": "Geophysical Research Letters",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1029/2010GL044486": {
+   "status": 200,
+   "title": "Tipping points: Early warning and wishful thinking",
+   "authors": [
+    "Ditlevsen",
+    "Johnsen"
+   ],
+   "year": 2010,
+   "type": "journal-article",
+   "container": "Geophysical Research Letters",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1029/JZ066i007p02199": {
+   "status": 200,
+   "title": "The velocity of compressional waves in rocks to 10 kilobars: 2.",
+   "authors": [
+    "Birch"
+   ],
+   "year": 1961,
+   "type": "journal-article",
+   "container": "Journal of Geophysical Research",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1037/h0046162": {
+   "status": 200,
+   "title": "On the psychophysical law.",
+   "authors": [
+    "Stevens"
+   ],
+   "year": 1957,
+   "type": "journal-article",
+   "container": "Psychological Review",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1038/217624a0": {
+   "status": 200,
+   "title": "Evolutionary Rate at the Molecular Level",
+   "authors": [
+    "KIMURA"
+   ],
+   "year": 1968,
+   "type": "journal-article",
+   "container": "Nature",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1038/227561a0": {
+   "status": 200,
+   "title": "Central Dogma of Molecular Biology",
+   "authors": [
+    "CRICK"
+   ],
+   "year": 1970,
+   "type": "journal-article",
+   "container": "Nature",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1038/236": {
+   "status": 200,
+   "title": "The metabolic cost of neural information",
+   "authors": [
+    "Laughlin",
+    "de Ruyter van Steveninck",
+    "Anderson"
+   ],
+   "year": 1998,
+   "type": "journal-article",
+   "container": "Nature Neuroscience",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1038/266271a0": {
+   "status": 200,
+   "title": "Proton pump coupled to cytochrome c oxidase in mitochondria",
+   "authors": [
+    "WIKSTROM"
+   ],
+   "year": 1977,
+   "type": "journal-article",
+   "container": "Nature",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1038/317505a0": {
+   "status": 200,
+   "title": "Cosmological experiments in superfluid helium?",
+   "authors": [
+    "Zurek"
+   ],
+   "year": 1985,
+   "type": "journal-article",
+   "container": "Nature",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1038/417166a": {
+   "status": 200,
+   "title": "Allometric cascade as a unifying principle of body mass effects on metabolism",
+   "authors": [
+    "Darveau",
+    "Suarez",
+    "Andrews",
+    "Hochachka"
+   ],
+   "year": 2002,
+   "type": "journal-article",
+   "container": "Nature",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1038/421713a": {
+   "status": 200,
+   "title": "Why does metabolic rate scale with body size?",
+   "authors": [
+    "West",
+    "Savage",
+    "Gillooly",
+    "Enquist"
+   ],
+   "year": 2003,
+   "type": "journal-article",
+   "container": "Nature",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1038/421713b": {
+   "status": 200,
+   "title": "Allometric cascades",
+   "authors": [
+    "Banavar",
+    "Damuth",
+    "Maritan",
+    "Rinaldo"
+   ],
+   "year": 2003,
+   "type": "journal-article",
+   "container": "Nature",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1038/421714a": {
+   "status": 200,
+   "title": "Why does metabolic rate scale with body size?/Allometric cascades",
+   "authors": [
+    "Darveau",
+    "Suarez",
+    "Andrews",
+    "Hochachka"
+   ],
+   "year": 2003,
+   "type": "journal-article",
+   "container": "Nature",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1038/nature08227": {
+   "status": 200,
+   "title": "Early-warning signals for critical transitions",
+   "authors": [
+    "Scheffer",
+    "Bascompte",
+    "Brock",
+    "Brovkin"
+   ],
+   "year": 2009,
+   "type": "journal-article",
+   "container": "Nature",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1038/nature08920": {
+   "status": 200,
+   "title": "Curvature in metabolic scaling",
+   "authors": [
+    "Kolokotrones",
+    "Van Savage",
+    "Deeds",
+    "Fontana"
+   ],
+   "year": 2010,
+   "type": "journal-article",
+   "container": "Nature",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1038/nature09250": {
+   "status": 200,
+   "title": "The size of the proton",
+   "authors": [
+    "Pohl",
+    "Antognini",
+    "Nez",
+    "Amaro"
+   ],
+   "year": 2010,
+   "type": "journal-article",
+   "container": "Nature",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1038/nature10872": {
+   "status": 200,
+   "title": "Experimental verification of Landauer’s principle linking information and thermodynamics",
+   "authors": [
+    "Bérut",
+    "Arakelyan",
+    "Petrosyan",
+    "Ciliberto"
+   ],
+   "year": 2012,
+   "type": "journal-article",
+   "container": "Nature",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1038/nnano.2015.250": {
+   "status": 200,
+   "title": "Dissipative adaptation in driven self-assembly",
+   "authors": [
+    "England"
+   ],
+   "year": 2015,
+   "type": "journal-article",
+   "container": "Nature Nanotechnology",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1038/nphys2276": {
+   "status": 200,
+   "title": "The energy–speed–accuracy trade-off in sensory adaptation",
+   "authors": [
+    "Lan",
+    "Sartori",
+    "Neumann",
+    "Sourjik"
+   ],
+   "year": 2012,
+   "type": "journal-article",
+   "container": "Nature Physics",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1038/nphys3412": {
+   "status": 200,
+   "title": "The free-energy cost of accurate biochemical oscillations",
+   "authors": [
+    "Cao",
+    "Wang",
+    "Ouyang",
+    "Tu"
+   ],
+   "year": 2015,
+   "type": "journal-article",
+   "container": "Nature Physics",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1038/s41467-022-30705-w": {
+   "status": 200,
+   "title": "Relative, local and global dimension in complex networks",
+   "authors": [
+    "Peach",
+    "Arnaudon",
+    "Barahona"
+   ],
+   "year": 2022,
+   "type": "journal-article",
+   "container": "Nature Communications",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1038/s41467-023-42020-z": {
+   "status": 200,
+   "title": "Predicting discrete-time bifurcations with deep learning",
+   "authors": [
+    "Bury",
+    "Dylewsky",
+    "Bauch",
+    "Anand"
+   ],
+   "year": 2023,
+   "type": "journal-article",
+   "container": "Nature Communications",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1038/s41467-023-43348-2": {
+   "status": 200,
+   "title": "Gravitationally induced decoherence vs space-time diffusion: testing the quantum nature of gravity",
+   "authors": [
+    "Oppenheim",
+    "Sparaciari",
+    "Šoda",
+    "Weller-Davies"
+   ],
+   "year": 2023,
+   "type": "journal-article",
+   "container": "Nature Communications",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1038/s41467-026-78187-4": {
+   "status": 200,
+   "title": "Test of the gravitational interaction between milligram masses using a miniature torsion pendulum",
+   "authors": [
+    "An",
+    "Tan",
+    "Dong",
+    "Qin"
+   ],
+   "year": 2026,
+   "type": "journal-article",
+   "container": "Nature Communications",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1038/s41567-019-0701-7": {
+   "status": 200,
+   "title": "The energy cost and optimal design for synchronization of coupled molecular oscillators",
+   "authors": [
+    "Zhang",
+    "Cao",
+    "Ouyang",
+    "Tu"
+   ],
+   "year": 2019,
+   "type": "journal-article",
+   "container": "Nature Physics",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1038/s41567-019-0702-6": {
+   "status": 200,
+   "title": "Thermodynamic uncertainty relations constrain non-equilibrium fluctuations",
+   "authors": [
+    "Horowitz",
+    "Gingrich"
+   ],
+   "year": 2019,
+   "type": "journal-article",
+   "container": "Nature Physics",
+   "updates": [
+    {
+     "notice": "10.1038/s41567-020-0853-5",
+     "type": "correction",
+     "label": "Correction",
+     "source": "publisher",
+     "date": "2020-03-09T00:00:00Z"
+    }
+   ],
+   "updates_status": 200
+  },
+  "10.1038/s41567-020-1008-4": {
+   "status": 200,
+   "title": "Underground test of gravity-related wave function collapse",
+   "authors": [
+    "Donadi",
+    "Piscicchia",
+    "Curceanu",
+    "Diósi"
+   ],
+   "year": 2020,
+   "type": "journal-article",
+   "container": "Nature Physics",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1038/s41567-021-01380-3": {
+   "status": 200,
+   "title": "Escherichia coli chemotaxis is information limited",
+   "authors": [
+    "Mattingly",
+    "Kamino",
+    "Machta",
+    "Emonet"
+   ],
+   "year": 2021,
+   "type": "journal-article",
+   "container": "Nature Physics",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1038/s41567-025-03111-4": {
+   "status": 200,
+   "title": "E. coli chemosensing accuracy is not limited by stochastic molecule arrivals",
+   "authors": [
+    "Mattingly",
+    "Kamino",
+    "Ong",
+    "Kottou"
+   ],
+   "year": 2026,
+   "type": "journal-article",
+   "container": "Nature Physics",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1038/s41586-025-09595-7": {
+   "status": 200,
+   "title": "Classical theories of gravity produce entanglement",
+   "authors": [
+    "Aziz",
+    "Howl"
+   ],
+   "year": 2025,
+   "type": "journal-article",
+   "container": "Nature",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1038/s41586-025-09917-9": {
+   "status": 200,
+   "title": "Probing quantum mechanics with nanoparticle matter-wave interferometry",
+   "authors": [
+    "Pedalino",
+    "Ramírez-Galindo",
+    "Ferstl",
+    "Hornberger"
+   ],
+   "year": 2026,
+   "type": "journal-article",
+   "container": "Nature",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1038/s41598-018-19853-6": {
+   "status": 200,
+   "title": "On the thermodynamic origin of metabolic scaling",
+   "authors": [
+    "Ballesteros",
+    "Martinez",
+    "Luque",
+    "Lacasa"
+   ],
+   "year": 2018,
+   "type": "journal-article",
+   "container": "Scientific Reports",
+   "updates": [
+    {
+     "notice": "10.1038/s41598-018-30973-x",
+     "type": "correction",
+     "label": "Correction",
+     "source": "publisher",
+     "date": "2018-08-21T00:00:00Z"
+    }
+   ],
+   "updates_status": 200
+  },
+  "10.1038/s41598-019-38961-5": {
+   "status": 200,
+   "title": "Eigenvalues of the covariance matrix as early warning signals for critical transitions in ecological systems",
+   "authors": [
+    "Chen",
+    "O’Dea",
+    "Drake",
+    "Epureanu"
+   ],
+   "year": 2019,
+   "type": "journal-article",
+   "container": "Scientific Reports",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1038/s41598-021-87839-y": {
+   "status": 200,
+   "title": "Evaluating the performance of multivariate indicators of resilience loss",
+   "authors": [
+    "Weinans",
+    "Quax",
+    "van Nes",
+    "Leemput"
+   ],
+   "year": 2021,
+   "type": "journal-article",
+   "container": "Scientific Reports",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1038/s41598-022-17359-w": {
+   "status": 200,
+   "title": "Information flow in first-order potts model phase transition",
+   "authors": [
+    "Brown",
+    "Bossomaier",
+    "Barnett"
+   ],
+   "year": 2022,
+   "type": "journal-article",
+   "container": "Scientific Reports",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1038/s42256-024-00937-0": {
+   "status": 200,
+   "title": "Deep learning for predicting rate-induced tipping",
+   "authors": [
+    "Huang",
+    "Bathiany",
+    "Ashwin",
+    "Boers"
+   ],
+   "year": 2024,
+   "type": "journal-article",
+   "container": "Nature Machine Intelligence",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1038/srep00342": {
+   "status": 200,
+   "title": "Detecting early-warning signals for sudden deterioration of complex diseases by dynamical network biomarkers",
+   "authors": [
+    "Chen",
+    "Liu",
+    "Liu",
+    "Li"
+   ],
+   "year": 2012,
+   "type": "journal-article",
+   "container": "Scientific Reports",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1051/0004-6361/201628130": {
+   "status": 200,
+   "title": "Effects of flare definitions on the statistics of derived flare distributions",
+   "authors": [
+    "Ryan",
+    "Dominique",
+    "Seaton",
+    "Stegen"
+   ],
+   "year": 2016,
+   "type": "journal-article",
+   "container": "Astronomy &amp; Astrophysics",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1051/0004-6361/201833910": {
+   "status": 200,
+   "title": "<i>Planck</i>\n                    2018 results",
+   "authors": [
+    "",
+    "Aghanim",
+    "Akrami",
+    "Ashdown"
+   ],
+   "year": 2020,
+   "type": "journal-article",
+   "container": "Astronomy &amp; Astrophysics",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1051/anphys/192510030022": {
+   "status": 200,
+   "title": "Recherches sur la théorie des Quanta",
+   "authors": [
+    "De Broglie"
+   ],
+   "year": 1925,
+   "type": "journal-article",
+   "container": "Annales de Physique",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1051/jphyslet:019820043017062500": {
+   "status": 200,
+   "title": "Density of states on fractals : « fractons »",
+   "authors": [
+    "Alexander",
+    "Orbach"
+   ],
+   "year": 1982,
+   "type": "journal-article",
+   "container": "Journal de Physique Lettres",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1051/jphyslet:0198300440101300": {
+   "status": 200,
+   "title": "Random walks on fractal structures and percolation clusters",
+   "authors": [
+    "Rammal",
+    "Toulouse"
+   ],
+   "year": 1983,
+   "type": "journal-article",
+   "container": "Journal de Physique Lettres",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1063/1.4818538": {
+   "status": 200,
+   "title": "Statistical physics of self-replication",
+   "authors": [
+    "England"
+   ],
+   "year": 2013,
+   "type": "journal-article",
+   "container": "The Journal of Chemical Physics",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1063/1.4923066": {
+   "status": 200,
+   "title": "Perspective: Sloppiness and emergent theories in physics, biology, and beyond",
+   "authors": [
+    "Transtrum",
+    "Machta",
+    "Brown",
+    "Daniels"
+   ],
+   "year": 2015,
+   "type": "journal-article",
+   "container": "The Journal of Chemical Physics",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1063/1.531249": {
+   "status": 200,
+   "title": "The world as a hologram",
+   "authors": [
+    "Susskind"
+   ],
+   "year": 1995,
+   "type": "journal-article",
+   "container": "Journal of Mathematical Physics",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1073/pnas.0504321102": {
+   "status": 200,
+   "title": "Physical limits to biochemical signaling",
+   "authors": [
+    "Bialek",
+    "Setayeshgar"
+   ],
+   "year": 2005,
+   "type": "journal-article",
+   "container": "Proceedings of the National Academy of Sciences",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1073/pnas.0610172104": {
+   "status": 200,
+   "title": "Growth, innovation, scaling, and the pace of life in cities",
+   "authors": [
+    "Bettencourt",
+    "Lobo",
+    "Helbing",
+    "Kühnert"
+   ],
+   "year": 2007,
+   "type": "journal-article",
+   "container": "Proceedings of the National Academy of Sciences",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1073/pnas.0706292104": {
+   "status": 200,
+   "title": "ATPase activity of KaiC determines the basic timing for circadian clock of cyanobacteria",
+   "authors": [
+    "Terauchi",
+    "Kitayama",
+    "Nishiwaki",
+    "Miwa"
+   ],
+   "year": 2007,
+   "type": "journal-article",
+   "container": "Proceedings of the National Academy of Sciences",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1073/pnas.0802049105": {
+   "status": 200,
+   "title": "Nonequilibrium generation of information in copolymerization processes",
+   "authors": [
+    "Andrieux",
+    "Gaspard"
+   ],
+   "year": 2008,
+   "type": "journal-article",
+   "container": "Proceedings of the National Academy of Sciences",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1073/pnas.11.7.436": {
+   "status": 200,
+   "title": "The Principle of Microscopic Reversibility",
+   "authors": [
+    "Tolman"
+   ],
+   "year": 1925,
+   "type": "journal-article",
+   "container": "Proceedings of the National Academy of Sciences",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1073/pnas.1106787108": {
+   "status": 200,
+   "title": "Thermodynamic efficiency and mechanochemical coupling of F\n                    <sub>1</sub>\n                    -ATPase",
+   "authors": [
+    "Toyabe",
+    "Watanabe-Nakayama",
+    "Okamoto",
+    "Kudo"
+   ],
+   "year": 2011,
+   "type": "journal-article",
+   "container": "Proceedings of the National Academy of Sciences",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1073/pnas.1119911109": {
+   "status": 200,
+   "title": "Speed, dissipation, and error in kinetic proofreading",
+   "authors": [
+    "Murugan",
+    "Huse",
+    "Leibler"
+   ],
+   "year": 2012,
+   "type": "journal-article",
+   "container": "Proceedings of the National Academy of Sciences",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1073/pnas.1411524111": {
+   "status": 200,
+   "title": "Optimal resource allocation in cellular sensing systems",
+   "authors": [
+    "Govern",
+    "ten Wolde"
+   ],
+   "year": 2014,
+   "type": "journal-article",
+   "container": "Proceedings of the National Academy of Sciences",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1073/pnas.15.3.168": {
+   "status": 200,
+   "title": "A relation between distance and radial velocity among extra-galactic nebulae",
+   "authors": [
+    "Hubble"
+   ],
+   "year": 1929,
+   "type": "journal-article",
+   "container": "Proceedings of the National Academy of Sciences",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1073/pnas.1614838114": {
+   "status": 200,
+   "title": "Elucidating interplay of speed and accuracy in biological error correction",
+   "authors": [
+    "Banerjee",
+    "Kolomeisky",
+    "Igoshin"
+   ],
+   "year": 2017,
+   "type": "journal-article",
+   "container": "Proceedings of the National Academy of Sciences",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1073/pnas.17.2.656": {
+   "status": 200,
+   "title": "Proof of the Ergodic Theorem",
+   "authors": [
+    "Birkhoff"
+   ],
+   "year": 1931,
+   "type": "journal-article",
+   "container": "Proceedings of the National Academy of Sciences",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1073/pnas.1715306115": {
+   "status": 200,
+   "title": "Maximizing the information learned from finite data selects a simple model",
+   "authors": [
+    "Mattingly",
+    "Transtrum",
+    "Abbott",
+    "Machta"
+   ],
+   "year": 2018,
+   "type": "journal-article",
+   "container": "Proceedings of the National Academy of Sciences",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1073/pnas.1903070116": {
+   "status": 200,
+   "title": "Reconciling modern machine-learning practice and the classical bias–variance trade-off",
+   "authors": [
+    "Belkin",
+    "Hsu",
+    "Ma",
+    "Mandal"
+   ],
+   "year": 2019,
+   "type": "journal-article",
+   "container": "Proceedings of the National Academy of Sciences",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1073/pnas.1907378117": {
+   "status": 200,
+   "title": "Benign overfitting in linear regression",
+   "authors": [
+    "Bartlett",
+    "Long",
+    "Lugosi",
+    "Tsigler"
+   ],
+   "year": 2020,
+   "type": "journal-article",
+   "container": "Proceedings of the National Academy of Sciences",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1073/pnas.2001875117": {
+   "status": 200,
+   "title": "A brief prehistory of double descent",
+   "authors": [
+    "Loog",
+    "Viering",
+    "Mey",
+    "Krijthe"
+   ],
+   "year": 2020,
+   "type": "journal-article",
+   "container": "Proceedings of the National Academy of Sciences",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1073/pnas.2026786118": {
+   "status": 200,
+   "title": "Physical bioenergetics: Energy fluxes, budgets, and constraints in cells",
+   "authors": [
+    "Yang",
+    "Heinemann",
+    "Howard",
+    "Huber"
+   ],
+   "year": 2021,
+   "type": "journal-article",
+   "container": "Proceedings of the National Academy of Sciences",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1073/pnas.2106140118": {
+   "status": 200,
+   "title": "Deep learning for early warning signals of tipping points",
+   "authors": [
+    "Bury",
+    "Sujith",
+    "Pavithran",
+    "Scheffer"
+   ],
+   "year": 2021,
+   "type": "journal-article",
+   "container": "Proceedings of the National Academy of Sciences",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1073/pnas.2215667120": {
+   "status": 200,
+   "title": "Entropy-based early detection of critical transitions in spatial vegetation fields",
+   "authors": [
+    "Tirabassi",
+    "Masoller"
+   ],
+   "year": 2022,
+   "type": "journal-article",
+   "container": "Proceedings of the National Academy of Sciences",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1073/pnas.71.10.4135": {
+   "status": 200,
+   "title": "Kinetic Proofreading: A New Mechanism for Reducing Errors in Biosynthetic Processes Requiring High Specificity",
+   "authors": [
+    "Hopfield"
+   ],
+   "year": 1974,
+   "type": "journal-article",
+   "container": "Proceedings of the National Academy of Sciences",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1080/00107510500052444": {
+   "status": 200,
+   "title": "Power laws, Pareto distributions and Zipf's law",
+   "authors": [
+    "Newman"
+   ],
+   "year": 2005,
+   "type": "journal-article",
+   "container": "Contemporary Physics",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1080/00411457108231446": {
+   "status": 200,
+   "title": "Invariant variation problems",
+   "authors": [
+    "Noether"
+   ],
+   "year": 1971,
+   "type": "journal-article",
+   "container": "Transport Theory and Statistical Physics",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1086/294632": {
+   "status": 200,
+   "title": "The Variation of Certain Speculative Prices",
+   "authors": [
+    "Mandelbrot"
+   ],
+   "year": 1963,
+   "type": "journal-article",
+   "container": "The Journal of Business",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1086/401873": {
+   "status": 200,
+   "title": "Quantitative Laws in Metabolism and Growth",
+   "authors": [
+    "von Bertalanffy"
+   ],
+   "year": 1957,
+   "type": "journal-article",
+   "container": "The Quarterly Review of Biology",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1086/692326": {
+   "status": 200,
+   "title": "The Evolution of Energetic Scaling across the Vertebrate Tree of Life",
+   "authors": [
+    "Uyeda",
+    "Pennell",
+    "Miller",
+    "Maia"
+   ],
+   "year": 2017,
+   "type": "journal-article",
+   "container": "The American Naturalist",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1088/0034-4885/73/4/046901": {
+   "status": 200,
+   "title": "Thermodynamical aspects of gravity: new insights",
+   "authors": [
+    "Padmanabhan"
+   ],
+   "year": 2010,
+   "type": "journal-article",
+   "container": "Reports on Progress in Physics",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1088/0034-4885/75/12/126001": {
+   "status": 200,
+   "title": "Stochastic thermodynamics, fluctuation theorems and molecular machines",
+   "authors": [
+    "Seifert"
+   ],
+   "year": 2012,
+   "type": "journal-article",
+   "container": "Reports on Progress in Physics",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1088/0305-4470/38/8/R01": {
+   "status": 200,
+   "title": "Random walks on graphs: ideas, techniques and results",
+   "authors": [
+    "Burioni",
+    "Cassi"
+   ],
+   "year": 2005,
+   "type": "journal-article",
+   "container": "Journal of Physics A: Mathematical and General",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1088/0305-4470/9/8/029": {
+   "status": 200,
+   "title": "Topology of cosmic domains and strings",
+   "authors": [
+    "Kibble"
+   ],
+   "year": 1976,
+   "type": "journal-article",
+   "container": "Journal of Physics A: Mathematical and General",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1088/1126-6708/1999/07/004": {
+   "status": 200,
+   "title": "A covariant entropy conjecture",
+   "authors": [
+    "Bousso"
+   ],
+   "year": 1999,
+   "type": "journal-article",
+   "container": "Journal of High Energy Physics",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1088/1126-6708/2009/06/021": {
+   "status": 200,
+   "title": "Ten proofs of the generalized second law",
+   "authors": [
+    "Wall"
+   ],
+   "year": 2009,
+   "type": "journal-article",
+   "container": "Journal of High Energy Physics",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1088/1361-6382/aa8535": {
+   "status": 200,
+   "title": "Dimension and dimensional reduction in quantum gravity",
+   "authors": [
+    "Carlip"
+   ],
+   "year": 2017,
+   "type": "journal-article",
+   "container": "Classical and Quantum Gravity",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1088/1361-6382/aac72f": {
+   "status": 200,
+   "title": "Gravity is not a pairwise local classical channel",
+   "authors": [
+    "Altamirano",
+    "Corona-Ugalde",
+    "Mann",
+    "Zych"
+   ],
+   "year": 2018,
+   "type": "journal-article",
+   "container": "Classical and Quantum Gravity",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1088/1361-6382/ae6f62": {
+   "status": 200,
+   "title": "A demonstration that classical gravity does not produce entanglement",
+   "authors": [
+    "Schneider",
+    "Huggett",
+    "Linnemann"
+   ],
+   "year": 2026,
+   "type": "journal-article",
+   "container": "Classical and Quantum Gravity",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1088/1361-6633/aca6f8": {
+   "status": 200,
+   "title": "Information geometry for multiparameter models: new perspectives on the origin of simplicity",
+   "authors": [
+    "Quinn",
+    "Abbott",
+    "Transtrum",
+    "Machta"
+   ],
+   "year": 2022,
+   "type": "journal-article",
+   "container": "Reports on Progress in Physics",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1088/1367-2630/16/11/115007": {
+   "status": 200,
+   "title": "The Schrödinger–Newton equation and its foundations",
+   "authors": [
+    "Bahrami",
+    "Großardt",
+    "Donadi",
+    "Bassi"
+   ],
+   "year": 2014,
+   "type": "journal-article",
+   "container": "New Journal of Physics",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1088/1367-2630/16/6/065020": {
+   "status": 200,
+   "title": "A classical channel model for gravitational decoherence",
+   "authors": [
+    "Kafri",
+    "Taylor",
+    "Milburn"
+   ],
+   "year": 2014,
+   "type": "journal-article",
+   "container": "New Journal of Physics",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1088/1742-5468/ac3a74": {
+   "status": 200,
+   "title": "Deep double descent: where bigger models and more data hurt*",
+   "authors": [
+    "Nakkiran",
+    "Kaplun",
+    "Bansal",
+    "Yang"
+   ],
+   "year": 2021,
+   "type": "journal-article",
+   "container": "Journal of Statistical Mechanics: Theory and Experiment",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1088/2632-072X/aea2ff": {
+   "status": 200,
+   "title": "Evaluating the skill of a geometric early warning for tipping in a rapidly forced nonlinear system",
+   "authors": [
+    "Ritchie",
+    "Kachhara",
+    "Ashwin"
+   ],
+   "year": 2026,
+   "type": "journal-article",
+   "container": "Journal of Physics: Complexity",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1090/S0002-9947-1965-0170805-7": {
+   "status": 200,
+   "title": "On the computational complexity of algorithms",
+   "authors": [
+    "Hartmanis",
+    "Stearns"
+   ],
+   "year": 1965,
+   "type": "journal-article",
+   "container": "Transactions of the American Mathematical Society",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1093/mnras/stt1357": {
+   "status": 200,
+   "title": "Exoplanet predictions based on the generalized Titius–Bode relation",
+   "authors": [
+    "Bovaird",
+    "Lineweaver"
+   ],
+   "year": 2013,
+   "type": "journal-article",
+   "container": "Monthly Notices of the Royal Astronomical Society",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1093/mnras/stw3192": {
+   "status": 200,
+   "title": "First test of Verlinde's theory of emergent gravity using weak gravitational lensing measurements",
+   "authors": [
+    "Brouwer",
+    "Visser",
+    "Dvornik",
+    "Hoekstra"
+   ],
+   "year": 2016,
+   "type": "journal-article",
+   "container": "Monthly Notices of the Royal Astronomical Society",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1093/oxfordjournals.beheco.a000381": {
+   "status": 200,
+   "title": "State dependent behavior and the Marginal Value Theorem",
+   "authors": [
+    "Nonacs"
+   ],
+   "year": 2001,
+   "type": "journal-article",
+   "container": "Behavioral Ecology",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1097/00004647-200110000-00001": {
+   "status": 200,
+   "title": "An Energy Budget for Signaling in the Grey Matter of the Brain",
+   "authors": [
+    "Attwell",
+    "Laughlin"
+   ],
+   "year": 2001,
+   "type": "journal-article",
+   "container": "Journal of Cerebral Blood Flow &amp; Metabolism",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1098/rsif.2012.0125": {
+   "status": 200,
+   "title": "Quantifying limits to detection of early warning for critical transitions",
+   "authors": [
+    "Boettiger",
+    "Hastings"
+   ],
+   "year": 2012,
+   "type": "journal-article",
+   "container": "Journal of The Royal Society Interface",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1098/rsif.2021.0883": {
+   "status": 200,
+   "title": "The energy cost and optimal design of networks for biological discrimination",
+   "authors": [
+    "Yu",
+    "Kolomeisky",
+    "Igoshin"
+   ],
+   "year": 2022,
+   "type": "journal-article",
+   "container": "Journal of The Royal Society Interface",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1098/rsos.211475": {
+   "status": 200,
+   "title": "Machine learning methods trained on simple models can predict critical transitions in complex natural systems",
+   "authors": [
+    "Deb",
+    "Sidheekh",
+    "Clements",
+    "Krishnan"
+   ],
+   "year": 2022,
+   "type": "journal-article",
+   "container": "Royal Society Open Science",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1098/rsos.242240": {
+   "status": 200,
+   "title": "Deep learning for predicting the occurrence of tipping points",
+   "authors": [
+    "Zhuge",
+    "Li",
+    "Chen"
+   ],
+   "year": 2025,
+   "type": "journal-article",
+   "container": "Royal Society Open Science",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1098/rspa.1913.0040": {
+   "status": 200,
+   "title": "The reflection of X-rays by crystals",
+   "authors": [
+    "Bragg",
+    "Bragg"
+   ],
+   "year": 1913,
+   "type": "journal-article",
+   "container": "Proceedings of the Royal Society of London. Series A, Containing Papers of a Mathematical and Physical Character",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1098/rspb.2012.2085": {
+   "status": 200,
+   "title": "Early warning signals and the prosecutor's fallacy",
+   "authors": [
+    "Boettiger",
+    "Hastings"
+   ],
+   "year": 2012,
+   "type": "journal-article",
+   "container": "Proceedings of the Royal Society B: Biological Sciences",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1098/rsta.2011.0306": {
+   "status": 200,
+   "title": "Tipping points in open systems: bifurcation, noise-induced and rate-dependent examples in the climate system",
+   "authors": [
+    "Ashwin",
+    "Wieczorek",
+    "Vitolo",
+    "Cox"
+   ],
+   "year": 2012,
+   "type": "journal-article",
+   "container": "Philosophical Transactions of the Royal Society A: Mathematical, Physical and Engineering Sciences",
+   "updates": [
+    {
+     "notice": "10.1098/rsta.2013.0098",
+     "type": "correction",
+     "label": "Correction",
+     "source": "publisher",
+     "date": "2013-07-13T00:00:00Z"
+    }
+   ],
+   "updates_status": 200
+  },
+  "10.1098/rsta.2016.0343": {
+   "status": 200,
+   "title": "The thermodynamic efficiency of computations made in cells across the range of life",
+   "authors": [
+    "Kempes",
+    "Wolpert",
+    "Cohen",
+    "Pérez-Mercader"
+   ],
+   "year": 2017,
+   "type": "journal-article",
+   "container": "Philosophical Transactions of the Royal Society A: Mathematical, Physical and Engineering Sciences",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1098/rstb.2007.2230": {
+   "status": 200,
+   "title": "From empirical patterns to theory: a formal metabolic theory of life",
+   "authors": [
+    "Sousa",
+    "Domingos",
+    "Kooijman"
+   ],
+   "year": 2008,
+   "type": "journal-article",
+   "container": "Philosophical Transactions of the Royal Society B: Biological Sciences",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1098/rstl.1763.0053": {
+   "status": 200,
+   "title": "LII. An essay towards solving a problem in the doctrine of chances. By the late Rev. Mr. Bayes, F. R. S. communicated by Mr. Price, in a letter to John Canton, A. M. F. R. S",
+   "authors": [
+    "Bayes"
+   ],
+   "year": 1763,
+   "type": "journal-article",
+   "container": "Philosophical Transactions of the Royal Society of London",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1098/rstl.1803.0004": {
+   "status": 200,
+   "title": "III. Experiments on the quantity of gases absorbed by water, at different temperatures, and under different pressures",
+   "authors": [],
+   "year": 1803,
+   "type": "journal-article",
+   "container": "Philosophical Transactions of the Royal Society of London",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1098/rstl.1850.0004": {
+   "status": 200,
+   "title": "III. On the mechanical equivalent of heat",
+   "authors": [
+    "Joule"
+   ],
+   "year": 1850,
+   "type": "journal-article",
+   "container": "Philosophical Transactions of the Royal Society of London",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1103/2jm3-4976": {
+   "status": 200,
+   "title": "Challenging Spontaneous Quantum Collapse with the XENONnT Dark Matter Detector",
+   "authors": [
+    "Aprile",
+    "Aalbers",
+    "Abe",
+    "Ahmed Maouloud"
+   ],
+   "year": 2026,
+   "type": "journal-article",
+   "container": "Physical Review Letters",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1103/2rcd-dzcf": {
+   "status": 200,
+   "title": "Covariant Path Integrals for Quantum Fields Backreacting on Classical Space-Time",
+   "authors": [
+    "Oppenheim",
+    "Weller-Davies"
+   ],
+   "year": 2026,
+   "type": "journal-article",
+   "container": "Physical Review X",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1103/87dc-qt73": {
+   "status": 200,
+   "title": "Existing experiments suffice to indirectly verify the quantum essence of gravity",
+   "authors": [
+    "Plávala"
+   ],
+   "year": 2026,
+   "type": "journal-article",
+   "container": "Physical Review D",
+   "updates": [
+    {
+     "notice": "10.1103/87dc-qt73",
+     "type": "correction",
+     "label": "Correction",
+     "source": "publisher",
+     "date": "2026-09-11T00:00:00Z"
+    }
+   ],
+   "updates_status": 200
+  },
+  "10.1103/PhysRev.106.620": {
+   "status": 200,
+   "title": "Information Theory and Statistical Mechanics",
+   "authors": [
+    "Jaynes"
+   ],
+   "year": 1957,
+   "type": "journal-article",
+   "container": "Physical Review",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1103/PhysRev.108.171": {
+   "status": 200,
+   "title": "Information Theory and Statistical Mechanics. II",
+   "authors": [
+    "Jaynes"
+   ],
+   "year": 1957,
+   "type": "journal-article",
+   "container": "Physical Review",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1103/PhysRev.30.705": {
+   "status": 200,
+   "title": "Diffraction of Electrons by a Crystal of Nickel",
+   "authors": [
+    "Davisson",
+    "Germer"
+   ],
+   "year": 1927,
+   "type": "journal-article",
+   "container": "Physical Review",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1103/PhysRev.34.163": {
+   "status": 200,
+   "title": "The Uncertainty Principle",
+   "authors": [
+    "Robertson"
+   ],
+   "year": 1929,
+   "type": "journal-article",
+   "container": "Physical Review",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1103/PhysRev.37.405": {
+   "status": 200,
+   "title": "Reciprocal Relations in Irreversible Processes. I.",
+   "authors": [
+    "Onsager"
+   ],
+   "year": 1931,
+   "type": "journal-article",
+   "container": "Physical Review",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1103/PhysRev.38.2265": {
+   "status": 200,
+   "title": "Reciprocal Relations in Irreversible Processes. II.",
+   "authors": [
+    "Onsager"
+   ],
+   "year": 1931,
+   "type": "journal-article",
+   "container": "Physical Review",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1103/PhysRev.58.716": {
+   "status": 200,
+   "title": "The Connection Between Spin and Statistics",
+   "authors": [
+    "Pauli"
+   ],
+   "year": 1940,
+   "type": "journal-article",
+   "container": "Physical Review",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1103/PhysRev.83.34": {
+   "status": 200,
+   "title": "Irreversibility and Generalized Noise",
+   "authors": [
+    "Callen",
+    "Welton"
+   ],
+   "year": 1951,
+   "type": "journal-article",
+   "container": "Physical Review",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1103/PhysRev.95.1300": {
+   "status": 200,
+   "title": "Quantum Electrodynamics at Small Distances",
+   "authors": [
+    "Gell-Mann",
+    "Low"
+   ],
+   "year": 1954,
+   "type": "journal-article",
+   "container": "Physical Review",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1103/PhysRevA.20.1608": {
+   "status": 200,
+   "title": "Thermodynamics: A Riemannian geometric model",
+   "authors": [
+    "Ruppeiner"
+   ],
+   "year": 1979,
+   "type": "journal-article",
+   "container": "Physical Review A",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1103/PhysRevA.40.1165": {
+   "status": 200,
+   "title": "Models for universal reduction of macroscopic quantum fluctuations",
+   "authors": [
+    "Diósi"
+   ],
+   "year": 1989,
+   "type": "journal-article",
+   "container": "Physical Review A",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1103/PhysRevB.4.3174": {
+   "status": 200,
+   "title": "Renormalization Group and Critical Phenomena. I. Renormalization Group and the Kadanoff Scaling Picture",
+   "authors": [
+    "Wilson"
+   ],
+   "year": 1971,
+   "type": "journal-article",
+   "container": "Physical Review B",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1103/PhysRevB.4.3184": {
+   "status": 200,
+   "title": "Renormalization Group and Critical Phenomena. II. Phase-Space Cell Analysis of Critical Behavior",
+   "authors": [
+    "Wilson"
+   ],
+   "year": 1971,
+   "type": "journal-article",
+   "container": "Physical Review B",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1103/PhysRevD.105.024029": {
+   "status": 200,
+   "title": "Newton, entanglement, and the graviton",
+   "authors": [
+    "Carney"
+   ],
+   "year": 2022,
+   "type": "journal-article",
+   "container": "Physical Review D",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1103/PhysRevD.105.086001": {
+   "status": 200,
+   "title": "Gravitationally mediated entanglement: Newtonian field versus gravitons",
+   "authors": [
+    "Danielson",
+    "Satishchandran",
+    "Wald"
+   ],
+   "year": 2022,
+   "type": "journal-article",
+   "container": "Physical Review D",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1103/PhysRevD.108.L101702": {
+   "status": 200,
+   "title": "What gravity mediated entanglement can really tell us about quantum gravity",
+   "authors": [
+    "Martín-Martínez",
+    "Perche"
+   ],
+   "year": 2023,
+   "type": "journal-article",
+   "container": "Physical Review D",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1103/PhysRevD.111.066001": {
+   "status": 200,
+   "title": "Gravity from entropy",
+   "authors": [
+    "Bianconi"
+   ],
+   "year": 2025,
+   "type": "journal-article",
+   "container": "Physical Review D",
+   "updates": [
+    {
+     "notice": "10.1103/physrevd.111.066001",
+     "type": "correction",
+     "label": "Correction",
+     "source": "publisher",
+     "date": "2025-07-14T00:00:00Z"
+    },
+    {
+     "notice": "10.1103/physrevd.111.066001",
+     "type": "correction",
+     "label": "Correction",
+     "source": "publisher",
+     "date": "2026-03-19T00:00:00Z"
+    }
+   ],
+   "updates_status": 200
+  },
+  "10.1103/PhysRevD.111.L121101": {
+   "status": 200,
+   "title": "Diósi-Penrose model of classical gravity predicts gravitationally induced entanglement",
+   "authors": [
+    "Trillo",
+    "Navascués"
+   ],
+   "year": 2025,
+   "type": "journal-article",
+   "container": "Physical Review D",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1103/PhysRevD.14.870": {
+   "status": 200,
+   "title": "Notes on black-hole evaporation",
+   "authors": [
+    "Unruh"
+   ],
+   "year": 1976,
+   "type": "journal-article",
+   "container": "Physical Review D",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1103/PhysRevD.15.2738": {
+   "status": 200,
+   "title": "Cosmological event horizons, thermodynamics, and particle creation",
+   "authors": [
+    "Gibbons",
+    "Hawking"
+   ],
+   "year": 1977,
+   "type": "journal-article",
+   "container": "Physical Review D",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1103/PhysRevD.2.1541": {
+   "status": 200,
+   "title": "Broken Scale Invariance in Scalar Field Theory",
+   "authors": [
+    "Callan"
+   ],
+   "year": 1970,
+   "type": "journal-article",
+   "container": "Physical Review D",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1103/PhysRevD.23.287": {
+   "status": 200,
+   "title": "Universal upper bound on the entropy-to-energy ratio for bounded systems",
+   "authors": [
+    "Bekenstein"
+   ],
+   "year": 1981,
+   "type": "journal-article",
+   "container": "Physical Review D",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1103/PhysRevD.7.2333": {
+   "status": 200,
+   "title": "Black Holes and Entropy",
+   "authors": [
+    "Bekenstein"
+   ],
+   "year": 1973,
+   "type": "journal-article",
+   "container": "Physical Review D",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1103/PhysRevD.83.021502": {
+   "status": 200,
+   "title": "Gravity is not an entropic force",
+   "authors": [
+    "Kobakhidze"
+   ],
+   "year": 2011,
+   "type": "journal-article",
+   "container": "Physical Review D",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1103/PhysRevD.85.104049": {
+   "status": 200,
+   "title": "Proof of the generalized second law for rapidly changing fields and arbitrary horizon slices",
+   "authors": [
+    "Wall"
+   ],
+   "year": 2012,
+   "type": "journal-article",
+   "container": "Physical Review D",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1103/PhysRevD.93.024026": {
+   "status": 200,
+   "title": "Sourcing semiclassical gravity from spontaneously localized quantum matter",
+   "authors": [
+    "Tilloy",
+    "Diósi"
+   ],
+   "year": 2016,
+   "type": "journal-article",
+   "container": "Physical Review D",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1103/PhysRevD.95.124018": {
+   "status": 200,
+   "title": "Covariant version of Verlinde’s emergent gravity",
+   "authors": [
+    "Hossenfelder"
+   ],
+   "year": 2017,
+   "type": "journal-article",
+   "container": "Physical Review D",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1103/PhysRevD.96.108501": {
+   "status": 200,
+   "title": "Comment on “Covariant version of Verlinde’s emergent gravity”",
+   "authors": [
+    "Dai",
+    "Stojkovic"
+   ],
+   "year": 2017,
+   "type": "journal-article",
+   "container": "Physical Review D",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1103/PhysRevD.97.086015": {
+   "status": 200,
+   "title": "Second law of quantum complexity",
+   "authors": [
+    "Brown",
+    "Susskind"
+   ],
+   "year": 2018,
+   "type": "journal-article",
+   "container": "Physical Review D",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1103/PhysRevE.106.014106": {
+   "status": 200,
+   "title": "Universal minimal cost of coherent biochemical oscillations",
+   "authors": [
+    "Oberreiter",
+    "Seifert",
+    "Barato"
+   ],
+   "year": 2022,
+   "type": "journal-article",
+   "container": "Physical Review E",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1103/PhysRevE.51.1006": {
+   "status": 200,
+   "title": "Geometrical aspects of statistical mechanics",
+   "authors": [
+    "Brody",
+    "Rivier"
+   ],
+   "year": 1995,
+   "type": "journal-article",
+   "container": "Physical Review E",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1103/PhysRevE.60.2721": {
+   "status": 200,
+   "title": "Entropy production fluctuation theorem and the nonequilibrium work relation for free energy differences",
+   "authors": [
+    "Crooks"
+   ],
+   "year": 1999,
+   "type": "journal-article",
+   "container": "Physical Review E",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1103/PhysRevE.84.041116": {
+   "status": 200,
+   "title": "Relating Fisher information to order parameters",
+   "authors": [
+    "Prokopenko",
+    "Lizier",
+    "Obst",
+    "Wang"
+   ],
+   "year": 2011,
+   "type": "journal-article",
+   "container": "Physical Review E",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1103/PhysRevE.94.052221": {
+   "status": 200,
+   "title": "Energetics of synchronization in coupled oscillators rotating on circular trajectories",
+   "authors": [
+    "Izumida",
+    "Kori",
+    "Seifert"
+   ],
+   "year": 2016,
+   "type": "journal-article",
+   "container": "Physical Review E",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1103/PhysRevE.95.062409": {
+   "status": 200,
+   "title": "Coherence of biochemical oscillations is bounded by driving force and network topology",
+   "authors": [
+    "Barato",
+    "Seifert"
+   ],
+   "year": 2017,
+   "type": "journal-article",
+   "container": "Physical Review E",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1103/PhysRevE.96.020103": {
+   "status": 200,
+   "title": "Proof of the finite-time thermodynamic uncertainty relation for steady-state currents",
+   "authors": [
+    "Horowitz",
+    "Gingrich"
+   ],
+   "year": 2017,
+   "type": "journal-article",
+   "container": "Physical Review E",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1103/PhysRevLett.102.250602": {
+   "status": 200,
+   "title": "Minimal Energy Cost for Thermodynamic Information Processing: Measurement and Information Erasure",
+   "authors": [
+    "Sagawa",
+    "Ueda"
+   ],
+   "year": 2009,
+   "type": "journal-article",
+   "container": "Physical Review Letters",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1103/PhysRevLett.103.158101": {
+   "status": 200,
+   "title": "Maximum Likelihood and the Single Receptor",
+   "authors": [
+    "Endres",
+    "Wingreen"
+   ],
+   "year": 2009,
+   "type": "journal-article",
+   "container": "Physical Review Letters",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1103/PhysRevLett.103.238701": {
+   "status": 200,
+   "title": "Granger Causality and Transfer Entropy Are Equivalent for Gaussian Variables",
+   "authors": [
+    "Barnett",
+    "Barrett",
+    "Seth"
+   ],
+   "year": 2009,
+   "type": "journal-article",
+   "container": "Physical Review Letters",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1103/PhysRevLett.104.198103": {
+   "status": 200,
+   "title": "Nonequilibrium Energetics of a Single<mml:math xmlns:mml=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mml:msub><mml:mi mathvariant=\"bold\">F</mml:mi><mml:mn>1</mml:mn></mml:msub></mml:math>-ATPase Molecule",
+   "authors": [
+    "Toyabe",
+    "Okamoto",
+    "Watanabe-Nakayama",
+    "Taketani"
+   ],
+   "year": 2010,
+   "type": "journal-article",
+   "container": "Physical Review Letters",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1103/PhysRevLett.110.170401": {
+   "status": 200,
+   "title": "Macroscopic Quantum Mechanics in a Classical Spacetime",
+   "authors": [
+    "Yang",
+    "Miao",
+    "Lee",
+    "Helou"
+   ],
+   "year": 2013,
+   "type": "journal-article",
+   "container": "Physical Review Letters",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1103/PhysRevLett.111.177203": {
+   "status": 200,
+   "title": "Information Flow in a Kinetic Ising Model Peaks in the Disordered Phase",
+   "authors": [
+    "Barnett",
+    "Lizier",
+    "Harré",
+    "Seth"
+   ],
+   "year": 2013,
+   "type": "journal-article",
+   "container": "Physical Review Letters",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1103/PhysRevLett.113.190601": {
+   "status": 200,
+   "title": "High-Precision Test of Landauer’s Principle in a Feedback Trap",
+   "authors": [
+    "Jun",
+    "Gavrilov",
+    "Bechhoefer"
+   ],
+   "year": 2014,
+   "type": "journal-article",
+   "container": "Physical Review Letters",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1103/PhysRevLett.113.258102": {
+   "status": 200,
+   "title": "Energy Dissipation and Noise Correlations in Biochemical Sensing",
+   "authors": [
+    "Govern",
+    "ten Wolde"
+   ],
+   "year": 2014,
+   "type": "journal-article",
+   "container": "Physical Review Letters",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1103/PhysRevLett.114.158101": {
+   "status": 200,
+   "title": "Thermodynamic Uncertainty Relation for Biomolecular Processes",
+   "authors": [
+    "Barato",
+    "Seifert"
+   ],
+   "year": 2015,
+   "type": "journal-article",
+   "container": "Physical Review Letters",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1103/PhysRevLett.116.120601": {
+   "status": 200,
+   "title": "Dissipation Bounds All Steady-State Current Fluctuations",
+   "authors": [
+    "Gingrich",
+    "Horowitz",
+    "Perunov",
+    "England"
+   ],
+   "year": 2016,
+   "type": "journal-article",
+   "container": "Physical Review Letters",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1103/PhysRevLett.116.201101": {
+   "status": 200,
+   "title": "Entanglement Equilibrium and the Einstein Equation",
+   "authors": [
+    "Jacobson"
+   ],
+   "year": 2016,
+   "type": "journal-article",
+   "container": "Physical Review Letters",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1103/PhysRevLett.118.158103": {
+   "status": 200,
+   "title": "Fundamental Costs in the Production and Destruction of Persistent Polymer Copies",
+   "authors": [
+    "Ouldridge",
+    "Rein ten Wolde"
+   ],
+   "year": 2017,
+   "type": "journal-article",
+   "container": "Physical Review Letters",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1103/PhysRevLett.119.240401": {
+   "status": 200,
+   "title": "Spin Entanglement Witness for Quantum Gravity",
+   "authors": [
+    "Bose",
+    "Mazumdar",
+    "Morley",
+    "Ulbricht"
+   ],
+   "year": 2017,
+   "type": "journal-article",
+   "container": "Physical Review Letters",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1103/PhysRevLett.119.240402": {
+   "status": 200,
+   "title": "Gravitationally Induced Entanglement between Two Massive Particles is Sufficient Evidence of Quantum Effects in Gravity",
+   "authors": [
+    "Marletto",
+    "Vedral"
+   ],
+   "year": 2017,
+   "type": "journal-article",
+   "container": "Physical Review Letters",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1103/PhysRevLett.121.218101": {
+   "status": 200,
+   "title": "Nonequilibrium Energetics of Molecular Motor Kinesin",
+   "authors": [
+    "Ariga",
+    "Tomishige",
+    "Mizuno"
+   ],
+   "year": 2018,
+   "type": "journal-article",
+   "container": "Physical Review Letters",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1103/PhysRevLett.125.100602": {
+   "status": 200,
+   "title": "Finite-Time Landauer Principle",
+   "authors": [
+    "Proesmans",
+    "Ehrich",
+    "Bechhoefer"
+   ],
+   "year": 2020,
+   "type": "journal-article",
+   "container": "Physical Review Letters",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1103/PhysRevLett.128.130606": {
+   "status": 200,
+   "title": "Classical Pendulum Clocks Break the Thermodynamic Uncertainty Relation",
+   "authors": [
+    "Pietzonka"
+   ],
+   "year": 2022,
+   "type": "journal-article",
+   "container": "Physical Review Letters",
+   "updates": [
+    {
+     "notice": "10.1103/physrevlett.128.130606",
+     "type": "correction",
+     "label": "Correction",
+     "source": "publisher",
+     "date": "2022-04-19T00:00:00Z"
+    }
+   ],
+   "updates_status": 200
+  },
+  "10.1103/PhysRevLett.129.080401": {
+   "status": 200,
+   "title": "Search for Spontaneous Radiation from Wave Function Collapse in the Majorana Demonstrator",
+   "authors": [
+    "Arnquist",
+    "Avignone",
+    "Barabash",
+    "Barton"
+   ],
+   "year": 2022,
+   "type": "journal-article",
+   "container": "Physical Review Letters",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1103/PhysRevLett.130.100202": {
+   "status": 200,
+   "title": "Locally Mediated Entanglement in Linearized Quantum Gravity",
+   "authors": [
+    "Christodoulou",
+    "Di Biagio",
+    "Aspelmeyer",
+    "Brukner"
+   ],
+   "year": 2023,
+   "type": "journal-article",
+   "container": "Physical Review Letters",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1103/PhysRevLett.131.077101": {
+   "status": 200,
+   "title": "Thermodynamic Bound on the Asymmetry of Cross-Correlations",
+   "authors": [
+    "Ohga",
+    "Ito",
+    "Kolchinsky"
+   ],
+   "year": 2023,
+   "type": "journal-article",
+   "container": "Physical Review Letters",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1103/PhysRevLett.134.061501": {
+   "status": 200,
+   "title": "Distinguishable Consequence of Classical Gravity on Quantum Matter",
+   "authors": [
+    "Kryhin",
+    "Sudhir"
+   ],
+   "year": 2025,
+   "type": "journal-article",
+   "container": "Physical Review Letters",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1103/PhysRevLett.26.1344": {
+   "status": 200,
+   "title": "Gravitational Radiation from Colliding Black Holes",
+   "authors": [
+    "Hawking"
+   ],
+   "year": 1971,
+   "type": "journal-article",
+   "container": "Physical Review Letters",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1103/PhysRevLett.45.855": {
+   "status": 200,
+   "title": "Critical Phenomena on Fractal Lattices",
+   "authors": [
+    "Gefen",
+    "Mandelbrot",
+    "Aharony"
+   ],
+   "year": 1980,
+   "type": "journal-article",
+   "container": "Physical Review Letters",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1103/PhysRevLett.47.979": {
+   "status": 200,
+   "title": "Indirect Evidence for Quantum Gravity",
+   "authors": [
+    "Page",
+    "Geilker"
+   ],
+   "year": 1981,
+   "type": "journal-article",
+   "container": "Physical Review Letters",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1103/PhysRevLett.68.3631": {
+   "status": 200,
+   "title": "Phase transitions and random walks on graphs: A generalization of the Mermin-Wagner theorem to disordered lattices, fractals, and other discrete structures",
+   "authors": [
+    "Cassi"
+   ],
+   "year": 1992,
+   "type": "journal-article",
+   "container": "Physical Review Letters",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1103/PhysRevLett.70.9": {
+   "status": 200,
+   "title": "Universality and scaling in gravitational collapse of a massless scalar field",
+   "authors": [
+    "Choptuik"
+   ],
+   "year": 1993,
+   "type": "journal-article",
+   "container": "Physical Review Letters",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1103/PhysRevLett.72.3439": {
+   "status": 200,
+   "title": "Statistical distance and the geometry of quantum states",
+   "authors": [
+    "Braunstein",
+    "Caves"
+   ],
+   "year": 1994,
+   "type": "journal-article",
+   "container": "Physical Review Letters",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1103/PhysRevLett.75.1260": {
+   "status": 200,
+   "title": "Thermodynamics of Spacetime: The Einstein Equation of State",
+   "authors": [
+    "Jacobson"
+   ],
+   "year": 1995,
+   "type": "journal-article",
+   "container": "Physical Review Letters",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1103/PhysRevLett.78.2690": {
+   "status": 200,
+   "title": "Nonequilibrium Equality for Free Energy Differences",
+   "authors": [
+    "Jarzynski"
+   ],
+   "year": 1997,
+   "type": "journal-article",
+   "container": "Physical Review Letters",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1103/PhysRevLett.95.171301": {
+   "status": 200,
+   "title": "The Spectral Dimension of the Universe is Scale Dependent",
+   "authors": [
+    "Ambjørn",
+    "Jurkiewicz",
+    "Loll"
+   ],
+   "year": 2005,
+   "type": "journal-article",
+   "container": "Physical Review Letters",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1103/PhysRevLett.96.121301": {
+   "status": 200,
+   "title": "Nonequilibrium Thermodynamics of Spacetime",
+   "authors": [
+    "Eling",
+    "Guedens",
+    "Jacobson"
+   ],
+   "year": 2006,
+   "type": "journal-article",
+   "container": "Physical Review Letters",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1103/PhysRevLett.96.181602": {
+   "status": 200,
+   "title": "Holographic Derivation of Entanglement Entropy from the anti–de Sitter Space/Conformal Field Theory Correspondence",
+   "authors": [
+    "Ryu",
+    "Takayanagi"
+   ],
+   "year": 2006,
+   "type": "journal-article",
+   "container": "Physical Review Letters",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1103/PhysRevResearch.6.033076": {
+   "status": 200,
+   "title": "Current experimental upper bounds on spacetime diffusion",
+   "authors": [
+    "Janse",
+    "Uitenbroek",
+    "van Everdingen",
+    "Plugge"
+   ],
+   "year": 2024,
+   "type": "journal-article",
+   "container": "Physical Review Research",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1103/PhysRevX.13.041040": {
+   "status": 200,
+   "title": "A Postquantum Theory of Classical Gravity?",
+   "authors": [
+    "Oppenheim"
+   ],
+   "year": 2023,
+   "type": "journal-article",
+   "container": "Physical Review X",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1103/PhysRevX.14.021022": {
+   "status": 200,
+   "title": "Testing the Quantumness of Gravity without Entanglement",
+   "authors": [
+    "Lami",
+    "Pedernales",
+    "Plenio"
+   ],
+   "year": 2024,
+   "type": "journal-article",
+   "container": "Physical Review X",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1103/PhysRevX.5.041039": {
+   "status": 200,
+   "title": "Thermodynamics of Error Correction",
+   "authors": [
+    "Sartori",
+    "Pigolotti"
+   ],
+   "year": 2015,
+   "type": "journal-article",
+   "container": "Physical Review X",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1103/PhysRevX.7.021004": {
+   "status": 200,
+   "title": "Thermodynamics of Computational Copying in Biochemical Systems",
+   "authors": [
+    "Ouldridge",
+    "Govern",
+    "ten Wolde"
+   ],
+   "year": 2017,
+   "type": "journal-article",
+   "container": "Physical Review X",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1103/RevModPhys.67.605": {
+   "status": 200,
+   "title": "Riemannian geometry in thermodynamic fluctuation theory",
+   "authors": [
+    "Ruppeiner"
+   ],
+   "year": 1995,
+   "type": "journal-article",
+   "container": "Reviews of Modern Physics",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1103/RevModPhys.97.015003": {
+   "status": 200,
+   "title": "Massive quantum systems as interfaces of quantum mechanics and gravity",
+   "authors": [
+    "Bose",
+    "Fuentes",
+    "Geraci",
+    "Khan"
+   ],
+   "year": 2025,
+   "type": "journal-article",
+   "container": "Reviews of Modern Physics",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1103/bg9v-ln16": {
+   "status": 200,
+   "title": "Matter-mediated entanglement by classical gravity under realistic matter dynamics",
+   "authors": [
+    "Tang",
+    "Yang",
+    "Xue",
+    "Yu"
+   ],
+   "year": 2026,
+   "type": "journal-article",
+   "container": "Physical Review D",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1103/fv38-kgkb": {
+   "status": 200,
+   "title": "Can Newtonian gravity produce quantum entanglement?",
+   "authors": [
+    "Lin",
+    "Mondal"
+   ],
+   "year": 2026,
+   "type": "journal-article",
+   "container": "Physical Review D",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1103/g7xn-bwfs": {
+   "status": 200,
+   "title": "Toward relativistic generalization of collapse models",
+   "authors": [
+    "Gundhi",
+    "Diósi",
+    "Carlesso"
+   ],
+   "year": 2026,
+   "type": "journal-article",
+   "container": "Physical Review A",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1103/lq47-1hfg": {
+   "status": 200,
+   "title": "When does entanglement through gravity imply gravitons?",
+   "authors": [
+    "Mitrakos",
+    "Papageorgiou",
+    "Perche",
+    "Christodoulou"
+   ],
+   "year": 2026,
+   "type": "journal-article",
+   "container": "Physical Review D",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1103/physrevlett.45.855": {
+   "status": 200,
+   "title": "Critical Phenomena on Fractal Lattices",
+   "authors": [
+    "Gefen",
+    "Mandelbrot",
+    "Aharony"
+   ],
+   "year": 1980,
+   "type": "journal-article",
+   "container": "Physical Review Letters",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1103/r8ry-sp35": {
+   "status": 200,
+   "title": "Gravity-induced entanglement is not a theory-independent witness of nonclassicality of the gravitational field",
+   "authors": [
+    "Di Biagio"
+   ],
+   "year": 2026,
+   "type": "journal-article",
+   "container": "Physical Review D",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1103/vfdp-sdfm": {
+   "status": 200,
+   "title": "Dissipation Bounds the Coherence of Stochastic Limit Cycles",
+   "authors": [
+    "Santolin",
+    "Falasco"
+   ],
+   "year": 2025,
+   "type": "journal-article",
+   "container": "Physical Review Letters",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1103/y7sy-3by1": {
+   "status": 200,
+   "title": "On the Quantum Mechanics of Entropic Forces",
+   "authors": [
+    "Carney",
+    "Karydas",
+    "Scharnhorst",
+    "Singh"
+   ],
+   "year": 2025,
+   "type": "journal-article",
+   "container": "Physical Review X",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1103/yj2t-frgz": {
+   "status": 200,
+   "title": "Elementary derivation of the dissipation-coherence bound for stochastic oscillators",
+   "authors": [
+    "Kolchinsky"
+   ],
+   "year": 2026,
+   "type": "journal-article",
+   "container": "Physical Review E",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1103/zxw1-zdb7": {
+   "status": 200,
+   "title": "Dissipation-coherence tradeoff for stochastic oscillations",
+   "authors": [
+    "Gu"
+   ],
+   "year": 2026,
+   "type": "journal-article",
+   "container": "Physical Review E",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1109/18.669301": {
+   "status": 200,
+   "title": "A proof of the Fisher information inequality via a data processing argument",
+   "authors": [
+    "Zamir"
+   ],
+   "year": 1998,
+   "type": "journal-article",
+   "container": "IEEE Transactions on Information Theory",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1109/4235.585893": {
+   "status": 200,
+   "title": "No free lunch theorems for optimization",
+   "authors": [
+    "Wolpert",
+    "Macready"
+   ],
+   "year": 1997,
+   "type": "journal-article",
+   "container": "IEEE Transactions on Evolutionary Computation",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1109/JPROC.1998.658762": {
+   "status": 200,
+   "title": "Cramming More Components Onto Integrated Circuits",
+   "authors": [
+    "Moore"
+   ],
+   "year": 1998,
+   "type": "journal-article",
+   "container": "Proceedings of the IEEE",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1109/MAHC.2010.28": {
+   "status": 200,
+   "title": "Implications of Historical Trends in the Electrical Efficiency of Computing",
+   "authors": [
+    "Koomey",
+    "Berard",
+    "Sanchez",
+    "Wong"
+   ],
+   "year": 2011,
+   "type": "journal-article",
+   "container": "IEEE Annals of the History of Computing",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1109/MC.2012.37": {
+   "status": 200,
+   "title": "CAP twelve years later: How the \"rules\" have changed",
+   "authors": [
+    "Brewer"
+   ],
+   "year": 2012,
+   "type": "journal-article",
+   "container": "Computer",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1109/TSM.2010.2096437": {
+   "status": 200,
+   "title": "Fifty Years of Moore's Law",
+   "authors": [
+    "Mack"
+   ],
+   "year": 2011,
+   "type": "journal-article",
+   "container": "IEEE Transactions on Semiconductor Manufacturing",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1111/1365-2656.12085": {
+   "status": 200,
+   "title": "Reconciling theories for metabolic scaling",
+   "authors": [
+    "Maino",
+    "Kearney",
+    "Nisbet",
+    "Kooijman"
+   ],
+   "year": 2013,
+   "type": "journal-article",
+   "container": "Journal of Animal Ecology",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1111/j.1365-2656.2010.01672.x": {
+   "status": 200,
+   "title": "Scaling of basal metabolic rate with body mass and temperature in mammals",
+   "authors": [
+    "Clarke",
+    "Rothery",
+    "Isaac"
+   ],
+   "year": 2010,
+   "type": "journal-article",
+   "container": "Journal of Animal Ecology",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1111/j.1420-9101.2008.01647.x": {
+   "status": 200,
+   "title": "Natural selection maximizes Fisher information",
+   "authors": [
+    "FRANK"
+   ],
+   "year": 2009,
+   "type": "journal-article",
+   "container": "Journal of Evolutionary Biology",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1111/j.1461-0248.2010.01439.x": {
+   "status": 200,
+   "title": "Regime shifts in ecological systems can occur with no warning",
+   "authors": [
+    "Hastings",
+    "Wysham"
+   ],
+   "year": 2010,
+   "type": "journal-article",
+   "container": "Ecology Letters",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1111/j.1461-0248.2012.01860.x": {
+   "status": 200,
+   "title": "Testing the metabolic theory of ecology",
+   "authors": [
+    "Price",
+    "Weitz",
+    "Savage",
+    "Stegen"
+   ],
+   "year": 2012,
+   "type": "journal-article",
+   "container": "Ecology Letters",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1111/j.1469-185X.2009.00095.x": {
+   "status": 200,
+   "title": "A unifying explanation for diverse metabolic scaling in animals and plants",
+   "authors": [
+    "Glazier"
+   ],
+   "year": 2010,
+   "type": "journal-article",
+   "container": "Biological Reviews",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1111/j.1600-0706.2012.20838.x": {
+   "status": 200,
+   "title": "Early warning signals also precede non‐catastrophic transitions",
+   "authors": [
+    "Kéfi",
+    "Dakos",
+    "Scheffer",
+    "Van Nes"
+   ],
+   "year": 2012,
+   "type": "journal-article",
+   "container": "Oikos",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1112/plms/s2-42.1.230": {
+   "status": 200,
+   "title": "On Computable Numbers, with an Application to the Entscheidungsproblem",
+   "authors": [
+    "Turing"
+   ],
+   "year": 1937,
+   "type": "journal-article",
+   "container": "Proceedings of the London Mathematical Society",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1113/jphysiol.1952.sp004764": {
+   "status": 200,
+   "title": "A quantitative description of membrane current and its application to conduction and excitation in nerve",
+   "authors": [
+    "Hodgkin",
+    "Huxley"
+   ],
+   "year": 1952,
+   "type": "journal-article",
+   "container": "The Journal of Physiology",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1116/5.0101334": {
+   "status": 200,
+   "title": "On inference of quantization from gravitationally induced entanglement",
+   "authors": [
+    "Fragkos",
+    "Kopp",
+    "Pikovski"
+   ],
+   "year": 2022,
+   "type": "journal-article",
+   "container": "AVS Quantum Science",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1126/science.1203672": {
+   "status": 200,
+   "title": "Early Warnings of Regime Shifts: A Whole-Ecosystem Experiment",
+   "authors": [
+    "Carpenter",
+    "Cole",
+    "Pace",
+    "Batt"
+   ],
+   "year": 2011,
+   "type": "journal-article",
+   "container": "Science",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1126/science.1219805": {
+   "status": 200,
+   "title": "Generic Indicators for Loss of Resilience Before a Tipping Point Leading to Population Collapse",
+   "authors": [
+    "Dai",
+    "Vorselen",
+    "Korolev",
+    "Gore"
+   ],
+   "year": 2012,
+   "type": "journal-article",
+   "container": "Science",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1126/science.1235823": {
+   "status": 200,
+   "title": "The Origins of Scaling in Cities",
+   "authors": [
+    "Bettencourt"
+   ],
+   "year": 2013,
+   "type": "journal-article",
+   "container": "Science",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1126/science.1238723": {
+   "status": 200,
+   "title": "Parameter Space Compression Underlies Emergent Theories and Predictive Models",
+   "authors": [
+    "Machta",
+    "Chachra",
+    "Transtrum",
+    "Sethna"
+   ],
+   "year": 2013,
+   "type": "journal-article",
+   "container": "Science",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1126/science.156.3775.636": {
+   "status": 200,
+   "title": "How Long Is the Coast of Britain? Statistical Self-Similarity and Fractional Dimension",
+   "authors": [
+    "Mandelbrot"
+   ],
+   "year": 1967,
+   "type": "journal-article",
+   "container": "Science",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1126/science.201.4358.777": {
+   "status": 200,
+   "title": "Time, Structure, and Fluctuations",
+   "authors": [
+    "Prigogine"
+   ],
+   "year": 1978,
+   "type": "journal-article",
+   "container": "Science",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1126/science.276.5309.122": {
+   "status": 200,
+   "title": "A General Model for the Origin of Allometric Scaling Laws in Biology",
+   "authors": [
+    "West",
+    "Brown",
+    "Enquist"
+   ],
+   "year": 1997,
+   "type": "journal-article",
+   "container": "Science",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1126/science.28.706.49": {
+   "status": 200,
+   "title": "Mendelian Proportions in a Mixed Population",
+   "authors": [
+    "Hardy"
+   ],
+   "year": 1908,
+   "type": "journal-article",
+   "container": "Science",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1126/science.284.5420.1677": {
+   "status": 200,
+   "title": "The Fourth Dimension of Life: Fractal Geometry and Allometric Scaling of Organisms",
+   "authors": [
+    "West",
+    "Brown",
+    "Enquist"
+   ],
+   "year": 1999,
+   "type": "journal-article",
+   "container": "Science",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1126/science.aaa9375": {
+   "status": 200,
+   "title": "The reusable holdout: Preserving validity in adaptive data analysis",
+   "authors": [
+    "Dwork",
+    "Feldman",
+    "Hardt",
+    "Pitassi"
+   ],
+   "year": 2015,
+   "type": "journal-article",
+   "container": "Science",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1145/1465482.1465560": {
+   "status": 200,
+   "title": "Validity of the single processor approach to achieving large scale computing capabilities",
+   "authors": [
+    "Amdahl"
+   ],
+   "year": 1967,
+   "type": "proceedings-article",
+   "container": "Proceedings of the April 18-20, 1967, spring joint computer conference on - AFIPS '67 (Spring)",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1145/3149.214121": {
+   "status": 200,
+   "title": "Impossibility of distributed consensus with one faulty process",
+   "authors": [
+    "Fischer",
+    "Lynch",
+    "Paterson"
+   ],
+   "year": 1985,
+   "type": "journal-article",
+   "container": "Journal of the ACM",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1145/3446776": {
+   "status": 200,
+   "title": "Understanding deep learning (still) requires rethinking generalization",
+   "authors": [
+    "Zhang",
+    "Bengio",
+    "Hardt",
+    "Recht"
+   ],
+   "year": 2021,
+   "type": "journal-article",
+   "container": "Communications of the ACM",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1145/357172.357176": {
+   "status": 200,
+   "title": "The Byzantine Generals Problem",
+   "authors": [
+    "Lamport",
+    "Shostak",
+    "Pease"
+   ],
+   "year": 1982,
+   "type": "journal-article",
+   "container": "ACM Transactions on Programming Languages and Systems",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1145/800157.805047": {
+   "status": 200,
+   "title": "The complexity of theorem-proving procedures",
+   "authors": [
+    "Cook"
+   ],
+   "year": 1971,
+   "type": "proceedings-article",
+   "container": "Proceedings of the third annual ACM symposium on Theory of computing  - STOC '71",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1146/annurev.nucl.53.041002.110503": {
+   "status": 200,
+   "title": "T<scp>ESTS OF THE</scp>G<scp>RAVITATIONAL</scp>I<scp>NVERSE</scp>-S<scp>QUARE</scp>L<scp>AW</scp>",
+   "authors": [
+    "Adelberger",
+    "Heckel",
+    "Nelson"
+   ],
+   "year": 2003,
+   "type": "journal-article",
+   "container": "Annual Review of Nuclear and Particle Science",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1147/rd.176.0525": {
+   "status": 200,
+   "title": "Logical Reversibility of Computation",
+   "authors": [
+    "Bennett"
+   ],
+   "year": 1973,
+   "type": "journal-article",
+   "container": "IBM Journal of Research and Development",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1147/rd.53.0183": {
+   "status": 200,
+   "title": "Irreversibility and Heat Generation in the Computing Process",
+   "authors": [
+    "Landauer"
+   ],
+   "year": 1961,
+   "type": "journal-article",
+   "container": "IBM Journal of Research and Development",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1152/physrev.1929.9.3.399": {
+   "status": 200,
+   "title": "ORGANIZATION FOR PHYSIOLOGICAL HOMEOSTASIS",
+   "authors": [
+    "Cannon"
+   ],
+   "year": 1929,
+   "type": "journal-article",
+   "container": "Physiological Reviews",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1162/neco.1992.4.3.415": {
+   "status": 200,
+   "title": "Bayesian Interpolation",
+   "authors": [
+    "MacKay"
+   ],
+   "year": 1992,
+   "type": "journal-article",
+   "container": "Neural Computation",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1209/0295-5075/108/20006": {
+   "status": 200,
+   "title": "Spectral analysis of finite-time correlation matrices near equilibrium phase transitions",
+   "authors": [
+    "Vinayak",
+    "Prosen",
+    "Buča",
+    "Seligman"
+   ],
+   "year": 2014,
+   "type": "journal-article",
+   "container": "Europhysics Letters",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1209/0295-5075/95/40004": {
+   "status": 200,
+   "title": "Second law and Landauer principle far from equilibrium",
+   "authors": [
+    "Esposito",
+    "Van den Broeck"
+   ],
+   "year": 2011,
+   "type": "journal-article",
+   "container": "Europhysics Letters",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1214/17-PS101": {
+   "status": 404,
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1214/21-AOS2133": {
+   "status": 200,
+   "title": "Surprises in high-dimensional ridgeless least squares interpolation",
+   "authors": [
+    "Hastie",
+    "Montanari",
+    "Rosset",
+    "Tibshirani"
+   ],
+   "year": 2022,
+   "type": "journal-article",
+   "container": "The Annals of Statistics",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1214/aoms/1177729694": {
+   "status": 200,
+   "title": "On Information and Sufficiency",
+   "authors": [
+    "Kullback",
+    "Leibler"
+   ],
+   "year": 1951,
+   "type": "journal-article",
+   "container": "The Annals of Mathematical Statistics",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1287/opre.9.3.383": {
+   "status": 200,
+   "title": "A Proof for the Queuing Formula:\n                    <i>L</i>\n                    = λ\n                    <i>W</i>",
+   "authors": [
+    "Little"
+   ],
+   "year": 1961,
+   "type": "journal-article",
+   "container": "Operations Research",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.12942/lrr-2007-5": {
+   "status": 200,
+   "title": "Critical Phenomena in Gravitational Collapse",
+   "authors": [
+    "Gundlach",
+    "Martín-García"
+   ],
+   "year": 2007,
+   "type": "journal-article",
+   "container": "Living Reviews in Relativity",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.12942/lrr-2014-4": {
+   "status": 200,
+   "title": "The Confrontation between General Relativity and Experiment",
+   "authors": [
+    "Will"
+   ],
+   "year": 2014,
+   "type": "journal-article",
+   "container": "Living Reviews in Relativity",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1371/journal.pcbi.1000171": {
+   "status": 200,
+   "title": "Sizing Up Allometric Scaling Theory",
+   "authors": [
+    "Savage",
+    "Deeds",
+    "Fontana"
+   ],
+   "year": 2008,
+   "type": "journal-article",
+   "container": "PLoS Computational Biology",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1371/journal.pcbi.1003974": {
+   "status": 200,
+   "title": "Thermodynamic Costs of Information Processing in Sensory Adaptation",
+   "authors": [
+    "Sartori",
+    "Granger",
+    "Lee",
+    "Horowitz"
+   ],
+   "year": 2014,
+   "type": "journal-article",
+   "container": "PLoS Computational Biology",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1371/journal.pone.0041010": {
+   "status": 200,
+   "title": "Methods for Detecting Early Warnings of Critical Transitions in Time Series Illustrated Using Simulated Ecological Data",
+   "authors": [
+    "Dakos",
+    "Carpenter",
+    "Brock",
+    "Ellison"
+   ],
+   "year": 2012,
+   "type": "journal-article",
+   "container": "PLoS ONE",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1371/journal.pone.0108936": {
+   "status": 200,
+   "title": "Prolonged Instability Prior to a Regime Shift",
+   "authors": [
+    "Spanbauer",
+    "Allen",
+    "Angeler",
+    "Eason"
+   ],
+   "year": 2014,
+   "type": "journal-article",
+   "container": "PLoS ONE",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1371/journal.pone.0211072": {
+   "status": 200,
+   "title": "Systematically false positives in early warning signal analysis",
+   "authors": [
+    "Jäger",
+    "Füllsack"
+   ],
+   "year": 2019,
+   "type": "journal-article",
+   "container": "PLOS ONE",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.2118/942054-G": {
+   "status": 200,
+   "title": "The Electrical Resistivity Log as an Aid in Determining Some Reservoir Characteristics",
+   "authors": [
+    "Archie"
+   ],
+   "year": 1942,
+   "type": "journal-article",
+   "container": "Transactions of the AIME",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.22331/q-2022-08-17-779": {
+   "status": 200,
+   "title": "A no-go theorem on the nature of the gravitational field beyond quantum theory",
+   "authors": [
+    "Galley",
+    "Giacomini",
+    "Selby"
+   ],
+   "year": 2022,
+   "type": "journal-article",
+   "container": "Quantum",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.22331/q-2024-12-16-1565": {
+   "status": 200,
+   "title": "A healthier semi-classical dynamics",
+   "authors": [
+    "Layton",
+    "Oppenheim",
+    "Weller-Davies"
+   ],
+   "year": 2024,
+   "type": "journal-article",
+   "container": "Quantum",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.2307/143141": {
+   "status": 200,
+   "title": "A Computer Movie Simulating Urban Growth in the Detroit Region",
+   "authors": [
+    "Tobler"
+   ],
+   "year": 1970,
+   "type": "journal-article",
+   "container": "Economic Geography",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.2307/1990888": {
+   "status": 200,
+   "title": "Classes of recursively enumerable sets and their decision problems",
+   "authors": [
+    "Rice"
+   ],
+   "year": 1953,
+   "type": "journal-article",
+   "container": "Transactions of the American Mathematical Society",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.2307/2332142": {
+   "status": 200,
+   "title": "Notes on Continuous Stochastic Phenomena",
+   "authors": [
+    "Moran"
+   ],
+   "year": 1950,
+   "type": "journal-article",
+   "container": "Biometrika",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.2307/2371045": {
+   "status": 200,
+   "title": "An Unsolvable Problem of Elementary Number Theory",
+   "authors": [
+    "Church"
+   ],
+   "year": 1936,
+   "type": "journal-article",
+   "container": "American Journal of Mathematics",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.2996/kmj/1138844604": {
+   "status": 200,
+   "title": "Conditional expectation in an operator algebra. IV. Entropy and information",
+   "authors": [
+    "Umegaki"
+   ],
+   "year": 1962,
+   "type": "journal-article",
+   "container": "Kodai Mathematical Journal",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.3389/fevo.2014.00061": {
+   "status": 200,
+   "title": "Scaling up the curvature of mammalian metabolism",
+   "authors": [
+    "Bueno",
+    "LÃ³pez-Urrutia"
+   ],
+   "year": 2014,
+   "type": "journal-article",
+   "container": "Frontiers in Ecology and Evolution",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.3390/math13172782": {
+   "status": 200,
+   "title": "Deep Learning for Bifurcation Detection: Extending Early Warning Signals to Dynamical Systems with Coloured Noise",
+   "authors": [
+    "Babazadeh Maghsoodlo",
+    "Dylewsky",
+    "Anand",
+    "Bauch"
+   ],
+   "year": 2025,
+   "type": "journal-article",
+   "container": "Mathematics",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.3733/hilg.v06n11p315": {
+   "status": 200,
+   "title": "Body size and metabolism",
+   "authors": [
+    "Kleiber"
+   ],
+   "year": 1932,
+   "type": "journal-article",
+   "container": "Hilgardia",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.3847/1538-4357/ab32da": {
+   "status": 200,
+   "title": "Implications of Symmetry and Pressure in Friedmann Cosmology. I. Formalism",
+   "authors": [
+    "Croker",
+    "Weiner"
+   ],
+   "year": 2019,
+   "type": "journal-article",
+   "container": "The Astrophysical Journal",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.3847/1538-4357/ab3425": {
+   "status": 200,
+   "title": "Solar Flare Distributions: Lognormal Instead of Power Law?",
+   "authors": [
+    "Verbeeck",
+    "Kraaikamp",
+    "Ryan",
+    "Podladchikova"
+   ],
+   "year": 2019,
+   "type": "journal-article",
+   "container": "The Astrophysical Journal",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.3847/2041-8213/acb704": {
+   "status": 200,
+   "title": "Observational Evidence for Cosmological Coupling of Black Holes and its Implications for an Astrophysical Source of Dark Energy",
+   "authors": [
+    "Farrah",
+    "Croker",
+    "Zevin",
+    "Tarlé"
+   ],
+   "year": 2023,
+   "type": "journal-article",
+   "container": "The Astrophysical Journal Letters",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.3905/jpm.2011.37.4.112": {
+   "status": 200,
+   "title": "Principal Components as a Measure of Systemic Risk",
+   "authors": [
+    "Kritzman",
+    "Li",
+    "Page",
+    "Rigobon"
+   ],
+   "year": 2011,
+   "type": "journal-article",
+   "container": "The Journal of Portfolio Management",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.4054/DemRes.2006.15.12": {
+   "status": 200,
+   "title": "Trajectories and models of individual growth",
+   "authors": [
+    "Karkach"
+   ],
+   "year": 2006,
+   "type": "journal-article",
+   "container": "Demographic Research",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.4310/ATMP.1998.v2.n2.a1": {
+   "status": 200,
+   "title": "The large $N$ limit of superconformal field theories and supergravity",
+   "authors": [
+    "Maldacena"
+   ],
+   "year": 1998,
+   "type": "journal-article",
+   "container": "Advances in Theoretical and Mathematical Physics",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.5751/ES-01777-110209": {
+   "status": 200,
+   "title": "Variance as a Leading Indicator of Regime Shift in Ecosystem Services",
+   "authors": [
+    "Brock",
+    "Carpenter"
+   ],
+   "year": 2006,
+   "type": "journal-article",
+   "container": "Ecology and Society",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.5751/ES-02318-130122": {
+   "status": 200,
+   "title": "Detection and Assessment of Ecosystem Regime Shifts from Fisher Information",
+   "authors": [
+    "Karunanithi",
+    "Cabezas",
+    "Frieden",
+    "Pawlowski"
+   ],
+   "year": 2008,
+   "type": "journal-article",
+   "container": "Ecology and Society",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1007/978-1-4612-0919-5_16": {
+   "status": 200,
+   "title": "Information and the Accuracy Attainable in the Estimation of Statistical Parameters",
+   "authors": [
+    "Rao"
+   ],
+   "year": 1992,
+   "type": "book-chapter",
+   "container": "Springer Series in Statistics",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1007/s10714-013-1548-3": {
+   "status": 200,
+   "title": "Republication of: A homogeneous universe of constant mass and increasing radius accounting for the radial velocity of extra-galactic nebulae",
+   "authors": [
+    "Lemaître"
+   ],
+   "year": 2013,
+   "type": "journal-article",
+   "container": "General Relativity and Gravitation",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1023/A:1001947813563": {
+   "status": 200,
+   "title": "Vacuum Quantum Fluctuations in Curved Space and the Theory of Gravitation",
+   "authors": [
+    "Sakharov"
+   ],
+   "year": 2000,
+   "type": "journal-article",
+   "container": "General Relativity and Gravitation",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1103/PhysRevX.6.021036": {
+   "status": 200,
+   "title": "Statistical Physics of Adaptation",
+   "authors": [
+    "Perunov",
+    "Marsland",
+    "England"
+   ],
+   "year": 2016,
+   "type": "journal-article",
+   "container": "Physical Review X",
+   "updates": [],
+   "updates_status": 200
+  },
+  "10.1214/19-PS331": {
+   "status": 200,
+   "title": "Random self-similar trees: A mathematical theory of Horton laws",
+   "authors": [
+    "Kovchegov",
+    "Zaliapin"
+   ],
+   "year": 2020,
+   "type": "journal-article",
+   "container": "Probability Surveys",
+   "updates": [],
+   "updates_status": 200
+  }
+ },
+ "arxiv": {
+  "1806.01316": {
+   "status": 200,
+   "title": "Universal Statistics of Fisher Information in Deep Neural Networks: Mean Field Approach",
+   "year": 2018,
+   "authors": [
+    "Karakida",
+    "Akaho",
+    "Amari"
+   ],
+   "withdrawn": false,
+   "comment": "Accepted at AISTATS2019. Main text: 10 pages, 2 figures. Supplementary material: 9 pages, 2 figures, typos corrected"
+  },
+  "1902.10811": {
+   "status": 200,
+   "title": "Do ImageNet Classifiers Generalize to ImageNet?",
+   "year": 2019,
+   "authors": [
+    "Recht",
+    "Roelofs",
+    "Schmidt",
+    "Shankar"
+   ],
+   "withdrawn": false,
+   "comment": ""
+  },
+  "1805.08522": {
+   "status": 200,
+   "title": "Deep learning generalizes because the parameter-function map is biased towards simple functions",
+   "year": 2018,
+   "authors": [
+    "Valle-Pérez",
+    "Camargo",
+    "Louis"
+   ],
+   "withdrawn": false,
+   "comment": "Published as a conference paper at ICLR 2019"
+  },
+  "1910.14646": {
+   "status": 200,
+   "title": "Computational pseudorandomness, the wormhole growth paradox, and constraints on the AdS/CFT duality",
+   "year": 2019,
+   "authors": [
+    "Bouland",
+    "Fefferman",
+    "Vazirani"
+   ],
+   "withdrawn": false,
+   "comment": "32 pages, 3 figures"
+  },
+  "2209.10454": {
+   "status": 200,
+   "title": "Large N algebras and generalized entropy",
+   "year": 2022,
+   "authors": [
+    "Chandrasekaran",
+    "Penington",
+    "Witten"
+   ],
+   "withdrawn": false,
+   "comment": "57 pages + appendices"
+  },
+  "2205.09013": {
+   "status": 200,
+   "title": "Quantum Gravity in a Laboratory?",
+   "year": 2022,
+   "authors": [
+    "Huggett",
+    "Linnemann",
+    "Schneider"
+   ],
+   "withdrawn": false,
+   "comment": "61 pages"
+  },
+  "2003.01897": {
+   "status": 200,
+   "title": "Optimal Regularization Can Mitigate Double Descent",
+   "year": 2020,
+   "authors": [
+    "Nakkiran",
+    "Venkat",
+    "Kakade",
+    "Ma"
+   ],
+   "withdrawn": false,
+   "comment": "v2: Accepted to ICLR 2021. Minor edits to Intro and Appendix"
+  },
+  "1505.07526": {
+   "status": 200,
+   "title": "Energy dissipation in an adaptive molecular circuit",
+   "year": 2015,
+   "authors": [
+    "Wang",
+    "Lan",
+    "Tang"
+   ],
+   "withdrawn": false,
+   "comment": ""
+  },
+  "1601.00528": {
+   "status": 200,
+   "title": "Comments on Jacobson's \"Entanglement equilibrium and the Einstein equation\"",
+   "year": 2016,
+   "authors": [
+    "Casini",
+    "Galante",
+    "Myers"
+   ],
+   "withdrawn": false,
+   "comment": "39 pages, v2: minor corrections in Appendix C"
+  },
+  "1611.03530": {
+   "status": 200,
+   "title": "Understanding deep learning requires rethinking generalization",
+   "year": 2016,
+   "authors": [
+    "Zhang",
+    "Bengio",
+    "Hardt",
+    "Recht"
+   ],
+   "withdrawn": false,
+   "comment": "Published in ICLR 2017"
+  },
+  "1710.10345": {
+   "status": 200,
+   "title": "The Implicit Bias of Gradient Descent on Separable Data",
+   "year": 2017,
+   "authors": [
+    "Soudry",
+    "Hoffer",
+    "Nacson",
+    "Gunasekar"
+   ],
+   "withdrawn": false,
+   "comment": "Added a missing assumption to Theorem 7 (multi-class case) and a discussion of this assumption after the Theorem"
+  },
+  "2405.00332": {
+   "status": 200,
+   "title": "A Careful Examination of Large Language Model Performance on Grade School Arithmetic",
+   "year": 2024,
+   "authors": [
+    "Zhang",
+    "Da",
+    "Lee",
+    "Robinson"
+   ],
+   "withdrawn": false,
+   "comment": "2024 NeurIPS Camera Ready (Datasets and Benchmarks Track)"
+  },
+  "1706.07854": {
+   "status": 200,
+   "title": "A note on a covariant version of Verlinde's emergent gravity",
+   "year": 2017,
+   "authors": [
+    "Dai",
+    "Stojkovic"
+   ],
+   "withdrawn": false,
+   "comment": "accepted for publication in Phys. Rev. D"
+  },
+  "2003.02139": {
+   "status": 200,
+   "title": "Rethinking Parameter Counting in Deep Models: Effective Dimensionality Revisited",
+   "year": 2020,
+   "authors": [
+    "Maddox",
+    "Benton",
+    "Wilson"
+   ],
+   "withdrawn": false,
+   "comment": ""
+  },
+  "1902.04742": {
+   "status": 200,
+   "title": "Uniform convergence may be unable to explain generalization in deep learning",
+   "year": 2019,
+   "authors": [
+    "Nagarajan",
+    "Kolter"
+   ],
+   "withdrawn": false,
+   "comment": ""
+  },
+  "1001.0785": {
+   "status": 200,
+   "title": "On the Origin of Gravity and the Laws of Newton",
+   "year": 2010,
+   "authors": [
+    "Verlinde"
+   ],
+   "withdrawn": false,
+   "comment": "29 pages, 6 figures"
+  },
+  "2310.18988": {
+   "status": 200,
+   "title": "A U-turn on Double Descent: Rethinking Parameter Counting in Statistical Learning",
+   "year": 2023,
+   "authors": [
+    "Curth",
+    "Jeffares",
+    "Schaar"
+   ],
+   "withdrawn": false,
+   "comment": "To appear in the Proceedings of the 37th Conference on Neural Information Processing Systems (NeurIPS 2023)"
+  },
+  "2207.06569": {
+   "status": 200,
+   "title": "Benign, Tempered, or Catastrophic: A Taxonomy of Overfitting",
+   "year": 2022,
+   "authors": [
+    "Mallinar",
+    "Simon",
+    "Abedsoltan",
+    "Pandit"
+   ],
+   "withdrawn": false,
+   "comment": "NM and JS co-first authors"
+  },
+  "2312.17173": {
+   "status": 200,
+   "title": "Non-Vacuous Generalization Bounds for Large Language Models",
+   "year": 2023,
+   "authors": [
+    "Lotfi",
+    "Finzi",
+    "Kuang",
+    "Rudner"
+   ],
+   "withdrawn": false,
+   "comment": "ICML 2024"
+  },
+  "1502.04585": {
+   "status": 200,
+   "title": "The Ladder: A Reliable Leaderboard for Machine Learning Competitions",
+   "year": 2015,
+   "authors": [
+    "Blum",
+    "Hardt"
+   ],
+   "withdrawn": false,
+   "comment": ""
+  },
+  "1310.4881": {
+   "status": 200,
+   "title": "Potential fluctuations in graphene due to correlated charged impurities in substrate",
+   "year": 2013,
+   "authors": [
+    "Anicic",
+    "Miskovic"
+   ],
+   "withdrawn": false,
+   "comment": "To be published in to Applied Physics Letters"
+  },
+  "1403.7218": {
+   "status": 200,
+   "title": "Spectral analysis of finite-time correlation matrices near equilibrium phase transitions",
+   "year": 2014,
+   "authors": [
+    "Vinayak",
+    "Prosen",
+    "Buca",
+    "Seligman"
+   ],
+   "withdrawn": false,
+   "comment": "4 pages, 5 figures"
+  },
+  "1505.04753": {
+   "status": 200,
+   "title": "Entanglement Equilibrium and the Einstein Equation",
+   "year": 2015,
+   "authors": [
+    "Jacobson"
+   ],
+   "withdrawn": false,
+   "comment": "8 pages; v2: reorganized and rewritten; figure added; v3: reorganized; assumed conjecture weakened; noted that the derivation holds only for first order variations of the quantum field vacuum; v4: pub"
+  },
+  "1509.08912": {
+   "status": 200,
+   "title": "A common origin for 3/4- and 2/3-power rules in metabolic scaling",
+   "year": 2015,
+   "authors": [
+    "Zhao"
+   ],
+   "withdrawn": false,
+   "comment": "This work was done in 2011 and was rejected by PNAS after two rounds of review. The manuscript sat in my computer for the last four+ years as this is not my normal research field. I thought it should "
+  },
+  "2408.14391": {
+   "status": 200,
+   "title": "Gravity from entropy",
+   "year": 2024,
+   "authors": [
+    "Bianconi"
+   ],
+   "withdrawn": false,
+   "comment": "(16 pages, 1 figure)"
+  },
+  "1905.12580": {
+   "status": 200,
+   "title": "Model Similarity Mitigates Test Set Overuse",
+   "year": 2019,
+   "authors": [
+    "Mania",
+    "Miller",
+    "Schmidt",
+    "Hardt"
+   ],
+   "withdrawn": false,
+   "comment": "18 pages, 7 figures"
+  },
+  "2306.11588": {
+   "status": 200,
+   "title": "Cosmological coupling of nonsingular black holes",
+   "year": 2023,
+   "authors": [
+    "Cadoni",
+    "Sanna",
+    "Pitzalis",
+    "Banerjee"
+   ],
+   "withdrawn": false,
+   "comment": "12 pages, 2 figures, discussions/references added, matches the version published in JCAP"
+  },
+  "1311.4558": {
+   "status": 200,
+   "title": "A noise inequality for classical forces",
+   "year": 2013,
+   "authors": [
+    "Kafri",
+    "Taylor"
+   ],
+   "withdrawn": false,
+   "comment": "5 pages plus appendix, 2 figures"
+  },
+  "2410.06992": {
+   "status": 200,
+   "title": "SWE-Bench+: Enhanced Coding Benchmark for LLMs",
+   "year": 2024,
+   "authors": [
+    "Aleithan",
+    "Xue",
+    "Mohajer",
+    "Nnorom"
+   ],
+   "withdrawn": false,
+   "comment": ""
+  },
+  "2104.12695": {
+   "status": 200,
+   "title": "The Reachability Problem for Petri Nets is Not Primitive Recursive",
+   "year": 2021,
+   "authors": [
+    "Leroux"
+   ],
+   "withdrawn": false,
+   "comment": "Journal version of FOCS 2022"
+  },
+  "1703.04933": {
+   "status": 200,
+   "title": "Sharp Minima Can Generalize For Deep Nets",
+   "year": 2017,
+   "authors": [
+    "Dinh",
+    "Pascanu",
+    "Bengio",
+    "Bengio"
+   ],
+   "withdrawn": false,
+   "comment": "8.5 pages of main content, 2.5 of bibliography and 1 page of appendix"
+  },
+  "1705.01166": {
+   "status": 200,
+   "title": "Maximizing the information learned from finite data selects a simple model",
+   "year": 2017,
+   "authors": [
+    "Mattingly",
+    "Transtrum",
+    "Abbott",
+    "Machta"
+   ],
+   "withdrawn": false,
+   "comment": "9 pages, 8 figures. v3 has improved discussion and adds an appendix about MDL and Bayes factors, and matches version to appear in PNAS (modulo comma placement). Title changed from \"Rational Ignorance:"
+  },
+  "2109.14119": {
+   "status": 200,
+   "title": "Stochastic Training is Not Necessary for Generalization",
+   "year": 2021,
+   "authors": [
+    "Geiping",
+    "Goldblum",
+    "Pope",
+    "Moeller"
+   ],
+   "withdrawn": false,
+   "comment": "25 pages, 6 figures. Code published at github.com/JonasGeiping/fullbatchtraining. Decompressed version of paper published at ICLR 2022"
+  },
+  "2112.12828": {
+   "status": 200,
+   "title": "Gravity and the Crossed Product",
+   "year": 2021,
+   "authors": [
+    "Witten"
+   ],
+   "withdrawn": false,
+   "comment": "28 pp, a number of corrections in v. 2, minor corrections in v. 3,4,5"
+  },
+  "2202.11737": {
+   "status": 200,
+   "title": "Renormalization Group Flow as Optimal Transport",
+   "year": 2022,
+   "authors": [
+    "Cotler",
+    "Rezchikov"
+   ],
+   "withdrawn": false,
+   "comment": "34+12 pages, 4 figures; v2: typos fixed, references and comments added; v3: more typos fixed, Appendix expanded"
+  },
+  "1303.6738": {
+   "status": 200,
+   "title": "Parameter Space Compression Underlies Emergent Theories and Predictive Models",
+   "year": 2013,
+   "authors": [
+    "Machta",
+    "Chachra",
+    "Transtrum",
+    "Sethna"
+   ],
+   "withdrawn": false,
+   "comment": "5 pages, 3 figures + 9 page Supplement, 1 additional figure"
+  },
+  "1402.5674": {
+   "status": 200,
+   "title": "Computational Complexity and Black Hole Horizons",
+   "year": 2014,
+   "authors": [
+    "Susskind"
+   ],
+   "withdrawn": false,
+   "comment": "44 pages, 18 figures"
+  },
+  "1306.1465": {
+   "status": 200,
+   "title": "The uniqueness of the Fisher metric as information metric",
+   "year": 2013,
+   "authors": [
+    "Lê"
+   ],
+   "withdrawn": false,
+   "comment": "v.4. 18 p. Minor changes in exposition. Reference N 14 and Remark 6.3.3 are added"
+  },
+  "1703.11008": {
+   "status": 200,
+   "title": "Computing Nonvacuous Generalization Bounds for Deep (Stochastic) Neural Networks with Many More Parameters than Training Data",
+   "year": 2017,
+   "authors": [
+    "Dziugaite",
+    "Roy"
+   ],
+   "withdrawn": false,
+   "comment": "14 pages, 1 table, 2 figures. Corresponds with UAI camera ready and supplement. Includes additional references and related experiments"
+  },
+  "2206.10780": {
+   "status": 200,
+   "title": "An Algebra of Observables for de Sitter Space",
+   "year": 2022,
+   "authors": [
+    "Chandrasekaran",
+    "Longo",
+    "Penington",
+    "Witten"
+   ],
+   "withdrawn": false,
+   "comment": "54 pages, v2: added references, v3,v4: minor corrections, v5: correction at end of section 2.4"
+  },
+  "gr-qc/9310026": {
+   "status": 200,
+   "title": "Dimensional Reduction in Quantum Gravity",
+   "year": 1993,
+   "authors": [
+    "Hooft"
+   ],
+   "withdrawn": false,
+   "comment": "13 pages. TEX. 2 figures in postscript. Figures are now made visible if pdf file is downloaded"
+  },
+  "gr-qc/0011014": {
+   "status": 200,
+   "title": "Gravitoelectromagnetism",
+   "year": 2000,
+   "authors": [
+    "Mashhoon"
+   ],
+   "withdrawn": false,
+   "comment": "LaTeX file, no figures, 12 pages, Plenary talk given at EREs2000 (Valladolid, Spain, 6-9 September 2000); to be published in Proc. Spanish Relativity Meeting, edited by J.-F. Pascual-Sánchez, L. Florí"
+  },
+  "2412.14014": {
+   "status": 200,
+   "title": "Real observers solving imaginary problems",
+   "year": 2024,
+   "authors": [
+    "Maldacena"
+   ],
+   "withdrawn": false,
+   "comment": "17 pages, 3 figures. V2: Some conclusions changed, there is now an uncancelled minus sign. V3: reference added"
+  },
+  "2503.14738": {
+   "status": 200,
+   "title": "DESI DR2 Results II: Measurements of Baryon Acoustic Oscillations and Cosmological Constraints",
+   "year": 2025,
+   "authors": [
+    "Collaboration",
+    "Abdul-Karim",
+    "Aguilar",
+    "Ahlen"
+   ],
+   "withdrawn": false,
+   "comment": "40 pages, 18 figures. This DESI Collaboration Publication is part of the Data Release 2 publication series (see https://data.desi.lbl.gov/doc/papers ). Updated to match version published in Phys. Rev."
+  },
+  "2612.06749": {
+   "status": 200,
+   "title": "Population Constraints on Cosmological Coupling and Gas Accretion from Binary Black Hole Mergers in GWTC-5.0",
+   "year": 2026,
+   "authors": [
+    "Wu",
+    "Sun",
+    "Li"
+   ],
+   "withdrawn": false,
+   "comment": "13 pages, 7 figures"
+  },
+  "2611.38148": {
+   "status": 200,
+   "title": "Millimetre-scale experiments can test the quantum nature of spacetime",
+   "year": 2026,
+   "authors": [
+    "Braccini",
+    "Panella",
+    "Serafini",
+    "Bose"
+   ],
+   "withdrawn": false,
+   "comment": "45 pages, 10 figures; comments are welcome"
+  },
+  "2512.09718": {
+   "status": 200,
+   "title": "Synchronization of thermodynamically consistent stochastic phase oscillators",
+   "year": 2025,
+   "authors": [
+    "Chudak",
+    "Esposito",
+    "Ptaszynski"
+   ],
+   "withdrawn": false,
+   "comment": "22 pages, 15 figures"
+  },
+  "2605.05375": {
+   "status": 200,
+   "title": "Stochastic modes in postquantum classical gravity",
+   "year": 2026,
+   "authors": [
+    "Oppenheim",
+    "Sajjad"
+   ],
+   "withdrawn": false,
+   "comment": "V2, Typos corrected, Experimental section expanded"
+  },
+  "2609.34352": {
+   "status": 200,
+   "title": "Second largest eigenvalue does not bound stationary entropy production",
+   "year": 2026,
+   "authors": [
+    "Shiraishi"
+   ],
+   "withdrawn": false,
+   "comment": "6 pages, 1 figure"
+  },
+  "adap-org/9411001": {
+   "status": 200,
+   "title": "The covariance matrix of the potts model: A random cluster analysis",
+   "year": 1994,
+   "authors": [
+    "Borgs",
+    "Chayes"
+   ],
+   "withdrawn": false,
+   "comment": "52 pages, amstex, no figures"
+  },
+  "2504.15222": {
+   "status": 200,
+   "title": "Did DESI DR2 truly reveal dynamical dark energy?",
+   "year": 2025,
+   "authors": [
+    "Wang",
+    "Mota"
+   ],
+   "withdrawn": false,
+   "comment": "9 pages, 5 figures. Accepted in EPJC letter"
+  },
+  "2503.02113": {
+   "status": 200,
+   "title": "Deep Learning is Not So Mysterious or Different",
+   "year": 2025,
+   "authors": [
+    "Wilson"
+   ],
+   "withdrawn": false,
+   "comment": "ICML 2025"
+  },
+  "2504.20879": {
+   "status": 200,
+   "title": "The Leaderboard Illusion",
+   "year": 2025,
+   "authors": [
+    "Singh",
+    "Nan",
+    "Wang",
+    "D'Souza"
+   ],
+   "withdrawn": false,
+   "comment": "68 pages, 18 figures, 9 tables"
+  },
+  "2603.26075": {
+   "status": 200,
+   "title": "Minimal noise in non-quantized gravity",
+   "year": 2026,
+   "authors": [
+    "Fabiano",
+    "Fujita",
+    "Matsumura",
+    "Carney"
+   ],
+   "withdrawn": false,
+   "comment": "12 pages + 14 pages of appendices, 2 figures. We have added a discussion on models where the Newtonian interaction is entirely sourced by dissipation terms, finding the same noise bounds as in models "
+  },
+  "2610.35608": {
+   "status": 200,
+   "title": "Did the Gran Sasso Experiment Rule Out the Diósi-Penrose Theory? Musing on the 2021 Result and the Present Experimental Status",
+   "year": 2026,
+   "authors": [
+    "Curceanu",
+    "Bortolotti",
+    "Diósi",
+    "Manti"
+   ],
+   "withdrawn": false,
+   "comment": ""
+  },
+  "2003.02860": {
+   "status": 200,
+   "title": "The statistical mechanics of near-extremal black holes",
+   "year": 2020,
+   "authors": [
+    "Iliesiu",
+    "Turiaci"
+   ],
+   "withdrawn": false,
+   "comment": "54 pp; v3 Corrected statements on page 11 regarding validity of gluing procedure"
+  }
+ }
+}
