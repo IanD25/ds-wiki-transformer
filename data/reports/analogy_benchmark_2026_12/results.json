@@ -1,0 +1,518 @@
+{
+ "snapshot": "snap_20261218_174717",
+ "benchmark": "data/benchmarks/analogy_benchmark_v1.json",
+ "prereg_sha256": "e6b6bb910407ca2de1b2a1755ffc5d7f206435b2511202aa3352288607650a10",
+ "prereg_sha256_now": "e6b6bb910407ca2de1b2a1755ffc5d7f206435b2511202aa3352288607650a10",
+ "methods": {
+  "M1_entry_cosine": {
+   "T1 SHARED vs MET": {
+    "auc": 0.902,
+    "lo": 0.834,
+    "hi": 0.955,
+    "n_pos": 36,
+    "n_neg": 51,
+    "dropped": [
+     0,
+     0
+    ]
+   },
+   "T2 SHARED vs FALSE_FRIEND": {
+    "auc": 0.623,
+    "lo": 0.492,
+    "hi": 0.749,
+    "n_pos": 36,
+    "n_neg": 34,
+    "dropped": [
+     0,
+     0
+    ]
+   },
+   "T3 SHARED vs UNRELATED": {
+    "auc": 0.982,
+    "lo": 0.965,
+    "hi": 0.995,
+    "n_pos": 36,
+    "n_neg": 200,
+    "dropped": [
+     0,
+     0
+    ]
+   },
+   "MET vs UNRELATED": {
+    "auc": 0.806,
+    "lo": 0.745,
+    "hi": 0.863,
+    "n_pos": 51,
+    "n_neg": 200,
+    "dropped": [
+     0,
+     0
+    ]
+   },
+   "REL vs MET": {
+    "auc": 0.829,
+    "lo": 0.736,
+    "hi": 0.915,
+    "n_pos": 28,
+    "n_neg": 51,
+    "dropped": [
+     0,
+     0
+    ]
+   },
+   "T2a SHARED vs FALSE_FRIEND (content)": {
+    "auc": 0.758,
+    "lo": 0.607,
+    "hi": 0.885,
+    "n_pos": 36,
+    "n_neg": 14,
+    "dropped": [
+     0,
+     0
+    ]
+   },
+   "T2b SHARED vs FALSE_FRIEND (glossary)": {
+    "auc": 0.528,
+    "lo": 0.378,
+    "hi": 0.683,
+    "n_pos": 36,
+    "n_neg": 20,
+    "dropped": [
+     0,
+     0
+    ]
+   },
+   "discovery_rule": false
+  },
+  "M2_surprise_factor": {
+   "T1 SHARED vs MET": {
+    "auc": 0.894,
+    "lo": 0.824,
+    "hi": 0.95,
+    "n_pos": 36,
+    "n_neg": 51,
+    "dropped": [
+     0,
+     0
+    ]
+   },
+   "T2 SHARED vs FALSE_FRIEND": {
+    "auc": 0.567,
+    "lo": 0.434,
+    "hi": 0.698,
+    "n_pos": 36,
+    "n_neg": 34,
+    "dropped": [
+     0,
+     0
+    ]
+   },
+   "T3 SHARED vs UNRELATED": {
+    "auc": 0.971,
+    "lo": 0.947,
+    "hi": 0.989,
+    "n_pos": 36,
+    "n_neg": 200,
+    "dropped": [
+     0,
+     0
+    ]
+   },
+   "MET vs UNRELATED": {
+    "auc": 0.77,
+    "lo": 0.703,
+    "hi": 0.833,
+    "n_pos": 51,
+    "n_neg": 200,
+    "dropped": [
+     0,
+     0
+    ]
+   },
+   "REL vs MET": {
+    "auc": 0.845,
+    "lo": 0.755,
+    "hi": 0.927,
+    "n_pos": 28,
+    "n_neg": 51,
+    "dropped": [
+     0,
+     0
+    ]
+   },
+   "T2a SHARED vs FALSE_FRIEND (content)": {
+    "auc": 0.714,
+    "lo": 0.554,
+    "hi": 0.857,
+    "n_pos": 36,
+    "n_neg": 14,
+    "dropped": [
+     0,
+     0
+    ]
+   },
+   "T2b SHARED vs FALSE_FRIEND (glossary)": {
+    "auc": 0.464,
+    "lo": 0.317,
+    "hi": 0.624,
+    "n_pos": 36,
+    "n_neg": 20,
+    "dropped": [
+     0,
+     0
+    ]
+   },
+   "discovery_rule": false
+  },
+  "M3_form_chunk_cosine": {
+   "T1 SHARED vs MET": {
+    "auc": 0.889,
+    "lo": 0.809,
+    "hi": 0.953,
+    "n_pos": 32,
+    "n_neg": 45,
+    "dropped": [
+     4,
+     6
+    ]
+   },
+   "T2 SHARED vs FALSE_FRIEND": {
+    "auc": 0.537,
+    "lo": 0.381,
+    "hi": 0.69,
+    "n_pos": 32,
+    "n_neg": 28,
+    "dropped": [
+     4,
+     6
+    ]
+   },
+   "T3 SHARED vs UNRELATED": {
+    "auc": 0.945,
+    "lo": 0.909,
+    "hi": 0.976,
+    "n_pos": 32,
+    "n_neg": 175,
+    "dropped": [
+     4,
+     25
+    ]
+   },
+   "MET vs UNRELATED": {
+    "auc": 0.637,
+    "lo": 0.546,
+    "hi": 0.724,
+    "n_pos": 45,
+    "n_neg": 175,
+    "dropped": [
+     6,
+     25
+    ]
+   },
+   "REL vs MET": {
+    "auc": 0.793,
+    "lo": 0.677,
+    "hi": 0.89,
+    "n_pos": 27,
+    "n_neg": 45,
+    "dropped": [
+     1,
+     6
+    ]
+   },
+   "T2a SHARED vs FALSE_FRIEND (content)": {
+    "auc": 0.703,
+    "lo": 0.492,
+    "hi": 0.887,
+    "n_pos": 32,
+    "n_neg": 8,
+    "dropped": [
+     4,
+     6
+    ]
+   },
+   "T2b SHARED vs FALSE_FRIEND (glossary)": {
+    "auc": 0.47,
+    "lo": 0.308,
+    "hi": 0.631,
+    "n_pos": 32,
+    "n_neg": 20,
+    "dropped": [
+     4,
+     0
+    ]
+   },
+   "discovery_rule": false
+  },
+  "M4_equation_features": {
+   "T1 SHARED vs MET": {
+    "auc": 0.714,
+    "lo": 0.577,
+    "hi": 0.835,
+    "n_pos": 26,
+    "n_neg": 34,
+    "dropped": [
+     10,
+     17
+    ]
+   },
+   "T2 SHARED vs FALSE_FRIEND": {
+    "auc": 0.606,
+    "lo": 0.44,
+    "hi": 0.766,
+    "n_pos": 26,
+    "n_neg": 20,
+    "dropped": [
+     10,
+     14
+    ]
+   },
+   "T3 SHARED vs UNRELATED": {
+    "auc": 0.698,
+    "lo": 0.571,
+    "hi": 0.814,
+    "n_pos": 26,
+    "n_neg": 115,
+    "dropped": [
+     10,
+     85
+    ]
+   },
+   "MET vs UNRELATED": {
+    "auc": 0.458,
+    "lo": 0.353,
+    "hi": 0.562,
+    "n_pos": 34,
+    "n_neg": 115,
+    "dropped": [
+     17,
+     85
+    ]
+   },
+   "REL vs MET": {
+    "auc": 0.624,
+    "lo": 0.474,
+    "hi": 0.775,
+    "n_pos": 17,
+    "n_neg": 34,
+    "dropped": [
+     11,
+     17
+    ]
+   },
+   "T2a SHARED vs FALSE_FRIEND (content)": {
+    "auc": 0.594,
+    "lo": 0.415,
+    "hi": 0.778,
+    "n_pos": 26,
+    "n_neg": 9,
+    "dropped": [
+     10,
+     5
+    ]
+   },
+   "T2b SHARED vs FALSE_FRIEND (glossary)": {
+    "auc": 0.615,
+    "lo": 0.423,
+    "hi": 0.797,
+    "n_pos": 26,
+    "n_neg": 11,
+    "dropped": [
+     10,
+     9
+    ]
+   },
+   "discovery_rule": false
+  },
+  "M5_archetype_match (circular)": {
+   "T1 SHARED vs MET": {
+    "auc": 0.658,
+    "lo": 0.552,
+    "hi": 0.764,
+    "n_pos": 33,
+    "n_neg": 50,
+    "dropped": [
+     3,
+     1
+    ]
+   },
+   "T2 SHARED vs FALSE_FRIEND": {
+    "auc": 0.568,
+    "lo": 0.388,
+    "hi": 0.744,
+    "n_pos": 33,
+    "n_neg": 10,
+    "dropped": [
+     3,
+     24
+    ]
+   },
+   "T3 SHARED vs UNRELATED": {
+    "auc": 0.762,
+    "lo": 0.673,
+    "hi": 0.842,
+    "n_pos": 33,
+    "n_neg": 142,
+    "dropped": [
+     3,
+     58
+    ]
+   },
+   "MET vs UNRELATED": {
+    "auc": 0.604,
+    "lo": 0.537,
+    "hi": 0.675,
+    "n_pos": 50,
+    "n_neg": 142,
+    "dropped": [
+     1,
+     58
+    ]
+   },
+   "REL vs MET": {
+    "auc": 0.532,
+    "lo": 0.416,
+    "hi": 0.648,
+    "n_pos": 26,
+    "n_neg": 50,
+    "dropped": [
+     2,
+     1
+    ]
+   },
+   "T2a SHARED vs FALSE_FRIEND (content)": {
+    "auc": 0.568,
+    "lo": 0.388,
+    "hi": 0.744,
+    "n_pos": 33,
+    "n_neg": 10,
+    "dropped": [
+     3,
+     4
+    ]
+   },
+   "T2b SHARED vs FALSE_FRIEND (glossary)": {
+    "auc": null,
+    "n_pos": 33,
+    "n_neg": 0,
+    "dropped": [
+     3,
+     20
+    ]
+   },
+   "discovery_rule": false
+  }
+ },
+ "class_means": {
+  "M1_entry_cosine": {
+   "SHARED": [
+    0.821280935583625,
+    36
+   ],
+   "REL": [
+    0.7952300926626037,
+    28
+   ],
+   "MET": [
+    0.7307029066022052,
+    51
+   ],
+   "FALSE_FRIEND": [
+    0.7953290341198483,
+    34
+   ],
+   "UNRELATED": [
+    0.6694431173511407,
+    200
+   ]
+  },
+  "M2_surprise_factor": {
+   "SHARED": [
+    1.2070183996043151,
+    36
+   ],
+   "REL": [
+    1.1731147297978028,
+    28
+   ],
+   "MET": [
+    1.073911620248886,
+    51
+   ],
+   "FALSE_FRIEND": [
+    1.191306601801832,
+    34
+   ],
+   "UNRELATED": [
+    1.0015908781973848,
+    200
+   ]
+  },
+  "M3_form_chunk_cosine": {
+   "SHARED": [
+    0.7289975039706118,
+    32
+   ],
+   "REL": [
+    0.6879384726868096,
+    27
+   ],
+   "MET": [
+    0.6115229283338732,
+    45
+   ],
+   "FALSE_FRIEND": [
+    0.7196939667778379,
+    28
+   ],
+   "UNRELATED": [
+    0.5791311494616075,
+    175
+   ]
+  },
+  "M4_equation_features": {
+   "SHARED": [
+    0.44245394882652306,
+    26
+   ],
+   "REL": [
+    0.27610641209973036,
+    17
+   ],
+   "MET": [
+    0.1688423031034322,
+    34
+   ],
+   "FALSE_FRIEND": [
+    0.2959300926342664,
+    20
+   ],
+   "UNRELATED": [
+    0.17869245905734304,
+    115
+   ]
+  },
+  "M5_archetype_match (circular)": {
+   "SHARED": [
+    0.6363636363636364,
+    33
+   ],
+   "REL": [
+    0.38461538461538464,
+    26
+   ],
+   "MET": [
+    0.32,
+    50
+   ],
+   "FALSE_FRIEND": [
+    0.5,
+    10
+   ],
+   "UNRELATED": [
+    0.11267605633802817,
+    142
+   ]
+  }
+ }
+}

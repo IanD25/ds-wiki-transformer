@@ -1,0 +1,23 @@
+SHARED        same first domain: 22/36
+REL           same first domain: 13/28
+MET           same first domain: 12/51
+FALSE_FRIEND  same first domain: 17/34
+UNRELATED     same first domain: 39/200
+M1_entry_cosine        T1 cross-domain only  AUC 0.934 [0.857, 0.985]  n=14/39
+M1_entry_cosine        T1 same-domain only   AUC 0.814 [0.655, 0.943]  n=22/12
+M3_form_chunk_cosine   T1 cross-domain only  AUC 0.909 [0.795, 0.988]  n=13/33
+M3_form_chunk_cosine   T1 same-domain only   AUC 0.794 [0.623, 0.939]  n=19/12
+M4_equation_features   T1 cross-domain only  AUC 0.623 [0.444, 0.808]  n=11/27
+M4_equation_features   T1 same-domain only   AUC 0.719 [0.467, 0.943]  n=15/7
+
+M1 median SHARED score 0.831; MET / FALSE_FRIEND pairs above it:
+  0.894 FALSE_FRIEND gloss_fisher_information_classical ~ gloss_fisher_information_quantum_bures
+  0.870 FALSE_FRIEND gloss_quantum_corrections_nonperturbative ~ gloss_quantum_corrections_perturbative
+  0.859 FALSE_FRIEND gloss_quantum_corrections_perturbative ~ gloss_quantum_corrections_regime_changing
+  0.858 FALSE_FRIEND gloss_fisher_information_fath_index ~ gloss_fisher_information_location
+  0.853 FALSE_FRIEND gloss_observer_classical_gr ~ gloss_observer_thermodynamic
+  0.849 FALSE_FRIEND gloss_relative_entropy_classical_kl ~ gloss_relative_entropy_modular_hamiltonian
+  0.845 FALSE_FRIEND gloss_observer_algebraic_clpw ~ gloss_observer_classical_gr
+  0.840 MET          FL2 ~ FL15
+  0.838 FALSE_FRIEND gloss_effective_dimension_hausdorff ~ gloss_effective_dimension_spectral_network
+  0.832 FALSE_FRIEND gloss_observer_algebraic_clpw ~ gloss_observer_thermodynamic

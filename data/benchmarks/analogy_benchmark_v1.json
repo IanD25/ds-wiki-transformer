@@ -1,0 +1,2460 @@
+{
+ "meta": {
+  "version": 1,
+  "date": "2026-12-18",
+  "prereg": "docs/experiments/ANALOGY_BENCHMARK_PREREG_2026_12_18.md",
+  "prereg_sha256": "e6b6bb910407ca2de1b2a1755ffc5d7f206435b2511202aa3352288607650a10",
+  "counts": {
+   "SHARED": 36,
+   "MET": 51,
+   "REL": 28,
+   "FALSE_FRIEND": 34,
+   "UNRELATED": 200
+  }
+ },
+ "items": [
+  {
+   "a": "B1",
+   "b": "B2",
+   "class": "SHARED",
+   "code": "EQ",
+   "source": "analogy audit pair 1"
+  },
+  {
+   "a": "F1",
+   "b": "F2",
+   "class": "MET",
+   "code": "MET",
+   "source": "analogy audit pair 2"
+  },
+  {
+   "a": "F2",
+   "b": "TD5",
+   "class": "MET",
+   "code": "MET",
+   "source": "analogy audit pair 3"
+  },
+  {
+   "a": "A2",
+   "b": "ES14",
+   "class": "MET",
+   "code": "MET",
+   "source": "analogy audit pair 4"
+  },
+  {
+   "a": "BIO7",
+   "b": "D2",
+   "class": "MET",
+   "code": "MET",
+   "source": "analogy audit pair 5"
+  },
+  {
+   "a": "BIO10",
+   "b": "KC1",
+   "class": "MET",
+   "code": "MET",
+   "source": "analogy audit pair 6"
+  },
+  {
+   "a": "BIO11",
+   "b": "B1",
+   "class": "MET",
+   "code": "MET",
+   "source": "analogy audit pair 7"
+  },
+  {
+   "a": "CHEM2",
+   "b": "B5",
+   "class": "SHARED",
+   "code": "PAR",
+   "source": "analogy audit pair 8"
+  },
+  {
+   "a": "CHEM3",
+   "b": "BIO5",
+   "class": "MET",
+   "code": "MET",
+   "source": "analogy audit pair 9"
+  },
+  {
+   "a": "CHEM4",
+   "b": "CHEM2",
+   "class": "SHARED",
+   "code": "EQ",
+   "source": "analogy audit pair 10"
+  },
+  {
+   "a": "MATH4",
+   "b": "INFO5",
+   "class": "REL",
+   "code": "REL",
+   "source": "analogy audit pair 11"
+  },
+  {
+   "a": "MATH4",
+   "b": "QM2",
+   "class": "MET",
+   "code": "MET",
+   "source": "analogy audit pair 12"
+  },
+  {
+   "a": "INFO1",
+   "b": "TD3",
+   "class": "SHARED",
+   "code": "EQ",
+   "source": "analogy audit pair 13"
+  },
+  {
+   "a": "INFO2",
+   "b": "TD3",
+   "class": "MET",
+   "code": "MET",
+   "source": "analogy audit pair 14"
+  },
+  {
+   "a": "INFO3",
+   "b": "QM2",
+   "class": "MET",
+   "code": "MET",
+   "source": "analogy audit pair 15"
+  },
+  {
+   "a": "INFO4",
+   "b": "TD3",
+   "class": "REL",
+   "code": "REL",
+   "source": "analogy audit pair 16"
+  },
+  {
+   "a": "INFO5",
+   "b": "INFO1",
+   "class": "REL",
+   "code": "REL",
+   "source": "analogy audit pair 17"
+  },
+  {
+   "a": "STAT1",
+   "b": "AM1",
+   "class": "SHARED",
+   "code": "CON",
+   "source": "analogy audit pair 18"
+  },
+  {
+   "a": "CS1",
+   "b": "MATH4",
+   "class": "REL",
+   "code": "REL",
+   "source": "analogy audit pair 19"
+  },
+  {
+   "a": "CS2",
+   "b": "MATH4",
+   "class": "SHARED",
+   "code": "CON",
+   "source": "analogy audit pair 20"
+  },
+  {
+   "a": "CS3",
+   "b": "MATH4",
+   "class": "SHARED",
+   "code": "CON",
+   "source": "analogy audit pair 21"
+  },
+  {
+   "a": "CS4",
+   "b": "D2",
+   "class": "MET",
+   "code": "MET",
+   "source": "analogy audit pair 22"
+  },
+  {
+   "a": "CS4",
+   "b": "MATH4",
+   "class": "MET",
+   "code": "MET",
+   "source": "analogy audit pair 23"
+  },
+  {
+   "a": "CS6",
+   "b": "QM2",
+   "class": "MET",
+   "code": "MET",
+   "source": "analogy audit pair 24"
+  },
+  {
+   "a": "CS7",
+   "b": "QM2",
+   "class": "MET",
+   "code": "MET",
+   "source": "analogy audit pair 25"
+  },
+  {
+   "a": "CS8",
+   "b": "TD8",
+   "class": "MET",
+   "code": "MET",
+   "source": "analogy audit pair 26"
+  },
+  {
+   "a": "CS9",
+   "b": "FM2",
+   "class": "MET",
+   "code": "MET",
+   "source": "analogy audit pair 27"
+  },
+  {
+   "a": "CS9",
+   "b": "DM1",
+   "class": "MET",
+   "code": "MET",
+   "source": "analogy audit pair 28"
+  },
+  {
+   "a": "CS10",
+   "b": "TD3",
+   "class": "MET",
+   "code": "MET",
+   "source": "analogy audit pair 29"
+  },
+  {
+   "a": "CS10",
+   "b": "AM1",
+   "class": "MET",
+   "code": "MET",
+   "source": "analogy audit pair 30"
+  },
+  {
+   "a": "CS11",
+   "b": "B5",
+   "class": "REL",
+   "code": "REL",
+   "source": "analogy audit pair 31"
+  },
+  {
+   "a": "CS12",
+   "b": "MATH4",
+   "class": "MET",
+   "code": "MET",
+   "source": "analogy audit pair 32"
+  },
+  {
+   "a": "CS14",
+   "b": "BIO10",
+   "class": "MET",
+   "code": "MET",
+   "source": "analogy audit pair 33"
+  },
+  {
+   "a": "CS15",
+   "b": "MATH4",
+   "class": "SHARED",
+   "code": "CON",
+   "source": "analogy audit pair 34"
+  },
+  {
+   "a": "CS15",
+   "b": "TD3",
+   "class": "MET",
+   "code": "MET",
+   "source": "analogy audit pair 35"
+  },
+  {
+   "a": "OP1",
+   "b": "AM1",
+   "class": "SHARED",
+   "code": "CON",
+   "source": "analogy audit pair 36"
+  },
+  {
+   "a": "ES10",
+   "b": "ES14",
+   "class": "MET",
+   "code": "MET",
+   "source": "analogy audit pair 37"
+  },
+  {
+   "a": "ES11",
+   "b": "ES13",
+   "class": "SHARED",
+   "code": "PAR",
+   "source": "analogy audit pair 38"
+  },
+  {
+   "a": "EM2",
+   "b": "EM1",
+   "class": "SHARED",
+   "code": "EQ",
+   "source": "analogy audit pair 39"
+  },
+  {
+   "a": "AM4",
+   "b": "QM1",
+   "class": "REL",
+   "code": "REL",
+   "source": "analogy audit pair 40"
+  },
+  {
+   "a": "AM3",
+   "b": "QM1",
+   "class": "REL",
+   "code": "REL",
+   "source": "analogy audit pair 41"
+  },
+  {
+   "a": "TD9",
+   "b": "TD10",
+   "class": "REL",
+   "code": "REL",
+   "source": "analogy audit pair 42"
+  },
+  {
+   "a": "EM6",
+   "b": "GV3",
+   "class": "SHARED",
+   "code": "EQ",
+   "source": "analogy audit pair 43"
+  },
+  {
+   "a": "CM2",
+   "b": "EM6",
+   "class": "SHARED",
+   "code": "EQ",
+   "source": "analogy audit pair 44"
+  },
+  {
+   "a": "FM4",
+   "b": "FM5",
+   "class": "SHARED",
+   "code": "PAR",
+   "source": "analogy audit pair 45"
+  },
+  {
+   "a": "DM1",
+   "b": "TD10",
+   "class": "SHARED",
+   "code": "EQ",
+   "source": "analogy audit pair 46"
+  },
+  {
+   "a": "CM9",
+   "b": "DM1",
+   "class": "MET",
+   "code": "MET",
+   "source": "analogy audit pair 47"
+  },
+  {
+   "a": "CM9",
+   "b": "TD10",
+   "class": "MET",
+   "code": "MET",
+   "source": "analogy audit pair 48"
+  },
+  {
+   "a": "EM12",
+   "b": "EM7",
+   "class": "REL",
+   "code": "REL",
+   "source": "analogy audit pair 49"
+  },
+  {
+   "a": "FM7",
+   "b": "DM1",
+   "class": "SHARED",
+   "code": "EQ",
+   "source": "analogy audit pair 50"
+  },
+  {
+   "a": "FM7",
+   "b": "EM9",
+   "class": "SHARED",
+   "code": "EQ",
+   "source": "analogy audit pair 51"
+  },
+  {
+   "a": "MS1",
+   "b": "EM9",
+   "class": "MET",
+   "code": "MET",
+   "source": "analogy audit pair 52"
+  },
+  {
+   "a": "MS1",
+   "b": "DM1",
+   "class": "MET",
+   "code": "MET",
+   "source": "analogy audit pair 53"
+  },
+  {
+   "a": "EM1",
+   "b": "GV3",
+   "class": "SHARED",
+   "code": "EQ",
+   "source": "analogy audit pair 54"
+  },
+  {
+   "a": "EM12",
+   "b": "EM3",
+   "class": "SHARED",
+   "code": "EQ",
+   "source": "analogy audit pair 55"
+  },
+  {
+   "a": "GL2",
+   "b": "GL3",
+   "class": "SHARED",
+   "code": "PAR",
+   "source": "analogy audit pair 56"
+  },
+  {
+   "a": "GL2",
+   "b": "GL4",
+   "class": "SHARED",
+   "code": "PAR",
+   "source": "analogy audit pair 57"
+  },
+  {
+   "a": "GL2",
+   "b": "GL5",
+   "class": "SHARED",
+   "code": "PAR",
+   "source": "analogy audit pair 58"
+  },
+  {
+   "a": "GL3",
+   "b": "GL4",
+   "class": "SHARED",
+   "code": "PAR",
+   "source": "analogy audit pair 59"
+  },
+  {
+   "a": "GL3",
+   "b": "GL5",
+   "class": "SHARED",
+   "code": "PAR",
+   "source": "analogy audit pair 60"
+  },
+  {
+   "a": "GL4",
+   "b": "GL5",
+   "class": "SHARED",
+   "code": "PAR",
+   "source": "analogy audit pair 61"
+  },
+  {
+   "a": "KC3",
+   "b": "KC1",
+   "class": "MET",
+   "code": "MET",
+   "source": "analogy audit pair 62"
+  },
+  {
+   "a": "KC6",
+   "b": "KC7",
+   "class": "SHARED",
+   "code": "PAR",
+   "source": "analogy audit pair 63"
+  },
+  {
+   "a": "OP5",
+   "b": "OP3",
+   "class": "MET",
+   "code": "MET",
+   "source": "analogy audit pair 64"
+  },
+  {
+   "a": "OP5",
+   "b": "OP6",
+   "class": "MET",
+   "code": "MET",
+   "source": "analogy audit pair 65"
+  },
+  {
+   "a": "OP6",
+   "b": "B1",
+   "class": "SHARED",
+   "code": "EQ",
+   "source": "analogy audit pair 66"
+  },
+  {
+   "a": "FL2",
+   "b": "FL15",
+   "class": "MET",
+   "code": "MET",
+   "source": "analogy audit pair 67"
+  },
+  {
+   "a": "FL3",
+   "b": "CS1",
+   "class": "MET",
+   "code": "MET",
+   "source": "analogy audit pair 68"
+  },
+  {
+   "a": "FL5",
+   "b": "CS4",
+   "class": "REL",
+   "code": "REL",
+   "source": "analogy audit pair 69"
+  },
+  {
+   "a": "FL6",
+   "b": "INFO1",
+   "class": "MET",
+   "code": "MET",
+   "source": "analogy audit pair 70"
+  },
+  {
+   "a": "FL7",
+   "b": "CS1",
+   "class": "MET",
+   "code": "MET",
+   "source": "analogy audit pair 71"
+  },
+  {
+   "a": "FL8",
+   "b": "MATH4",
+   "class": "REL",
+   "code": "REL",
+   "source": "analogy audit pair 72"
+  },
+  {
+   "a": "FL9",
+   "b": "FL15",
+   "class": "REL",
+   "code": "REL",
+   "source": "analogy audit pair 73"
+  },
+  {
+   "a": "FL10",
+   "b": "FL22",
+   "class": "REL",
+   "code": "REL",
+   "source": "analogy audit pair 74"
+  },
+  {
+   "a": "FL11",
+   "b": "MATH4",
+   "class": "REL",
+   "code": "REL",
+   "source": "analogy audit pair 75"
+  },
+  {
+   "a": "FL15",
+   "b": "MATH4",
+   "class": "REL",
+   "code": "REL",
+   "source": "analogy audit pair 76"
+  },
+  {
+   "a": "FL19",
+   "b": "FL10",
+   "class": "REL",
+   "code": "REL",
+   "source": "analogy audit pair 77"
+  },
+  {
+   "a": "FL20",
+   "b": "FL15",
+   "class": "SHARED",
+   "code": "EQ",
+   "source": "analogy audit pair 78"
+  },
+  {
+   "a": "FL22",
+   "b": "MATH4",
+   "class": "REL",
+   "code": "REL",
+   "source": "analogy audit pair 79"
+  },
+  {
+   "a": "FL4",
+   "b": "CS4",
+   "class": "REL",
+   "code": "REL",
+   "source": "analogy audit pair 80"
+  },
+  {
+   "a": "FL9",
+   "b": "INFO1",
+   "class": "MET",
+   "code": "MET",
+   "source": "analogy audit pair 81"
+  },
+  {
+   "a": "FL10",
+   "b": "STAT1",
+   "class": "MET",
+   "code": "MET",
+   "source": "analogy audit pair 82"
+  },
+  {
+   "a": "FL12",
+   "b": "CS1",
+   "class": "REL",
+   "code": "REL",
+   "source": "analogy audit pair 83"
+  },
+  {
+   "a": "FL13",
+   "b": "INFO1",
+   "class": "MET",
+   "code": "MET",
+   "source": "analogy audit pair 84"
+  },
+  {
+   "a": "FL14",
+   "b": "BIO3",
+   "class": "MET",
+   "code": "MET",
+   "source": "analogy audit pair 85"
+  },
+  {
+   "a": "FL17",
+   "b": "INFO5",
+   "class": "MET",
+   "code": "MET",
+   "source": "analogy audit pair 86"
+  },
+  {
+   "a": "FL18",
+   "b": "MATH3",
+   "class": "MET",
+   "code": "MET",
+   "source": "analogy audit pair 87"
+  },
+  {
+   "a": "FL19",
+   "b": "MATH1",
+   "class": "MET",
+   "code": "MET",
+   "source": "analogy audit pair 88"
+  },
+  {
+   "a": "FL21",
+   "b": "INFO5",
+   "class": "MET",
+   "code": "MET",
+   "source": "analogy audit pair 89"
+  },
+  {
+   "a": "EM14",
+   "b": "QM2",
+   "class": "MET",
+   "code": "MET",
+   "source": "analogy audit pair 90"
+  },
+  {
+   "a": "IT02",
+   "b": "TD3",
+   "class": "SHARED",
+   "code": "EQ",
+   "source": "analogy audit pair 91"
+  },
+  {
+   "a": "IT08",
+   "b": "GV1",
+   "class": "MET",
+   "code": "MET",
+   "source": "analogy audit pair 92"
+  },
+  {
+   "a": "HB02",
+   "b": "IT02",
+   "class": "REL",
+   "code": "REL",
+   "source": "analogy audit pair 93"
+  },
+  {
+   "a": "HB04",
+   "b": "HB05",
+   "class": "SHARED",
+   "code": "EQ",
+   "source": "analogy audit pair 94"
+  },
+  {
+   "a": "HB04",
+   "b": "RD1",
+   "class": "REL",
+   "code": "REL",
+   "source": "analogy audit pair 95"
+  },
+  {
+   "a": "HB06",
+   "b": "TD3",
+   "class": "SHARED",
+   "code": "EQ",
+   "source": "analogy audit pair 96"
+  },
+  {
+   "a": "HB06",
+   "b": "INFO4",
+   "class": "MET",
+   "code": "MET",
+   "source": "analogy audit pair 97"
+  },
+  {
+   "a": "GT06",
+   "b": "GT01",
+   "class": "REL",
+   "code": "REL",
+   "source": "analogy audit pair 98"
+  },
+  {
+   "a": "GT08",
+   "b": "CM1",
+   "class": "REL",
+   "code": "REL",
+   "source": "analogy audit pair 99"
+  },
+  {
+   "a": "RG01",
+   "b": "INFO4",
+   "class": "REL",
+   "code": "REL",
+   "source": "analogy audit pair 100"
+  },
+  {
+   "a": "RG03",
+   "b": "INFO4",
+   "class": "REL",
+   "code": "REL",
+   "source": "analogy audit pair 101"
+  },
+  {
+   "a": "RG04",
+   "b": "INFO4",
+   "class": "MET",
+   "code": "MET",
+   "source": "analogy audit pair 102"
+  },
+  {
+   "a": "RG04",
+   "b": "HB06",
+   "class": "MET",
+   "code": "MET",
+   "source": "analogy audit pair 103"
+  },
+  {
+   "a": "RG05",
+   "b": "TD3",
+   "class": "MET",
+   "code": "MET",
+   "source": "analogy audit pair 104"
+  },
+  {
+   "a": "HB09",
+   "b": "NE03",
+   "class": "SHARED",
+   "code": "BND",
+   "source": "analogy audit pair 105"
+  },
+  {
+   "a": "HB09",
+   "b": "IT03",
+   "class": "REL",
+   "code": "REL",
+   "source": "analogy audit pair 106"
+  },
+  {
+   "a": "GT07",
+   "b": "NE03",
+   "class": "SHARED",
+   "code": "BND",
+   "source": "analogy audit pair 107"
+  },
+  {
+   "a": "GT07",
+   "b": "NE04",
+   "class": "MET",
+   "code": "MET",
+   "source": "analogy audit pair 108"
+  },
+  {
+   "a": "GT07",
+   "b": "IT06",
+   "class": "SHARED",
+   "code": "BND",
+   "source": "analogy audit pair 109"
+  },
+  {
+   "a": "GT09",
+   "b": "D2",
+   "class": "SHARED",
+   "code": "CON",
+   "source": "analogy audit pair 110"
+  },
+  {
+   "a": "GT10",
+   "b": "GT07",
+   "class": "REL",
+   "code": "REL",
+   "source": "analogy audit pair 111"
+  },
+  {
+   "a": "EWS7",
+   "b": "STAT5",
+   "class": "SHARED",
+   "code": "CON",
+   "source": "analogy audit pair 112"
+  },
+  {
+   "a": "NE09",
+   "b": "NE05",
+   "class": "REL",
+   "code": "REL",
+   "source": "analogy audit pair 113"
+  },
+  {
+   "a": "BIO21",
+   "b": "NE09",
+   "class": "MET",
+   "code": "MET",
+   "source": "analogy audit pair 114"
+  },
+  {
+   "a": "BIO27",
+   "b": "BIO26",
+   "class": "MET",
+   "code": "MET",
+   "source": "analogy audit pair 115"
+  },
+  {
+   "a": "Ax2",
+   "b": "STAT7",
+   "class": "FALSE_FRIEND",
+   "code": "content",
+   "source": "disambiguates from link"
+  },
+  {
+   "a": "B5",
+   "b": "BIO22",
+   "class": "FALSE_FRIEND",
+   "code": "content",
+   "source": "disambiguates from link"
+  },
+  {
+   "a": "B5",
+   "b": "NE10",
+   "class": "FALSE_FRIEND",
+   "code": "content",
+   "source": "disambiguates from link"
+  },
+  {
+   "a": "BIO16",
+   "b": "EWS6",
+   "class": "FALSE_FRIEND",
+   "code": "content",
+   "source": "disambiguates from link"
+  },
+  {
+   "a": "EM11",
+   "b": "NE07",
+   "class": "FALSE_FRIEND",
+   "code": "content",
+   "source": "disambiguates from link"
+  },
+  {
+   "a": "EWS6",
+   "b": "X0_FIM_Regimes",
+   "class": "FALSE_FRIEND",
+   "code": "content",
+   "source": "disambiguates from link"
+  },
+  {
+   "a": "GT01",
+   "b": "GT12",
+   "class": "FALSE_FRIEND",
+   "code": "content",
+   "source": "disambiguates from link"
+  },
+  {
+   "a": "GT10",
+   "b": "GT12",
+   "class": "FALSE_FRIEND",
+   "code": "content",
+   "source": "disambiguates from link"
+  },
+  {
+   "a": "GT13",
+   "b": "GT15",
+   "class": "FALSE_FRIEND",
+   "code": "content",
+   "source": "disambiguates from link"
+  },
+  {
+   "a": "ML1",
+   "b": "gloss_participation_ratio",
+   "class": "FALSE_FRIEND",
+   "code": "content",
+   "source": "disambiguates from link"
+  },
+  {
+   "a": "ML2",
+   "b": "gloss_effective_dimension",
+   "class": "FALSE_FRIEND",
+   "code": "content",
+   "source": "disambiguates from link"
+  },
+  {
+   "a": "NET1",
+   "b": "STAT7",
+   "class": "FALSE_FRIEND",
+   "code": "content",
+   "source": "disambiguates from link"
+  },
+  {
+   "a": "NET1",
+   "b": "gloss_effective_dimension_spectral_network",
+   "class": "FALSE_FRIEND",
+   "code": "content",
+   "source": "disambiguates from link"
+  },
+  {
+   "a": "NET1",
+   "b": "gloss_fisher_information_gap_position",
+   "class": "FALSE_FRIEND",
+   "code": "content",
+   "source": "disambiguates from link"
+  },
+  {
+   "a": "gloss_anomalous_dimension_cca_isotropy_iota",
+   "b": "gloss_anomalous_dimension_critical",
+   "class": "FALSE_FRIEND",
+   "code": "glossary",
+   "source": "disambiguates from link"
+  },
+  {
+   "a": "gloss_effective_dimension_hausdorff",
+   "b": "gloss_effective_dimension_pr_fim",
+   "class": "FALSE_FRIEND",
+   "code": "glossary",
+   "source": "disambiguates from link"
+  },
+  {
+   "a": "gloss_effective_dimension_hausdorff",
+   "b": "gloss_effective_dimension_spectral_network",
+   "class": "FALSE_FRIEND",
+   "code": "glossary",
+   "source": "disambiguates from link"
+  },
+  {
+   "a": "gloss_effective_dimension_mattingly",
+   "b": "gloss_effective_dimension_pr_fim",
+   "class": "FALSE_FRIEND",
+   "code": "glossary",
+   "source": "disambiguates from link"
+  },
+  {
+   "a": "gloss_effective_dimension_pr_fim",
+   "b": "gloss_effective_dimension_spectral_network",
+   "class": "FALSE_FRIEND",
+   "code": "glossary",
+   "source": "disambiguates from link"
+  },
+  {
+   "a": "gloss_effective_dimension_pr_fim",
+   "b": "gloss_fisher_information_gap_position",
+   "class": "FALSE_FRIEND",
+   "code": "glossary",
+   "source": "disambiguates from link"
+  },
+  {
+   "a": "gloss_fisher_information_classical",
+   "b": "gloss_fisher_information_fath_index",
+   "class": "FALSE_FRIEND",
+   "code": "glossary",
+   "source": "disambiguates from link"
+  },
+  {
+   "a": "gloss_fisher_information_classical",
+   "b": "gloss_fisher_information_gap_position",
+   "class": "FALSE_FRIEND",
+   "code": "glossary",
+   "source": "disambiguates from link"
+  },
+  {
+   "a": "gloss_fisher_information_classical",
+   "b": "gloss_fisher_information_location",
+   "class": "FALSE_FRIEND",
+   "code": "glossary",
+   "source": "disambiguates from link"
+  },
+  {
+   "a": "gloss_fisher_information_classical",
+   "b": "gloss_fisher_information_quantum_bures",
+   "class": "FALSE_FRIEND",
+   "code": "glossary",
+   "source": "disambiguates from link"
+  },
+  {
+   "a": "gloss_fisher_information_fath_index",
+   "b": "gloss_fisher_information_location",
+   "class": "FALSE_FRIEND",
+   "code": "glossary",
+   "source": "disambiguates from link"
+  },
+  {
+   "a": "gloss_information_geometry_amari_dual_connections",
+   "b": "gloss_information_geometry_petz_quantum_family",
+   "class": "FALSE_FRIEND",
+   "code": "glossary",
+   "source": "disambiguates from link"
+  },
+  {
+   "a": "gloss_observer_algebraic_clpw",
+   "b": "gloss_observer_classical_gr",
+   "class": "FALSE_FRIEND",
+   "code": "glossary",
+   "source": "disambiguates from link"
+  },
+  {
+   "a": "gloss_observer_algebraic_clpw",
+   "b": "gloss_observer_qm_measurement",
+   "class": "FALSE_FRIEND",
+   "code": "glossary",
+   "source": "disambiguates from link"
+  },
+  {
+   "a": "gloss_observer_algebraic_clpw",
+   "b": "gloss_observer_thermodynamic",
+   "class": "FALSE_FRIEND",
+   "code": "glossary",
+   "source": "disambiguates from link"
+  },
+  {
+   "a": "gloss_observer_classical_gr",
+   "b": "gloss_observer_thermodynamic",
+   "class": "FALSE_FRIEND",
+   "code": "glossary",
+   "source": "disambiguates from link"
+  },
+  {
+   "a": "gloss_quantum_corrections_nonperturbative",
+   "b": "gloss_quantum_corrections_perturbative",
+   "class": "FALSE_FRIEND",
+   "code": "glossary",
+   "source": "disambiguates from link"
+  },
+  {
+   "a": "gloss_quantum_corrections_nonperturbative",
+   "b": "gloss_quantum_corrections_regime_changing",
+   "class": "FALSE_FRIEND",
+   "code": "glossary",
+   "source": "disambiguates from link"
+  },
+  {
+   "a": "gloss_quantum_corrections_perturbative",
+   "b": "gloss_quantum_corrections_regime_changing",
+   "class": "FALSE_FRIEND",
+   "code": "glossary",
+   "source": "disambiguates from link"
+  },
+  {
+   "a": "gloss_relative_entropy_classical_kl",
+   "b": "gloss_relative_entropy_modular_hamiltonian",
+   "class": "FALSE_FRIEND",
+   "code": "glossary",
+   "source": "disambiguates from link"
+  },
+  {
+   "a": "A2",
+   "b": "FL11",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "AM1",
+   "b": "BIO10",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "AM1",
+   "b": "RD1",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "AM3",
+   "b": "B1",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "AM3",
+   "b": "ES13",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "AM3",
+   "b": "FL8",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "Ax2",
+   "b": "B1",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "Ax2",
+   "b": "FL8",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "Ax2",
+   "b": "INFO2",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "Ax2",
+   "b": "gloss_observer_thermodynamic",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "B1",
+   "b": "RG05",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "B2",
+   "b": "EM11",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "B2",
+   "b": "GL2",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "B5",
+   "b": "D2",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "B5",
+   "b": "INFO2",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "B5",
+   "b": "OP5",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "BIO10",
+   "b": "CM9",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "BIO10",
+   "b": "CS8",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "BIO10",
+   "b": "HB04",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "BIO10",
+   "b": "IT02",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "BIO10",
+   "b": "IT03",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "BIO10",
+   "b": "IT06",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "BIO10",
+   "b": "NE05",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "BIO10",
+   "b": "RG03",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "BIO16",
+   "b": "BIO26",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "BIO16",
+   "b": "NE03",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "BIO21",
+   "b": "FL21",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "BIO22",
+   "b": "GT09",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "BIO22",
+   "b": "MS1",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "BIO22",
+   "b": "NE10",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "BIO22",
+   "b": "OP6",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "BIO27",
+   "b": "NE09",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "BIO27",
+   "b": "NET1",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "BIO27",
+   "b": "STAT5",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "BIO5",
+   "b": "EM11",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "BIO5",
+   "b": "RG01",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "BIO5",
+   "b": "STAT1",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "CHEM2",
+   "b": "CS12",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "CHEM2",
+   "b": "EM14",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "CHEM2",
+   "b": "gloss_observer_classical_gr",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "CHEM3",
+   "b": "CS1",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "CHEM4",
+   "b": "EWS7",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "CHEM4",
+   "b": "FL4",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "CHEM4",
+   "b": "IT08",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "CHEM4",
+   "b": "gloss_effective_dimension_mattingly",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "CM1",
+   "b": "FM4",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "CM2",
+   "b": "FL3",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "CM9",
+   "b": "FL17",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "CS1",
+   "b": "QM1",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "CS10",
+   "b": "GT06",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "CS10",
+   "b": "HB02",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "CS10",
+   "b": "STAT7",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "CS11",
+   "b": "CS6",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "CS11",
+   "b": "gloss_fisher_information_fath_index",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "CS12",
+   "b": "GT09",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "CS12",
+   "b": "IT08",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "CS15",
+   "b": "ES10",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "CS15",
+   "b": "HB06",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "CS15",
+   "b": "IT08",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "CS2",
+   "b": "GV1",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "CS3",
+   "b": "GT08",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "CS3",
+   "b": "INFO4",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "CS4",
+   "b": "DM1",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "CS4",
+   "b": "gloss_observer_thermodynamic",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "CS4",
+   "b": "gloss_relative_entropy_classical_kl",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "CS6",
+   "b": "GL5",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "CS6",
+   "b": "IT03",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "CS7",
+   "b": "GT13",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "CS7",
+   "b": "GV3",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "CS7",
+   "b": "gloss_fisher_information_location",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "CS8",
+   "b": "ES13",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "CS8",
+   "b": "FL22",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "CS8",
+   "b": "gloss_participation_ratio",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "CS9",
+   "b": "EWS6",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "DM1",
+   "b": "ES10",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "DM1",
+   "b": "HB04",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "EM1",
+   "b": "ES11",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "EM1",
+   "b": "OP3",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "EM1",
+   "b": "X0_FIM_Regimes",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "EM11",
+   "b": "gloss_quantum_corrections_regime_changing",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "EM12",
+   "b": "EWS7",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "EM12",
+   "b": "GT15",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "EM14",
+   "b": "FL18",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "EM14",
+   "b": "GT07",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "EM14",
+   "b": "gloss_quantum_corrections_nonperturbative",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "EM3",
+   "b": "HB05",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "EM7",
+   "b": "MATH3",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "EM7",
+   "b": "gloss_fisher_information_fath_index",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "EM9",
+   "b": "GL5",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "EM9",
+   "b": "NE03",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "ES10",
+   "b": "F1",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "ES10",
+   "b": "NE04",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "ES11",
+   "b": "FL13",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "ES11",
+   "b": "IT03",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "ES13",
+   "b": "IT08",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "EWS6",
+   "b": "INFO3",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "EWS7",
+   "b": "NE03",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "EWS7",
+   "b": "STAT7",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "EWS7",
+   "b": "gloss_observer_thermodynamic",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "F1",
+   "b": "NE07",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "F1",
+   "b": "RD1",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "F2",
+   "b": "gloss_information_geometry_amari_dual_connections",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "FL10",
+   "b": "FL21",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "FL10",
+   "b": "KC3",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "FL11",
+   "b": "QM1",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "FL12",
+   "b": "MATH1",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "FL12",
+   "b": "NE05",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "FL13",
+   "b": "gloss_observer_classical_gr",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "FL15",
+   "b": "FM2",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "FL17",
+   "b": "NE03",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "FL17",
+   "b": "gloss_observer_qm_measurement",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "FL18",
+   "b": "MATH4",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "FL18",
+   "b": "gloss_fisher_information_quantum_bures",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "FL18",
+   "b": "gloss_participation_ratio",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "FL19",
+   "b": "FL5",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "FL19",
+   "b": "INFO5",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "FL2",
+   "b": "GT12",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "FL2",
+   "b": "RG01",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "FL21",
+   "b": "FL4",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "FL22",
+   "b": "GT09",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "FL22",
+   "b": "OP6",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "FL22",
+   "b": "TD5",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "FL22",
+   "b": "gloss_effective_dimension",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "FL22",
+   "b": "gloss_relative_entropy_classical_kl",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "FL3",
+   "b": "HB02",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "FL4",
+   "b": "FL5",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "FL6",
+   "b": "FM5",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "FL6",
+   "b": "INFO2",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "FL7",
+   "b": "NE04",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "FL8",
+   "b": "INFO1",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "FL9",
+   "b": "STAT1",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "FM2",
+   "b": "STAT1",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "FM2",
+   "b": "gloss_anomalous_dimension_critical",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "FM4",
+   "b": "NE10",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "FM5",
+   "b": "HB09",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "FM5",
+   "b": "NE04",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "FM7",
+   "b": "NE09",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "FM7",
+   "b": "gloss_effective_dimension",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "GL2",
+   "b": "IT03",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "GL2",
+   "b": "TD10",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "GL3",
+   "b": "INFO5",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "GL3",
+   "b": "gloss_effective_dimension_hausdorff",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "GL4",
+   "b": "KC3",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "GL5",
+   "b": "GT15",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "GL5",
+   "b": "IT08",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "GT01",
+   "b": "INFO1",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "GT01",
+   "b": "OP5",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "GT06",
+   "b": "RG03",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "GT06",
+   "b": "gloss_relative_entropy_modular_hamiltonian",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "GT07",
+   "b": "GV3",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "GT07",
+   "b": "gloss_observer_classical_gr",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "GT07",
+   "b": "gloss_observer_qm_measurement",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "GT08",
+   "b": "INFO2",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "GT08",
+   "b": "gloss_quantum_corrections_regime_changing",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "GT09",
+   "b": "gloss_relative_entropy_classical_kl",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "GT10",
+   "b": "ML2",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "GT12",
+   "b": "INFO1",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "GT13",
+   "b": "QM1",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "GT15",
+   "b": "gloss_participation_ratio",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "GV1",
+   "b": "gloss_observer_classical_gr",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "GV3",
+   "b": "gloss_observer_thermodynamic",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "HB02",
+   "b": "MATH3",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "HB02",
+   "b": "gloss_information_geometry_amari_dual_connections",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "HB05",
+   "b": "NE10",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "HB06",
+   "b": "TD10",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "HB09",
+   "b": "gloss_fisher_information_classical",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "HB09",
+   "b": "gloss_relative_entropy_modular_hamiltonian",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "INFO2",
+   "b": "KC3",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "INFO2",
+   "b": "gloss_effective_dimension_spectral_network",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "INFO2",
+   "b": "gloss_participation_ratio",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "INFO5",
+   "b": "NE04",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "IT03",
+   "b": "MS1",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "IT06",
+   "b": "NE07",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "IT06",
+   "b": "STAT5",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "IT06",
+   "b": "TD5",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "KC3",
+   "b": "MATH4",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "KC6",
+   "b": "gloss_fisher_information_location",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "MATH4",
+   "b": "NE07",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "ML2",
+   "b": "gloss_observer_thermodynamic",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "MS1",
+   "b": "TD9",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "NE03",
+   "b": "NET1",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "NE07",
+   "b": "gloss_quantum_corrections_nonperturbative",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "NE09",
+   "b": "RG01",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "NE09",
+   "b": "gloss_effective_dimension_pr_fim",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "NE09",
+   "b": "gloss_fisher_information_gap_position",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "NE09",
+   "b": "gloss_observer_classical_gr",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "NE10",
+   "b": "gloss_observer_classical_gr",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "NET1",
+   "b": "gloss_information_geometry_amari_dual_connections",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "OP1",
+   "b": "QM1",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "OP1",
+   "b": "X0_FIM_Regimes",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "RG01",
+   "b": "gloss_effective_dimension_pr_fim",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "RG03",
+   "b": "STAT1",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "RG05",
+   "b": "STAT5",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "STAT5",
+   "b": "gloss_effective_dimension_hausdorff",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "TD5",
+   "b": "gloss_effective_dimension_pr_fim",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "TD5",
+   "b": "gloss_information_geometry_petz_quantum_family",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "gloss_anomalous_dimension_cca_isotropy_iota",
+   "b": "gloss_relative_entropy_classical_kl",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "gloss_effective_dimension",
+   "b": "gloss_relative_entropy_classical_kl",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "gloss_effective_dimension_mattingly",
+   "b": "gloss_fisher_information_fath_index",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  },
+  {
+   "a": "gloss_effective_dimension_mattingly",
+   "b": "gloss_fisher_information_gap_position",
+   "class": "UNRELATED",
+   "code": "",
+   "source": "random, seed 20261218"
+  }
+ ]
+}
