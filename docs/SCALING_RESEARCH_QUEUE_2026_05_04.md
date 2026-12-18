@@ -58,6 +58,8 @@ The thermal physics was sound. The combination rule was wrong.
 
 ### ① P14a — branching variance vs. exponent gap
 
+> **PARKED 2026-12-18 (`gsw-p14a-data-check-2026-12-18`; [report](prior_art_reviews/P14A_DATA_CHECK_2026_12_18.md)).** Not runnable with obtainable data (`undecidable-with-obtainable-data`). Vessel-level branching statistics exist for mammals only, and only about 3–6 taxa have both a resting and a maximum exponent, so R² > 0.6 would be reached by chance 12–23% of the time at n = 4–5. "Runnable now" and "the data largely exist" below are superseded; the text is kept as written. The within-species design remains the clean test but needs a lab. Label unchanged (Speculative).
+
 Unchanged by this session's findings, and still the only item with zero upstream dependencies.
 
 | | |
@@ -139,7 +141,7 @@ This argument is **unaffected** by the Kolokotrones findings and stands on its o
 
 ## Suggested order
 
-1. **Run P14a.** No dependencies. Real result either way.
+1. ~~**Run P14a.** No dependencies. Real result either way.~~ Parked 2026-12-18: no cross-taxon data (see ①).
 2. **Read Ballesteros 2018 and Zhao** to settle ②. Bounded — two papers.
 3. **Q4** if the SLT thread is worth a separate project.
 

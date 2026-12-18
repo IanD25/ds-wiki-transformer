@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wiki epistemic map</title>
+<meta name="claude:search" content="An interactive network map of a research wiki's entries and the support links between them, coloured by how well each claim is believed. A timeline slider replays how claims were downgraded, falsified or retired, and red links mark entries whose support has since been withdrawn. Click a node to see what it rests on and what rests on it. A knowledge-graph explorer and provenance audit.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+ --bg:light-dark(#d5dbe0,#16191c);--panel:light-dark(#ffffff,#1f2327);--ink:light-dark(#111417,#eef1f3);--ink2:light-dark(#4d565e,#a4adb5);
+ --line:light-dark(#b9c1c8,#343a40);--alarm:light-dark(#d81e12,#ff4a3d);
+ --est:light-dark(#257de0,#338ced);--sup:light-dark(#00b894,#00a888);--spec:light-dark(#f2a600,#d28e05);
+ --fals:light-dark(#dc3c3d,#ff5c5c);--ret:light-dark(#7d868e,#8a939b);
+ --ref:light-dark(#c6ccd2,#3c4349);--cont:light-dark(#8f99a2,#6b747c);--edge:light-dark(rgba(17,20,23,.14),rgba(238,241,243,.12));
+ --edge2:light-dark(rgba(17,20,23,.05),rgba(238,241,243,.05))}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1{font:600 clamp(26px,4vw,44px)/1.05 "Inter Tight",Inter,system-ui,sans-serif;margin:0 0 10px;max-width:24ch}
+h2{font:600 18px/1.2 "Inter Tight",Inter,sans-serif;margin:0 0 8px}
+header{padding:24px clamp(16px,3vw,32px) 12px;max-width:1400px;margin:auto}
+header p{margin:0;max-width:72ch;color:var(--ink2)}
+main{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(0,1fr);gap:16px;padding:0 clamp(16px,3vw,32px) 32px;max-width:1400px;margin:auto}
+@media(max-width:900px){main{grid-template-columns:minmax(0,1fr)}}
+.card{background:var(--panel);border-radius:6px;padding:14px 16px}
+#mapcard{padding:0;overflow:hidden;display:flex;flex-direction:column}
+.controls{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;padding:12px 14px;border-bottom:1px solid var(--line)}
+.controls label{font-size:14px;color:var(--ink2);display:flex;gap:6px;align-items:center}
+button,select,input[type=search]{font:inherit;font-size:16px;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:4px;min-height:44px;padding:0 12px}
+button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid var(--est);outline-offset:2px}
+button[aria-pressed=true]{background:var(--ink);color:var(--panel)}
+#time{flex:1 1 220px;min-height:44px;accent-color:var(--alarm)}
+#date{font-variant-numeric:tabular-nums;font-weight:600;min-width:7.5em}
+#svgwrap{position:relative;height:min(74vh,760px);min-height:420px}
+#svg{display:block;width:100%;height:100%;touch-action:none}
+.legend svg{flex:none}
+#tip{position:absolute;pointer-events:none;background:var(--ink);color:var(--panel);font-size:13px;padding:6px 8px;border-radius:4px;max-width:280px;display:none;line-height:1.35}
+.legend{display:flex;flex-wrap:wrap;gap:6px 16px;padding:10px 14px;border-top:1px solid var(--line);font-size:13px;color:var(--ink2)}
+.legend span{display:flex;align-items:center;gap:6px}
+.side{display:flex;flex-direction:column;gap:16px}
+.big{font:600 44px/1 "Inter Tight",Inter,sans-serif;color:var(--alarm)}
+.row{display:grid;grid-template-columns:7.5em minmax(0,1fr) 2.5em;gap:8px;align-items:center;font-size:14px;margin:4px 0}
+.bar{height:12px;border-radius:0 4px 4px 0}
+.num{text-align:right;font-variant-numeric:tabular-nums}
+.muted{color:var(--ink2);font-size:14px}
+#detail ul{margin:6px 0 10px;padding-left:18px;font-size:14px}
+#detail li{margin:2px 0}
+a.nid,button.nid{all:unset;cursor:pointer;color:var(--est);text-decoration:underline;font-size:inherit}
+a.nid:focus-visible,button.nid:focus-visible{outline:2px solid var(--est)}
+.stale{color:var(--alarm);font-weight:600}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{text-align:left;padding:6px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+.scroll{overflow-x:auto}
+details summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:center}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal}.stack td:empty{display:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<header>
+<h1>An “established” hub still rests on claims the wiki has since withdrawn</h1>
+<p>Every entry of the DS research wiki, linked by what it rests on. Colour is how well a tracked claim is believed; red links are support that has since been falsified, retired or downgraded without the dependent entry saying so. Drag the timeline to replay the wiki’s own corrections from April to December 2026. <em>This is the audit’s snapshot from 18 December 2026; X0 was corrected the same day (banner added, status changed to conjectured).</em></p>
+</header>
+<main>
+<section class="card" id="mapcard" aria-label="Network map">
+ <div class="controls">
+  <button id="play" aria-pressed="false">Play history</button>
+  <input id="time" type="range" min="0" max="100" value="100" aria-label="Date">
+  <span id="date"></span>
+  <label>Links <select id="mode"><option value="support">Support only</option><option value="all">All links</option></select></label>
+  <input id="q" type="search" placeholder="Find an entry (e.g. X0, P5, GT10)" aria-label="Find an entry">
+ </div>
+ <div id="svgwrap"><svg id="svg" role="img" aria-label="Network of wiki entries"></svg><div id="tip"></div></div>
+ <div class="legend" id="legend"></div>
+</section>
+<aside class="side">
+ <div class="card" id="detail"><h2>Select an entry</h2><p class="muted">Click any dot to see what it rests on, what rests on it, its label history and its published anchors. The red-ringed hub is X0.</p></div>
+ <div class="card"><h2>Claims by label, on <span id="date2"></span></h2><div id="bars"></div><p class="muted" id="corr"></p></div>
+ <div class="card"><h2>Stale-support audit</h2>
+  <div class="big" id="nstale"></div><p class="muted" id="auditline"></p>
+  <details><summary>Strong candidates, as reviewed</summary><div class="scroll"><table class="stack" id="ctab"><thead><tr><th>Entry</th><th>Rests on</th><th>What happened</th><th>Verdict</th></tr></thead><tbody></tbody></table></div></details>
+ </div>
+</aside>
+</main>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+<script id="data" type="application/json">/*DATA*/</script>
+<script>
+{
+const D=JSON.parse(document.getElementById('data').textContent);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const LABELS=['Established','Supported','Speculative','Falsified','Retired'];
+const VAR={Established:'--est',Supported:'--sup',Speculative:'--spec',Falsified:'--fals',Retired:'--ret'};
+const nodes=D.nodes.filter(n=>!n.glossary);
+const byId=new Map(nodes.map(n=>[n.id,n]));
+const support=D.support.filter(s=>byId.has(s.dependent)&&byId.has(s.basis));
+const other=D.edges.filter(e=>byId.has(e.source)&&byId.has(e.target)&&!['derives from','implements','tests'].includes(e.type));
+const verdict=new Map(D.review.map(r=>[r.dependent+'|'+r.basis,r]));
+const restsOn=new Map(),restedBy=new Map();
+for(const s of support){(restsOn.get(s.dependent)||restsOn.set(s.dependent,[]).get(s.dependent)).push(s);(restedBy.get(s.basis)||restedBy.set(s.basis,[]).get(s.basis)).push(s)}
+const dates=[...new Set(nodes.flatMap(n=>[...n.history.map(h=>h.date),...n.banners.map(b=>b.date)]))].filter(d=>d>='2026-04-01').sort();
+const T0=dates[0],T1=D.audit_date;
+const span=(new Date(T1)-new Date(T0))/864e5;
+const dateAt=v=>{const d=new Date(T0);d.setUTCDate(d.getUTCDate()+Math.round(v/100*span));return d.toISOString().slice(0,10)};
+const labelAt=(n,t)=>{let l=null;for(const h of n.history)if(h.date<=t)l=h.label;return l};
+const css=v=>getComputedStyle(document.documentElement).getPropertyValue(v).trim();
+const DOMS=['physics','biology','information','formal logic','chemistry','computer science','earth sciences','mathematics'];
+const dom=n=>n.group==='P'?'conjectures':(DOMS.includes(n.domain)?n.domain:'other');
+const svg=d3.select('#svg'),wrap=document.getElementById('svgwrap'),tip=document.getElementById('tip');
+const g=svg.append('g'),gO=g.append('g'),gS=g.append('g'),gN=g.append('g'),gL=g.append('g');
+let W=wrap.clientWidth,H=wrap.clientHeight;
+const clusters=[...DOMS,'other','conjectures'];
+const centre=c=>{const i=clusters.indexOf(c),a=i/clusters.length*2*Math.PI-Math.PI/2,f=c==='conjectures'?0:1;return [W/2+f*W*0.36*Math.cos(a),H/2+f*H*0.34*Math.sin(a)]};
+const rad=n=>n.history.length?7:2.4+Math.sqrt(n.anchors.n||0)*1.1;
+const simLinks=support.map(s=>({source:s.dependent,target:s.basis}));
+const sim=d3.forceSimulation(nodes).force('link',d3.forceLink(simLinks).id(d=>d.id).distance(40).strength(0.25))
+ .force('charge',d3.forceManyBody().strength(-26)).force('x',d3.forceX(d=>centre(dom(d))[0]).strength(0.09)).force('y',d3.forceY(d=>centre(dom(d))[1]).strength(0.09))
+ .force('collide',d3.forceCollide(d=>rad(d)+(d.history.length?9:1.5))).stop();
+for(let i=0;i<360;i++)sim.tick();
+const pos=id=>byId.get(id);
+const lineO=gO.selectAll('line').data(other).join('line').attr('stroke','var(--edge2)').attr('stroke-width',1);
+const lineS=gS.selectAll('line').data(support).join('line').attr('stroke-width',d=>verdict.get(d.dependent+'|'+d.basis)?.verdict==='stale'?2.2:1);
+const dot=gN.selectAll('g').data(nodes).join('g').attr('tabindex',0).attr('role','button').attr('aria-label',d=>d.id+': '+d.title).style('cursor','pointer');
+dot.append('circle').attr('class','halo').attr('r',d=>rad(d)+4).attr('fill','none').attr('stroke','var(--alarm)').attr('stroke-width',2.5);
+dot.append('circle').attr('class','core').attr('r',rad).attr('stroke-width',d=>d.internal?1.6:0).attr('stroke-dasharray',d=>d.internal?'2 2':null);
+dot.append('path').attr('class','cross').attr('d',d=>{const r=rad(d)+1;return `M${-r},${-r}L${r},${r}M${-r},${r}L${r},${-r}`}).attr('stroke-width',2.4).attr('stroke-linecap','round');
+const tagged=nodes.filter(n=>n.history.length||n.id==='X0_FIM_Regimes');
+const lab=gL.selectAll('text').data(tagged).join('text').text(d=>d.id==='X0_FIM_Regimes'?'X0':d.id).attr('font-size',11).attr('font-weight',600).attr('fill','var(--ink)').attr('paint-order','stroke').attr('stroke','var(--panel)').attr('stroke-width',3).attr('pointer-events','none');
+function place(){
+ lineO.attr('x1',d=>pos(d.source).x).attr('y1',d=>pos(d.source).y).attr('x2',d=>pos(d.target).x).attr('y2',d=>pos(d.target).y);
+ lineS.attr('x1',d=>pos(d.dependent).x).attr('y1',d=>pos(d.dependent).y).attr('x2',d=>pos(d.basis).x).attr('y2',d=>pos(d.basis).y);
+ dot.attr('transform',d=>`translate(${d.x},${d.y})`);
+ lab.attr('x',d=>d.x+rad(d)+3).attr('y',d=>d.y+4);
+}
+place();
+const zoom=d3.zoom().scaleExtent([0.4,8]).on('zoom',e=>g.attr('transform',e.transform));
+svg.call(zoom);
+const cents=d3.rollups(nodes,v=>[d3.mean(v,d=>d.x),d3.mean(v,d=>d.y),v.length],dom).filter(c=>c[1][2]>=8);
+gL.selectAll('text.dom').data(cents).join('text').attr('class','dom').text(c=>c[0]==='conjectures'?'conjectures (P1–P23)':c[0]).attr('x',c=>c[1][0]).attr('y',c=>c[1][1]-Math.sqrt(c[1][2])*5-10)
+ .attr('text-anchor','middle').attr('font-size',13).attr('fill','var(--ink2)').attr('paint-order','stroke').attr('stroke','var(--panel)').attr('stroke-width',4).attr('pointer-events','none');
+function fit(){const xs=nodes.map(d=>d.x),ys=nodes.map(d=>d.y),x0=d3.min(xs)-20,x1=d3.max(xs)+60,y0=d3.min(ys)-40,y1=d3.max(ys)+20;
+ const k=Math.min(W/(x1-x0),H/(y1-y0),2);svg.call(zoom.transform,d3.zoomIdentity.translate(W/2,H/2).scale(k).translate(-(x0+x1)/2,-(y0+y1)/2))}
+fit();
+let T=T1,sel=null;
+const weakAt=(id,t)=>{const n=byId.get(id);return n?.weakened&&n.weakened.strength==='strong'&&n.weakened.date<=t};
+function paint(){
+ const t=T;
+ document.getElementById('date').textContent=t;document.getElementById('date2').textContent=t;
+ dot.select('.core').attr('fill',d=>{const l=labelAt(d,t);if(l==='Retired')return 'var(--panel)';if(l&&l!=='Falsified')return `var(${VAR[l]})`;if(l==='Falsified')return 'transparent';return d.wiki_status==='established'?'var(--ref)':'var(--cont)'})
+  .attr('stroke',d=>{const l=labelAt(d,t);if(l==='Retired')return 'var(--ret)';return d.internal?'var(--ink)':'none'})
+  .attr('stroke-width',d=>labelAt(d,t)==='Retired'?2.4:(d.internal?1.6:0));
+ dot.select('.cross').attr('stroke',d=>labelAt(d,t)==='Falsified'?'var(--fals)':'none');
+ const st=s=>{const v=verdict.get(s.dependent+'|'+s.basis);return v&&v.verdict==='stale'&&weakAt(s.basis,t)};
+ dot.select('.halo').attr('opacity',d=>(restsOn.get(d.id)||[]).some(st)?1:0);
+ const hi=sel?new Set([sel,...(restsOn.get(sel)||[]).map(s=>s.basis),...(restedBy.get(sel)||[]).map(s=>s.dependent)]):null;
+ lineS.attr('stroke',d=>st(d)?'var(--alarm)':(sel&&(d.dependent===sel||d.basis===sel)?'var(--ink)':'var(--edge)'))
+  .attr('opacity',d=>!hi||d.dependent===sel||d.basis===sel||st(d)?1:0.25);
+ dot.attr('opacity',d=>!hi||hi.has(d.id)?1:0.3);
+ lineO.attr('display',document.getElementById('mode').value==='all'?null:'none');
+ // bars
+ const cnt=Object.fromEntries(LABELS.map(l=>[l,0]));for(const n of D.claims){let l=null;for(const h of n.history)if(h.date<=t)l=h.label;if(l)cnt[l]++}
+ const mx=Math.max(1,...Object.values(cnt));
+ document.getElementById('bars').innerHTML=LABELS.map(l=>`<div class="row"><span>${l}</span><div class="bar" style="width:${cnt[l]/mx*100}%;background:var(${VAR[l]})"></div><span class="num">${cnt[l]}</span></div>`).join('');
+ const nb=nodes.reduce((a,n)=>a+n.banners.filter(b=>b.date<=t).length,0);
+ document.getElementById('corr').textContent=`${Object.values(cnt).reduce((a,b)=>a+b,0)} tracked claims labelled by this date; ${nb} dated notes and corrections written into entries.`;
+ const ns=new Set(support.filter(st).map(s=>s.dependent+'|'+s.basis)).size;
+ document.getElementById('nstale').textContent=ns+(ns===1?' stale link':' stale links');
+}
+function detail(id){
+ const n=byId.get(id);if(!n)return;sel=id;paint();
+ const ro=(restsOn.get(id)||[]),rb=(restedBy.get(id)||[]);
+ const li=(arr,key)=>arr.map(s=>{const o=byId.get(s[key]),v=verdict.get(s.dependent+'|'+s.basis),w=o.weakened;const flag=v?` <span class="${v.verdict==='stale'?'stale':'muted'}">${esc(v.verdict)}</span>`:(key==='basis'&&w&&w.strength==='strong'?` <span class="muted">(${esc(w.what)} ${esc(w.date)})</span>`:'');return `<li><button class="nid" data-id="${esc(o.id)}">${esc(o.id)}</button> ${esc(o.title.replace(/^[^:]*:\s*/,''))} <span class="muted">· ${esc(s.via)}</span>${flag}</li>`}).join('')||'<li class="muted">none</li>';
+ const a=n.anchors;
+ document.getElementById('detail').innerHTML=`<h2>${esc(n.title)}</h2>
+ <p class="muted">${esc(n.kind||'')} · wiki status: ${esc(n.wiki_status)}${n.internal?` · internal construction (${esc(n.internal)})`:''}</p>
+ <p><strong>${a.n}</strong> published anchors${a.n?` (${a.high} high confidence${a.contradicts?`, ${a.contradicts} contradicting`:''}${a.preprint?`, ${a.preprint} preprint`:''})`:''}</p>
+ ${n.history.length?`<strong>Label history</strong><ul>${n.history.map(h=>`<li>${esc(h.date)}: <strong>${esc(h.label)}</strong> <span class="muted">${esc(h.short||'')}</span></li>`).join('')}</ul>`:''}
+ ${n.banners.length?`<strong>Dated notes in the entry</strong><ul>${n.banners.map(b=>`<li>${esc(b.date)}: ${esc(b.kind.toLowerCase())}</li>`).join('')}</ul>`:''}
+ <strong>Rests on (${ro.length})</strong><ul>${li(ro,'basis')}</ul><strong>Rested on by (${rb.length})</strong><ul>${li(rb,'dependent')}</ul>`;
+}
+dot.on('click',(e,d)=>detail(d.id)).on('keydown',(e,d)=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();detail(d.id)}})
+ .on('pointerenter',(e,d)=>{const l=labelAt(d,T);tip.style.display='block';tip.innerHTML=`<strong>${esc(d.id)}</strong> ${esc(d.title.replace(/^[^:]*:\s*/,''))}<br>${l?esc(l):esc(d.wiki_status)} · ${d.anchors.n} anchors`})
+ .on('pointermove',e=>{const r=wrap.getBoundingClientRect();tip.style.left=Math.min(e.clientX-r.left+12,r.width-290)+'px';tip.style.top=(e.clientY-r.top+12)+'px'})
+ .on('pointerleave',()=>tip.style.display='none');
+document.getElementById('detail').addEventListener('click',e=>{const b=e.target.closest('[data-id]');if(b)detail(b.dataset.id)});
+document.getElementById('ctab').addEventListener('click',e=>{const b=e.target.closest('[data-id]');if(b)detail(b.dataset.id)});
+const time=document.getElementById('time');
+time.addEventListener('input',()=>{T=dateAt(+time.value);paint()});
+document.getElementById('mode').addEventListener('change',paint);
+document.getElementById('q').addEventListener('change',e=>{const v=e.target.value.trim().toLowerCase();const hit=nodes.find(n=>n.id.toLowerCase()===v)||nodes.find(n=>n.title.toLowerCase().includes(v));if(hit){detail(hit.id);svg.transition().duration(400).call(zoom.transform,d3.zoomIdentity.translate(W/2,H/2).scale(2).translate(-hit.x,-hit.y))}});
+let timer=null;const play=document.getElementById('play');
+play.addEventListener('click',()=>{if(timer){clearInterval(timer);timer=null;play.setAttribute('aria-pressed','false');play.textContent='Play history';return}
+ if(+time.value>=100)time.value=0;play.setAttribute('aria-pressed','true');play.textContent='Pause';
+ timer=setInterval(()=>{time.value=Math.min(100,+time.value+1);T=dateAt(+time.value);paint();if(+time.value>=100){clearInterval(timer);timer=null;play.setAttribute('aria-pressed','false');play.textContent='Play history'}},matchMedia('(prefers-reduced-motion: reduce)').matches?400:120)});
+// legend
+const sw=(fill,stroke,extra='')=>`<svg width="16" height="16" aria-hidden="true"><circle cx="8" cy="8" r="6" fill="${fill}" stroke="${stroke}" stroke-width="2" ${extra}/></svg>`;
+document.getElementById('legend').innerHTML=[
+ [sw('var(--est)','none'),'Established'],[sw('var(--sup)','none'),'Supported'],[sw('var(--spec)','none'),'Speculative'],
+ ['<svg width="16" height="16" aria-hidden="true"><path d="M3,3L13,13M3,13L13,3" stroke="var(--fals)" stroke-width="2.4" stroke-linecap="round"/></svg>','Falsified'],
+ [sw('var(--panel)','var(--ret)'),'Retired'],[sw('var(--ref)','none'),'Reference entry (untracked)'],[sw('var(--cont)','none'),'Contested or conjectured entry'],
+ [sw('var(--ref)','var(--ink)','stroke-dasharray="2 2"'),'Internal construction (no published source)'],
+ ['<svg width="22" height="16" aria-hidden="true"><line x1="1" y1="8" x2="21" y2="8" stroke="var(--alarm)" stroke-width="2.4"/></svg>','Stale support'],
+ [sw('none','var(--alarm)'),'Entry with stale support']].map(([s,t])=>`<span>${s}${t}</span>`).join('');
+// audit table
+document.getElementById('auditline').textContent=`${D.audit.n_support_edges} support links checked; ${D.audit.n_candidates} point at a withdrawn or corrected basis without saying so. Of the ${D.audit.n_strong} strong cases, all were read by hand: ${D.review.filter(r=>r.verdict==='stale').length} are genuinely stale, all on X0.`;
+document.querySelector('#ctab tbody').innerHTML=D.review.map(r=>`<tr><td><button class="nid" data-id="${esc(r.dependent)}">${esc(r.dependent==='X0_FIM_Regimes'?'X0':r.dependent)}</button></td><td><button class="nid" data-id="${esc(r.basis)}">${esc(r.basis)}</button></td><td>${esc(r.event)} ${esc(r.date)}</td><td class="${r.verdict==='stale'?'stale':''}">${esc(r.verdict)}</td></tr>`).join('');
+time.value=100;paint();
+new ResizeObserver(()=>{W=wrap.clientWidth;H=wrap.clientHeight}).observe(wrap);
+addEventListener('claude:export',e=>e.detail.setRows('#ctab',D.review.map(r=>({Entry:r.dependent,'Rests on':r.basis,'What happened':r.event+' '+r.date,Verdict:r.verdict}))));
+}
+</script>
+</body>
+</html>
