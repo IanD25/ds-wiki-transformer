@@ -103,6 +103,7 @@ Claude's standing instructions when working on this platform:
 >   - 2D LQG dimension at small γ → PROCEED, then **parked** at the pre-freeze power check (σ 0.062 against a 0.03 limit; never frozen; [draft](docs/experiments/LQG_DIMENSION_TEST_2026_12_16.md));
 >   - OBS coherence-cost conjecture → FOLD: disproved in its spectral form by Shiraishi 2026 (arXiv:2609.34352). NE10 dated note and 4 anchors (`gsw-obs-gates-2026-12-16`; [report](docs/prior_art_reviews/OBS_COHERENCE_COST_GATES_2026_12_16.md)). No labels changed.
 > - **Shortlist finished and astronomy pivot** (2026-12-17): the last two items gated FOLD (monitored kicked top; sublinear growth under noisy censuses, whose lab-curve residue is blocked because the authors' data are restricted until publication). Black-hole cosmological coupling tested against the newest gravitational-wave catalog → FOLD: done by Wu, Sun & Li (arXiv:2612.06749, preprint; GWTC-5.0, k < 0.48 at 95%). Dated notes and anchors on GT11, P17, P23 (`gsw-ccbh-gw-gates-2026-12-17`; [report](docs/prior_art_reviews/CCBH_GW_CATALOG_GATES_2026_12_17.md)). P17's kill condition may be met; relabel is the owner's call on publication. No labels changed.
+> - **Astronomy gates, continued** (2026-12-17): Gaia wide binaries → FOLD / DROP in-house (analysis levers identified; Boufourou's DR4 protocol pre-registered); radial acceleration relation tightness → FOLD; solar-flare power laws → FOLD / DROP in-house (Verbeeck 2019: lognormal after background correction; Ryan 2016: exponent not identifiable from GOES). C3 dated note and 2 anchors (`gsw-solar-flare-gates-2026-12-17`). No labels changed.
 > - **Reading list** started: [`docs/READING_LIST.md`](docs/READING_LIST.md), the wiki papers read only as abstracts (gravity, spectral dimension, growth and metabolism), all citations checked.
 >
 > The latest per-pass hand-over notes are these reports; no newer `SESSION_HANDOVER` file exists.
@@ -208,7 +209,7 @@ Before any new experimental or conjecture work: read Transtrum-Machta-Sethna 201
 - **587 tests** — all pass (2026-10-19, run after the QR-010 fold-in commit `4f4d436`)
 
 **Provenance (2026-10-19):**
-- **1,119 external anchors over 329 entities** (2026-12-17; was 1,070 over 320 on 2026-10-19), plus **48 internal constructions**
+- **1,121 external anchors over 329 entities** (2026-12-17; was 1,070 over 320 on 2026-10-19), plus **48 internal constructions**
 - Every non-glossary entry has an anchor or an internal-construction flag (the last orphan, GT05, was anchored 2026-10-18). The 21 glossary disambiguation pages have neither, by design.
 - History: 42% provenance on 2026-04-18; full non-glossary coverage from commit `89a989d` (2026-04-20).
 
