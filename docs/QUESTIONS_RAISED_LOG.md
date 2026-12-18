@@ -476,3 +476,8 @@
   - Why the Sun differs is open and actively worked: Herbst et al., A&A 697 (2025) find only 1 of 265 Kepler "Sun-like" stars truly comparable; Vasilyev, Krivova & Usoskin (arXiv:2602.10243, review) call the superflare–particle-event link open and probably not one-to-one.
   - Optional narrow residue, not started: check whether Vasilyev's stars without detected rotation periods are truly slow and single (Gaia DR3, LAMOST); needs its own prior-art check and download approval. Abstract level; no wiki entries affected.
   - Report: `prior_art_reviews/SUPERFLARE_RATE_KEPLER_GATES_2026_12_17.md`.
+- **2026-12-18** — Whether the Koide relation for the charged-lepton masses (Q = 2/3 to about 2 × 10⁻⁶) is more than chance, gated, not logged as a QR. Source: owner's pick from the constants-of-nature primer (2026-12-18). **DROP in-house (`ill-posed`) / FOLD.**
+  - The chance probability has no answer without a prior over mass spectra and formula classes; Hübner 2026 (arXiv:2605.09651, preprint) declines a global significance for exactly this reason and gives only a rank-statistics look-elsewhere scan. Informal estimates (blogs, search summaries only) depend on generous priors.
+  - Known and weightier than any chance calculation: Koide's 1981 τ-mass prediction (1776.97 MeV) that 1992 measurements moved to, and the pole/running puzzle (holds for pole masses to 10⁻⁵ though QED corrections should break it at about 10⁻³; Xing & Zhang 2006, Sumino 2009, Koide 2018). Active 2026 model building (Strumia, Saad, Rousselle, Kleppe).
+  - Watch item: the next precision τ mass. Optional curation: a Koide reference entry (not proposed as a conjecture). Abstract level; no wiki change.
+  - Report: `prior_art_reviews/KOIDE_CHANCE_GATES_2026_12_18.md`.

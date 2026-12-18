@@ -1,0 +1,39 @@
+{
+ "koide_charged_leptons": {
+  "Q": 0.6666644634145003,
+  "Q_minus_2/3": -2.2032521663772897e-06,
+  "sigma_from_tau_mass": 5.080823845537985e-06
+ },
+ "koide_up_quarks": 0.8487935475760556,
+ "koide_down_quarks": 0.7312875768271715,
+ "generation_ratios": {
+  "charged leptons": [
+   206.76828298766563,
+   16.817691844978253
+  ],
+  "up quarks": [
+   589.3518518518518,
+   135.5616653574234
+  ],
+  "down quarks": [
+   19.893617021276594,
+   44.7379679144385
+  ]
+ },
+ "gatto_sartori_tonin": {
+  "sqrt(m_d/m_s)": 0.2242038797147462,
+  "lambda": 0.22519
+ },
+ "top_yukawa": 0.9911915809054488,
+ "v_GeV": 246.21964023926205,
+ "numerology_null": {
+  "rule": "pairs whose log10 ratio is within 1% of p/q, |p|,q<=4",
+  "real_fraction": 0.03870967741935484,
+  "null_mean": 0.05881692247658689,
+  "null_95pct": [
+   0.036290322580645164,
+   0.08621471774193547
+  ],
+  "n_constants": 32
+ }
+}

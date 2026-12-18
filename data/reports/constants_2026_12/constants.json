@@ -1,0 +1,258 @@
+[
+ {
+  "set": "Force strengths",
+  "name": "α (electromagnetism)",
+  "value": 0.0072973525643314245,
+  "log10": -2.1368346707344843,
+  "kind": "measured",
+  "note": ""
+ },
+ {
+  "set": "Force strengths",
+  "name": "α_s at the Z mass (strong force)",
+  "value": 0.118,
+  "log10": -0.9281179926938746,
+  "kind": "measured",
+  "note": ""
+ },
+ {
+  "set": "Force strengths",
+  "name": "sin²θ_W (weak mixing)",
+  "value": 0.23129,
+  "log10": -0.6358431438774694,
+  "kind": "measured",
+  "note": ""
+ },
+ {
+  "set": "Force strengths",
+  "name": "α_G = (m_p/m_Planck)² (gravity, for a proton)",
+  "value": 5.906150657872754e-39,
+  "log10": -38.228695478967914,
+  "kind": "derived",
+  "note": ""
+ },
+ {
+  "set": "Matter masses, in units of the Higgs scale (Yukawa couplings)",
+  "name": "y_electron",
+  "value": 2.935028435368398e-06,
+  "log10": -5.5323876868307575,
+  "kind": "derived",
+  "note": "√2 m / v; quark masses scheme-dependent"
+ },
+ {
+  "set": "Matter masses, in units of the Higgs scale (Yukawa couplings)",
+  "name": "y_muon",
+  "value": 0.0006068707901010984,
+  "log10": -3.216903765464219,
+  "kind": "derived",
+  "note": "√2 m / v; quark masses scheme-dependent"
+ },
+ {
+  "set": "Matter masses, in units of the Higgs scale (Yukawa couplings)",
+  "name": "y_tau",
+  "value": 0.010206165937638751,
+  "log10": -1.991137374940197,
+  "kind": "derived",
+  "note": "√2 m / v; quark masses scheme-dependent"
+ },
+ {
+  "set": "Matter masses, in units of the Higgs scale (Yukawa couplings)",
+  "name": "y_up",
+  "value": 1.2406407920007937e-05,
+  "log10": -4.906353943427701,
+  "kind": "derived",
+  "note": "√2 m / v; quark masses scheme-dependent"
+ },
+ {
+  "set": "Matter masses, in units of the Higgs scale (Yukawa couplings)",
+  "name": "y_down",
+  "value": 2.699542464075801e-05,
+  "log10": -4.568709836642914,
+  "kind": "derived",
+  "note": "√2 m / v; quark masses scheme-dependent"
+ },
+ {
+  "set": "Matter masses, in units of the Higgs scale (Yukawa couplings)",
+  "name": "y_strange",
+  "value": 0.0005370366391299732,
+  "log10": -3.2699960837061135,
+  "kind": "derived",
+  "note": "√2 m / v; quark masses scheme-dependent"
+ },
+ {
+  "set": "Matter masses, in units of the Higgs scale (Yukawa couplings)",
+  "name": "y_charm",
+  "value": 0.007311739482486158,
+  "log10": -2.135979290924976,
+  "kind": "derived",
+  "note": "√2 m / v; quark masses scheme-dependent"
+ },
+ {
+  "set": "Matter masses, in units of the Higgs scale (Yukawa couplings)",
+  "name": "y_bottom",
+  "value": 0.024025927930274627,
+  "log10": -1.6193198299980012,
+  "kind": "derived",
+  "note": "√2 m / v; quark masses scheme-dependent"
+ },
+ {
+  "set": "Matter masses, in units of the Higgs scale (Yukawa couplings)",
+  "name": "y_top",
+  "value": 0.9911915809054488,
+  "log10": -0.0038423954756517504,
+  "kind": "derived",
+  "note": "√2 m / v; quark masses scheme-dependent"
+ },
+ {
+  "set": "Neutrinos (lower bounds; masses not yet measured)",
+  "name": "m₂ ≥ √Δm²₂₁, in units of v",
+  "value": 3.5149424314638747e-14,
+  "log10": -13.45408178356089,
+  "kind": "derived",
+  "note": "assumes lightest mass 0"
+ },
+ {
+  "set": "Neutrinos (lower bounds; masses not yet measured)",
+  "name": "m₃ ≥ √Δm²₃₁, in units of v",
+  "value": 2.0359802081289636e-13,
+  "log10": -12.691226448114334,
+  "kind": "derived",
+  "note": "assumes lightest mass 0"
+ },
+ {
+  "set": "Mixing angles (sines)",
+  "name": "quark: sin θ₁₂ = λ (Cabibbo)",
+  "value": 0.22519,
+  "log10": -0.6474508990837734,
+  "kind": "measured",
+  "note": ""
+ },
+ {
+  "set": "Mixing angles (sines)",
+  "name": "quark: sin θ₂₃ ≈ Aλ²",
+  "value": 0.0419883238908,
+  "log10": -1.3768714613826667,
+  "kind": "derived",
+  "note": ""
+ },
+ {
+  "set": "Mixing angles (sines)",
+  "name": "lepton: sin θ₁₂",
+  "value": 0.5549774770204643,
+  "log10": -0.2557246417497779,
+  "kind": "measured",
+  "note": ""
+ },
+ {
+  "set": "Mixing angles (sines)",
+  "name": "lepton: sin θ₂₃",
+  "value": 0.6855654600401044,
+  "log10": -0.16395107103214127,
+  "kind": "measured",
+  "note": ""
+ },
+ {
+  "set": "Mixing angles (sines)",
+  "name": "lepton: sin θ₁₃",
+  "value": 0.14882876066137216,
+  "log10": -0.8273131347204559,
+  "kind": "measured",
+  "note": ""
+ },
+ {
+  "set": "Higgs and weak bosons",
+  "name": "m_H / v",
+  "value": 0.5084890867289785,
+  "log10": -0.29371836353621106,
+  "kind": "derived",
+  "note": ""
+ },
+ {
+  "set": "Higgs and weak bosons",
+  "name": "Higgs self-coupling λ = m_H²/2v²",
+  "value": 0.1292805756612353,
+  "log10": -0.8884667227364034,
+  "kind": "derived",
+  "note": "tree level"
+ },
+ {
+  "set": "Higgs and weak bosons",
+  "name": "m_W / m_Z",
+  "value": 0.8813571961222968,
+  "log10": -0.054848045202649194,
+  "kind": "measured",
+  "note": ""
+ },
+ {
+  "set": "Mass ratios and the gravity gap",
+  "name": "m_e / m_p",
+  "value": 0.0005446170214888188,
+  "log10": -3.2639087893215293,
+  "kind": "measured",
+  "note": ""
+ },
+ {
+  "set": "Mass ratios and the gravity gap",
+  "name": "m_p / m_Planck",
+  "value": 7.685148442205104e-20,
+  "log10": -19.114347739483957,
+  "kind": "derived",
+  "note": ""
+ },
+ {
+  "set": "Mass ratios and the gravity gap",
+  "name": "v / m_Planck (the hierarchy)",
+  "value": 2.0167225568172565e-17,
+  "log10": -16.695353844142737,
+  "kind": "derived",
+  "note": ""
+ },
+ {
+  "set": "Unexplained near-zeros",
+  "name": "strong-CP angle θ̄ (upper scale)",
+  "value": 1.1000000000000001e-10,
+  "log10": -9.958607314841775,
+  "kind": "approx",
+  "note": "d_n ≈ 1e-16 θ̄ e·cm (order-of-magnitude conversion); value is the 1-σ scale, not a measurement"
+ },
+ {
+  "set": "Unexplained near-zeros",
+  "name": "dark-energy density / m_Planck⁴",
+  "value": 1.133885314722194e-123,
+  "log10": -122.94543086934264,
+  "kind": "derived",
+  "note": "Λ in Planck units"
+ },
+ {
+  "set": "Cosmology",
+  "name": "baryon-to-photon ratio η",
+  "value": 6.13536e-10,
+  "log10": -9.212159949411875,
+  "kind": "approx",
+  "note": "η ≈ 273.9e-10 Ω_b h² (standard conversion)"
+ },
+ {
+  "set": "Cosmology",
+  "name": "dark matter / ordinary matter",
+  "value": 5.357142857142857,
+  "log10": 0.728933227713462,
+  "kind": "derived",
+  "note": ""
+ },
+ {
+  "set": "Cosmology",
+  "name": "dark energy / matter today",
+  "value": 2.174603174603175,
+  "log10": 0.3373800177028251,
+  "kind": "derived",
+  "note": "changes with time"
+ },
+ {
+  "set": "Cosmology",
+  "name": "spectral tilt n_s",
+  "value": 0.965,
+  "log10": -0.015472686656207449,
+  "kind": "measured",
+  "note": ""
+ }
+]
