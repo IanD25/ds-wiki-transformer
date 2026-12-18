@@ -1,0 +1,875 @@
+{
+"A1": [
+"proportional"
+],
+"A2": [
+"logarithm"
+],
+"AM1": [
+"integral"
+],
+"AM2": [
+"time_derivative"
+],
+"AM3": [
+"time_derivative"
+],
+"AM4": [
+"time_derivative"
+],
+"AM5": [
+"fractional_or_symbolic_power",
+"conservation"
+],
+"B1": [
+"integral",
+"exponential",
+"oscillation_wave",
+"probability",
+"rate_kinetics"
+],
+"B2": [
+"exponential",
+"oscillation_wave",
+"boltzmann",
+"rate_kinetics"
+],
+"B3": [
+"exponential",
+"extremum"
+],
+"B4": [
+"proportional",
+"oscillation_wave"
+],
+"B5": [
+"logarithm",
+"inequality_bound",
+"extremum",
+"boltzmann",
+"entropy"
+],
+"BIO1": [
+"probability"
+],
+"BIO10": [
+"time_derivative",
+"sum",
+"proportional"
+],
+"BIO11": [
+"sum",
+"rate_kinetics"
+],
+"BIO16": [
+"time_derivative",
+"sum",
+"logarithm",
+"oscillation_wave",
+"probability"
+],
+"BIO17": [
+"exponential",
+"inequality_bound",
+"threshold_critical"
+],
+"BIO19": [
+"logarithm",
+"inequality_bound",
+"boltzmann"
+],
+"BIO2": [],
+"BIO20": [],
+"BIO21": [
+"sum",
+"exponential",
+"logarithm",
+"inequality_bound",
+"threshold_critical",
+"oscillation_wave",
+"boltzmann"
+],
+"BIO26": [
+"time_derivative",
+"exponential",
+"fractional_or_symbolic_power",
+"proportional"
+],
+"BIO27": [
+"extremum",
+"rate_kinetics"
+],
+"BIO3": [
+"stochastic_noise"
+],
+"BIO4": [
+"logarithm",
+"rate_kinetics"
+],
+"BIO5": [
+"rate_kinetics"
+],
+"BIO6": [],
+"BIO7": [
+"time_derivative",
+"logarithm",
+"conservation",
+"rate_kinetics"
+],
+"BIO8": [
+"probability",
+"rate_kinetics"
+],
+"BIO9": [
+"time_derivative",
+"threshold_critical",
+"stochastic_noise"
+],
+"BR02": [
+"integral",
+"exponential",
+"probability"
+],
+"BR04": [
+"laplacian",
+"exponential",
+"probability",
+"entropy"
+],
+"CHEM1": [
+"proportional",
+"oscillation_wave"
+],
+"CHEM2": [
+"logarithm"
+],
+"CHEM3": [
+"integral",
+"proportional"
+],
+"CHEM4": [
+"logarithm"
+],
+"CHEM5": [
+"exponential",
+"logarithm",
+"fractional_or_symbolic_power",
+"rate_kinetics"
+],
+"CM1": [
+"conservation",
+"rate_kinetics"
+],
+"CM10": [
+"time_derivative",
+"sum",
+"conservation",
+"matrix_operator",
+"probability"
+],
+"CM11": [
+"time_derivative",
+"conservation",
+"probability"
+],
+"CM2": [
+"inverse_square"
+],
+"CM3": [],
+"CM4": [
+"time_derivative",
+"conservation"
+],
+"CM5": [],
+"CM6": [
+"time_derivative"
+],
+"CM7": [],
+"CM8": [],
+"CM9": [
+"sum"
+],
+"CR1": [
+"oscillation_wave"
+],
+"CS1": [],
+"CS10": [
+"sum",
+"probability"
+],
+"CS11": [
+"logarithm",
+"inequality_bound",
+"oscillation_wave"
+],
+"CS12": [
+"inequality_bound"
+],
+"CS13": [
+"inequality_bound",
+"extremum",
+"matrix_operator",
+"probability"
+],
+"CS14": [
+"inequality_bound"
+],
+"CS15": [
+"exponential",
+"logarithm",
+"inequality_bound"
+],
+"CS2": [
+"probability"
+],
+"CS3": [
+"inequality_bound"
+],
+"CS4": [
+"inequality_bound"
+],
+"CS5": [
+"logarithm",
+"inequality_bound",
+"oscillation_wave"
+],
+"CS6": [
+"sum",
+"logarithm",
+"oscillation_wave",
+"rate_kinetics"
+],
+"CS7": [
+"inequality_bound"
+],
+"CS8": [],
+"CS9": [
+"rate_kinetics"
+],
+"D2": [
+"threshold_critical"
+],
+"DM1": [
+"time_derivative",
+"laplacian"
+],
+"DM2": [],
+"DM3": [
+"time_derivative",
+"laplacian",
+"oscillation_wave"
+],
+"DM4": [],
+"EM1": [
+"divergence_flux",
+"loop_integral"
+],
+"EM10": [
+"sum"
+],
+"EM11": [],
+"EM12": [
+"curl",
+"loop_integral"
+],
+"EM13": [
+"sum",
+"oscillation_wave"
+],
+"EM14": [
+"logarithm"
+],
+"EM2": [
+"divergence_flux"
+],
+"EM3": [
+"time_derivative",
+"curl"
+],
+"EM4": [
+"time_derivative",
+"curl"
+],
+"EM5": [
+"time_derivative",
+"divergence_flux"
+],
+"EM6": [
+"inverse_square"
+],
+"EM7": [
+"inverse_square"
+],
+"EM8": [
+"time_derivative"
+],
+"EM9": [
+"sum"
+],
+"ES1": [],
+"ES10": [],
+"ES11": [],
+"ES12": [],
+"ES13": [],
+"ES14": [],
+"ES2": [],
+"ES3": [],
+"ES4": [],
+"ES5": [],
+"ES6": [
+"sum"
+],
+"ES8": [],
+"ES9": [],
+"EWS1": [
+"time_derivative",
+"sum",
+"exponential",
+"stochastic_noise",
+"probability",
+"rate_kinetics"
+],
+"EWS2": [
+"threshold_critical",
+"rate_kinetics"
+],
+"EWS3": [
+"time_derivative",
+"sum",
+"stochastic_noise"
+],
+"EWS4": [
+"threshold_critical",
+"probability",
+"rate_kinetics"
+],
+"EWS7": [
+"sum",
+"inequality_bound",
+"threshold_critical",
+"matrix_operator"
+],
+"F1": [
+"logarithm",
+"inequality_bound"
+],
+"F2": [
+"extremum",
+"matrix_operator"
+],
+"F3": [
+"time_derivative"
+],
+"FL1": [
+"logarithm",
+"rate_kinetics"
+],
+"FL10": [],
+"FL11": [],
+"FL12": [],
+"FL13": [],
+"FL14": [],
+"FL15": [],
+"FL16": [],
+"FL17": [],
+"FL18": [],
+"FL19": [
+"logarithm",
+"inequality_bound"
+],
+"FL2": [],
+"FL20": [],
+"FL21": [
+"inequality_bound"
+],
+"FL22": [
+"matrix_operator"
+],
+"FL3": [
+"logarithm",
+"inequality_bound"
+],
+"FL4": [
+"logarithm"
+],
+"FL5": [],
+"FL6": [],
+"FL7": [],
+"FL8": [],
+"FL9": [],
+"FM1": [
+"time_derivative",
+"laplacian",
+"divergence_flux"
+],
+"FM2": [
+"conservation"
+],
+"FM3": [
+"time_derivative"
+],
+"FM4": [],
+"FM5": [],
+"FM6": [
+"laplacian"
+],
+"FM7": [
+"divergence_flux"
+],
+"GL1": [],
+"GL2": [],
+"GL3": [],
+"GL4": [],
+"GL5": [
+"conservation"
+],
+"GT01": [
+"divergence_flux",
+"sum",
+"entropy"
+],
+"GT06": [
+"integral",
+"sum",
+"proportional",
+"entropy"
+],
+"GT07": [
+"divergence_flux",
+"sum",
+"logarithm",
+"fractional_or_symbolic_power",
+"inequality_bound",
+"oscillation_wave",
+"probability",
+"entropy",
+"rate_kinetics"
+],
+"GT08": [],
+"GT09": [
+"exponential",
+"logarithm",
+"fractional_or_symbolic_power",
+"threshold_critical",
+"oscillation_wave",
+"matrix_operator"
+],
+"GT10": [
+"extremum",
+"matrix_operator",
+"probability",
+"entropy",
+"rate_kinetics"
+],
+"GT13": [
+"exponential",
+"inequality_bound",
+"rate_kinetics"
+],
+"GV1": [],
+"GV2": [
+"divergence_flux",
+"curl"
+],
+"GV3": [
+"divergence_flux",
+"loop_integral"
+],
+"GV4": [],
+"HB01": [
+"logarithm",
+"inequality_bound",
+"entropy"
+],
+"HB02": [],
+"HB03": [
+"logarithm",
+"inequality_bound",
+"entropy"
+],
+"HB04": [
+"entropy"
+],
+"HB05": [
+"sum"
+],
+"HB06": [
+"time_derivative",
+"inequality_bound",
+"oscillation_wave"
+],
+"HB07": [
+"sum",
+"entropy"
+],
+"HB08": [
+"inequality_bound",
+"entropy"
+],
+"HB09": [
+"time_derivative",
+"exponential",
+"logarithm",
+"inequality_bound",
+"stochastic_noise",
+"probability",
+"boltzmann",
+"entropy"
+],
+"HB10": [
+"exponential",
+"threshold_critical",
+"partition_function"
+],
+"INFO1": [
+"sum",
+"logarithm",
+"inequality_bound",
+"probability",
+"entropy"
+],
+"INFO2": [
+"logarithm",
+"inequality_bound",
+"probability",
+"entropy",
+"rate_kinetics"
+],
+"INFO3": [
+"logarithm",
+"stochastic_noise",
+"probability",
+"entropy"
+],
+"INFO4": [
+"inequality_bound",
+"probability",
+"entropy"
+],
+"INFO5": [
+"logarithm",
+"inequality_bound",
+"extremum",
+"probability",
+"entropy"
+],
+"IT02": [
+"sum",
+"logarithm",
+"inequality_bound",
+"matrix_operator"
+],
+"IT03": [
+"laplacian",
+"integral",
+"sum",
+"logarithm",
+"inequality_bound",
+"probability"
+],
+"IT04": [
+"laplacian",
+"sum",
+"logarithm",
+"inequality_bound"
+],
+"IT05": [
+"laplacian",
+"logarithm",
+"inequality_bound"
+],
+"IT06": [
+"time_derivative",
+"integral",
+"exponential",
+"logarithm",
+"inequality_bound",
+"stochastic_noise",
+"probability",
+"boltzmann",
+"entropy"
+],
+"IT08": [
+"laplacian",
+"integral",
+"logarithm",
+"conservation",
+"probability",
+"entropy"
+],
+"IT09": [
+"laplacian",
+"sum",
+"logarithm",
+"fractional_or_symbolic_power",
+"matrix_operator",
+"partition_function",
+"probability"
+],
+"IT11": [
+"integral",
+"sum",
+"logarithm",
+"inequality_bound",
+"matrix_operator",
+"probability"
+],
+"KC1": [
+"logarithm"
+],
+"KC10": [],
+"KC2": [],
+"KC3": [],
+"KC4": [
+"sum"
+],
+"KC5": [],
+"KC6": [],
+"KC7": [],
+"KC8": [
+"conservation"
+],
+"KC9": [],
+"MATH1": [
+"sum",
+"logarithm",
+"probability"
+],
+"MATH2": [
+"sum",
+"inequality_bound",
+"rate_kinetics"
+],
+"MATH3": [
+"probability"
+],
+"MATH4": [
+"oscillation_wave"
+],
+"MATH5": [
+"integral",
+"oscillation_wave"
+],
+"MATH6": [
+"integral",
+"logarithm"
+],
+"MATH7": [
+"sum",
+"exponential",
+"oscillation_wave"
+],
+"MATH8": [
+"divergence_flux",
+"curl",
+"loop_integral",
+"integral",
+"threshold_critical",
+"oscillation_wave"
+],
+"ML1": [
+"sum",
+"inequality_bound",
+"extremum",
+"matrix_operator",
+"stochastic_noise"
+],
+"MS1": [
+"sum"
+],
+"NE01": [
+"time_derivative",
+"divergence_flux",
+"sum",
+"inequality_bound",
+"entropy",
+"rate_kinetics"
+],
+"NE03": [
+"exponential",
+"inequality_bound",
+"probability",
+"boltzmann"
+],
+"NE04": [
+"integral",
+"exponential",
+"stochastic_noise",
+"probability",
+"boltzmann"
+],
+"NE05": [
+"oscillation_wave",
+"stochastic_noise",
+"probability",
+"boltzmann"
+],
+"NE07": [
+"logarithm",
+"proportional",
+"inequality_bound",
+"stochastic_noise"
+],
+"NE08": [
+"logarithm",
+"inequality_bound",
+"boltzmann"
+],
+"NE09": [
+"sum",
+"inequality_bound",
+"probability",
+"boltzmann",
+"entropy"
+],
+"NE10": [
+"proportional",
+"inequality_bound",
+"extremum",
+"threshold_critical",
+"oscillation_wave",
+"boltzmann"
+],
+"NET1": [
+"time_derivative",
+"sum",
+"exponential",
+"logarithm",
+"matrix_operator",
+"stochastic_noise"
+],
+"OP1": [
+"integral"
+],
+"OP2": [],
+"OP3": [
+"oscillation_wave"
+],
+"OP4": [],
+"OP5": [],
+"OP6": [
+"exponential"
+],
+"QM1": [
+"time_derivative",
+"matrix_operator"
+],
+"QM2": [
+"inequality_bound"
+],
+"QM3": [],
+"QM4": [
+"oscillation_wave"
+],
+"QM5": [],
+"RD1": [
+"exponential",
+"boltzmann"
+],
+"RD2": [
+"sum"
+],
+"RD3": [
+"oscillation_wave"
+],
+"RG01": [
+"integral",
+"exponential",
+"logarithm",
+"conservation",
+"threshold_critical",
+"matrix_operator"
+],
+"RG02": [
+"logarithm",
+"conservation"
+],
+"RG03": [
+"sum",
+"threshold_critical"
+],
+"RG04": [
+"time_derivative",
+"inequality_bound",
+"extremum"
+],
+"RG05": [
+"sum",
+"fractional_or_symbolic_power",
+"inequality_bound",
+"probability"
+],
+"STAT1": [
+"sum",
+"exponential",
+"logarithm",
+"extremum",
+"partition_function",
+"probability"
+],
+"STAT2": [
+"integral",
+"conservation",
+"entropy"
+],
+"STAT4": [
+"exponential",
+"logarithm",
+"proportional",
+"threshold_critical"
+],
+"STAT5": [
+"sum",
+"fractional_or_symbolic_power",
+"inequality_bound",
+"threshold_critical",
+"matrix_operator",
+"probability"
+],
+"STAT7": [
+"sum",
+"logarithm",
+"oscillation_wave",
+"probability"
+],
+"TD1": [
+"threshold_critical"
+],
+"TD10": [
+"time_derivative",
+"laplacian"
+],
+"TD11": [
+"sum"
+],
+"TD12": [],
+"TD13": [],
+"TD14": [
+"threshold_critical"
+],
+"TD2": [
+"sum"
+],
+"TD3": [
+"logarithm",
+"inequality_bound",
+"oscillation_wave",
+"entropy"
+],
+"TD4": [],
+"TD5": [
+"sum"
+],
+"TD6": [
+"sum"
+],
+"TD7": [
+"time_derivative",
+"matrix_operator"
+],
+"TD8": [],
+"TD9": [
+"time_derivative",
+"exponential"
+]
+}

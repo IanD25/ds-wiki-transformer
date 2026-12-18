@@ -34,6 +34,7 @@ class DomainStatus(Enum):
 # Link types that freely cross domains (structural analogy, shared variables)
 CROSS_DOMAIN_VALID: set[str] = {
     "analogous to",
+    "loosely parallels",   # shared idea, not shared maths (analogy-link audit 2026-12-18)
     "couples to",
     "tests",
 }

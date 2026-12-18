@@ -592,6 +592,7 @@ def add_link(
         generalizes    — target is a special case of source
         derives from   — source is logically derived from target
         analogous to   — same mathematical structure, different domain
+        loosely parallels — shared idea or theme, not shared maths (added 2026-12-18)
         couples to     — source and target share a state variable
         constrains     — source sets a boundary condition on target
         predicts for   — source generates a testable claim about target
@@ -619,7 +620,7 @@ def add_link(
 
     valid_types = {
         "tests", "implements", "generalizes", "derives from",
-        "analogous to", "couples to", "constrains", "predicts for", "tensions with",
+        "analogous to", "loosely parallels", "couples to", "constrains", "predicts for", "tensions with",
     }
     if link_type not in valid_types:
         return {
@@ -685,7 +686,7 @@ def add_links_batch(links: list[dict]) -> dict:
 
     valid_types = {
         "tests", "implements", "generalizes", "derives from",
-        "analogous to", "couples to", "constrains", "predicts for", "tensions with",
+        "analogous to", "loosely parallels", "couples to", "constrains", "predicts for", "tensions with",
     }
 
     # Single backup for the whole batch

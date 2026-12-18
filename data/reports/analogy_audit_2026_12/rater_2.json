@@ -1,0 +1,577 @@
+[
+ {
+  "pair_no": 1,
+  "code": "EQ",
+  "reason": "Both rates are attempt frequency times exp(-barrier term): k = A exp(-Ea/kT) vs lambda = f exp(-WKB integral)."
+ },
+ {
+  "pair_no": 2,
+  "code": "MET",
+  "reason": "A variety inequality and a min operator share only the idea of a limiting factor."
+ },
+ {
+  "pair_no": 3,
+  "code": "MET",
+  "reason": "A min operator and the sum term mu_i dN_i have no shared form; 'binding component' is a reading, not an equation."
+ },
+ {
+  "pair_no": 4,
+  "code": "MET",
+  "reason": "A fractal length power law and a qualitative facies correspondence share only 'scale dependence'."
+ },
+ {
+  "pair_no": 5,
+  "code": "MET",
+  "reason": "The LV system as written is conservative with no period doubling; only the idea of complex dynamics is shared."
+ },
+ {
+  "pair_no": 6,
+  "code": "MET",
+  "reason": "A linear feedback ODE and equilibrium-shift rules share only the idea of opposing perturbations."
+ },
+ {
+  "pair_no": 7,
+  "code": "MET",
+  "reason": "Linear divergence d = 2kt and a tunnelling formula for lambda share only 'used for dating'."
+ },
+ {
+  "pair_no": 8,
+  "code": "PAR",
+  "reason": "Both are T times a Boltzmann entropy change (kT ln of a state ratio), i.e. isothermal free energy; the information claim is not borne out."
+ },
+ {
+  "pair_no": 9,
+  "code": "MET",
+  "reason": "Faraday's charge-mass proportionality and the codon table share only 'discrete units'."
+ },
+ {
+  "pair_no": 10,
+  "code": "EQ",
+  "reason": "Both are standard value plus a constant times log of a concentration ratio, from dG = dG0 + RT ln Q."
+ },
+ {
+  "pair_no": 11,
+  "code": "REL",
+  "reason": "Chaitin's incompleteness uses K to prove a Godel-type result; a derivation link, not a shared form."
+ },
+ {
+  "pair_no": 12,
+  "code": "MET",
+  "reason": "A formal undecidability statement and a commutator variance bound share only 'irreducible limit'."
+ },
+ {
+  "pair_no": 13,
+  "code": "EQ",
+  "reason": "S = k ln Omega is Shannon H at the uniform distribution (H = log n on the page)."
+ },
+ {
+  "pair_no": 14,
+  "code": "MET",
+  "reason": "R >= H and dS >= 0 are different bounds on different quantities; 'one-way' is the shared idea."
+ },
+ {
+  "pair_no": 15,
+  "code": "MET",
+  "reason": "Channel capacity and a Fourier/commutator variance bound share only 'information limit'."
+ },
+ {
+  "pair_no": 16,
+  "code": "REL",
+  "reason": "The second law for Markov dynamics follows from data-processing monotonicity of relative entropy; a derivation link, not the same statement."
+ },
+ {
+  "pair_no": 17,
+  "code": "REL",
+  "reason": "E[K(X)] ~ H(X) is a theorem relating the two quantities, not a shared equation."
+ },
+ {
+  "pair_no": 18,
+  "code": "CON",
+  "reason": "Both are variational extremum principles solved by stationarity with Lagrange multipliers."
+ },
+ {
+  "pair_no": 19,
+  "code": "REL",
+  "reason": "Church-Turing is a definitional thesis with no diagonal proof; it supplies the generality of Godel's theorem (effective axiomatisation)."
+ },
+ {
+  "pair_no": 20,
+  "code": "CON",
+  "reason": "Both proofs are the same diagonal self-reference construction."
+ },
+ {
+  "pair_no": 21,
+  "code": "CON",
+  "reason": "Rice's theorem is proved by the recursion-theorem/halting diagonal argument, the computability analogue of Godel's diagonal lemma."
+ },
+ {
+  "pair_no": 22,
+  "code": "MET",
+  "reason": "Feigenbaum's constants and NP-completeness reductions share only the word 'universality'."
+ },
+ {
+  "pair_no": 23,
+  "code": "MET",
+  "reason": "'True but efficiently unprovable' is a loose idea; no shared construction or form on the page."
+ },
+ {
+  "pair_no": 24,
+  "code": "PAR",
+  "reason": "Both are consequences of Fourier time-frequency duality, though the sampling theorem is not an uncertainty bound."
+ },
+ {
+  "pair_no": 25,
+  "code": "MET",
+  "reason": "A logical impossibility triple and a variance bound share only 'trade-off'."
+ },
+ {
+  "pair_no": 26,
+  "code": "MET",
+  "reason": "Efficiency 1 - Tc/Th and speedup 1/(1-f) are different forms; 'ceiling' is the shared idea."
+ },
+ {
+  "pair_no": 27,
+  "code": "MET",
+  "reason": "L = lambda W and Bernoulli's energy balance share only 'flow'."
+ },
+ {
+  "pair_no": 28,
+  "code": "MET",
+  "reason": "L = lambda W is not a flux-gradient or continuity equation; 'conservation' is the shared idea."
+ },
+ {
+  "pair_no": 29,
+  "code": "MET",
+  "reason": "An averaging identity over all objective functions and dS >= 0 share only 'no free lunch'."
+ },
+ {
+  "pair_no": 30,
+  "code": "MET",
+  "reason": "NFL is an averaging identity, not an extremum principle; only 'optimisation' is shared."
+ },
+ {
+  "pair_no": 31,
+  "code": "REL",
+  "reason": "Landauer is applied to the information n! discarded in sorting; an application, not a shared form."
+ },
+ {
+  "pair_no": 32,
+  "code": "MET",
+  "reason": "FLP's bivalence (valency) argument is not Godel's diagonal construction; 'undecided state' is the shared idea."
+ },
+ {
+  "pair_no": 33,
+  "code": "MET",
+  "reason": "n >= 3f+1 and a linear feedback controller share only 'integrity despite faults'."
+ },
+ {
+  "pair_no": 34,
+  "code": "CON",
+  "reason": "The time hierarchy theorem is proved by diagonalisation, the same construction as Godel's."
+ },
+ {
+  "pair_no": 35,
+  "code": "MET",
+  "reason": "Strict class containment and dS >= 0 share only 'irreversibility'."
+ },
+ {
+  "pair_no": 36,
+  "code": "CON",
+  "reason": "Both are variational principles delta integral = 0 (Fermat is the optical action principle)."
+ },
+ {
+  "pair_no": 37,
+  "code": "MET",
+  "reason": "Two stratigraphic principles with no shared formal relation; same domain, related ideas."
+ },
+ {
+  "pair_no": 38,
+  "code": "PAR",
+  "reason": "Both are instances of one relative-age rule: a feature that cuts or is enclosed post- or pre-dates the host by causal precedence."
+ },
+ {
+  "pair_no": 39,
+  "code": "EQ",
+  "reason": "Both are divergence equations div F = source, with zero source for B."
+ },
+ {
+  "pair_no": 40,
+  "code": "REL",
+  "reason": "H-J is the hbar -> 0 (WKB) limit of Schrodinger; a derivation link."
+ },
+ {
+  "pair_no": 41,
+  "code": "REL",
+  "reason": "Hamilton's equations are the classical limit of quantum dynamics; a derivation link."
+ },
+ {
+  "pair_no": 42,
+  "code": "REL",
+  "reason": "Newton cooling is the lumped/integrated consequence of Fourier conduction plus surface transfer; a derivation link."
+ },
+ {
+  "pair_no": 43,
+  "code": "EQ",
+  "reason": "Coulomb's inverse-square law is equivalent to Gauss's flux law, the same form as Gauss for gravity."
+ },
+ {
+  "pair_no": 44,
+  "code": "EQ",
+  "reason": "Same inverse-square law F = const * q1 q2 / r^2."
+ },
+ {
+  "pair_no": 45,
+  "code": "PAR",
+  "reason": "Both are exact solutions of the Stokes (zero-Reynolds) limit of Navier-Stokes."
+ },
+ {
+  "pair_no": 46,
+  "code": "EQ",
+  "reason": "Flux = -coefficient * gradient, and the same diffusion equation."
+ },
+ {
+  "pair_no": 47,
+  "code": "MET",
+  "reason": "F = -kx is an elastic restoring law, not a flux-gradient transport law; only generic linearity is shared."
+ },
+ {
+  "pair_no": 48,
+  "code": "MET",
+  "reason": "Elastic restoring force vs conductive flux; only generic linear response is shared."
+ },
+ {
+  "pair_no": 49,
+  "code": "REL",
+  "reason": "Ampere's law and Biot-Savart are equivalent formulations of magnetostatics, one derivable from the other."
+ },
+ {
+  "pair_no": 50,
+  "code": "EQ",
+  "reason": "Flux = -coefficient * gradient of a potential in both."
+ },
+ {
+  "pair_no": 51,
+  "code": "EQ",
+  "reason": "Flux = -conductivity * gradient of a potential in both (J = sigma E = -sigma grad phi)."
+ },
+ {
+  "pair_no": 52,
+  "code": "MET",
+  "reason": "Elastic stress-strain and conductive current share only generic linear proportionality."
+ },
+ {
+  "pair_no": 53,
+  "code": "MET",
+  "reason": "Elastic stress-strain and diffusive flux share only generic linear proportionality."
+ },
+ {
+  "pair_no": 54,
+  "code": "EQ",
+  "reason": "Same divergence law with source density (1/eps0 <-> -4 pi G)."
+ },
+ {
+  "pair_no": 55,
+  "code": "EQ",
+  "reason": "Both are curl equations curl F = source (J or -dB/dt)."
+ },
+ {
+  "pair_no": 56,
+  "code": "PAR",
+  "reason": "Both are fixed-variable limits of PV = nRT."
+ },
+ {
+  "pair_no": 57,
+  "code": "PAR",
+  "reason": "Both are fixed-variable limits of PV = nRT."
+ },
+ {
+  "pair_no": 58,
+  "code": "PAR",
+  "reason": "Both are fixed-variable limits of PV = nRT (the rubric's own example)."
+ },
+ {
+  "pair_no": 59,
+  "code": "PAR",
+  "reason": "Both are fixed-variable limits of PV = nRT; bare proportionality treated as parent, not EQ."
+ },
+ {
+  "pair_no": 60,
+  "code": "PAR",
+  "reason": "Both are fixed-variable limits of PV = nRT."
+ },
+ {
+  "pair_no": 61,
+  "code": "PAR",
+  "reason": "Both are fixed-variable limits of PV = nRT."
+ },
+ {
+  "pair_no": 62,
+  "code": "MET",
+  "reason": "A TS-position heuristic and equilibrium-shift rules share only 'predicts direction of response'."
+ },
+ {
+  "pair_no": 63,
+  "code": "PAR",
+  "reason": "The two dilute-solution limits of one ideal-solution law (rubric's own example)."
+ },
+ {
+  "pair_no": 64,
+  "code": "MET",
+  "reason": "cos^2 projection and the refraction sine law share only 'angle-dependent optics'."
+ },
+ {
+  "pair_no": 65,
+  "code": "MET",
+  "reason": "cos^2 projection and exponential absorption share only 'intensity reduction'."
+ },
+ {
+  "pair_no": 66,
+  "code": "EQ",
+  "reason": "Exponential attenuation exp(-alpha l) matches first-order decay with constant lambda (and the WKB factor is itself an attenuation integral)."
+ },
+ {
+  "pair_no": 67,
+  "code": "MET",
+  "reason": "Argument soundness (valid + true premises) and metatheoretic soundness (|- implies |=) share mainly the word."
+ },
+ {
+  "pair_no": 68,
+  "code": "MET",
+  "reason": "Topic neutrality of validity and model-independence of computability share only 'substrate independence'."
+ },
+ {
+  "pair_no": 69,
+  "code": "REL",
+  "reason": "SAT is propositional satisfiability, the canonical NP-complete problem; a uses/instance link."
+ },
+ {
+  "pair_no": 70,
+  "code": "MET",
+  "reason": "Valuations and an entropy functional share only 'Boolean state space'."
+ },
+ {
+  "pair_no": 71,
+  "code": "MET",
+  "reason": "Post's functional completeness and Turing universality share the idea of a universal basis, not a construction."
+ },
+ {
+  "pair_no": 72,
+  "code": "REL",
+  "reason": "PL decidability/completeness is a contrast case for incompleteness; a contrast link."
+ },
+ {
+  "pair_no": 73,
+  "code": "REL",
+  "reason": "Metatheory is about the entailment relation the other entry defines; a uses link."
+ },
+ {
+  "pair_no": 74,
+  "code": "REL",
+  "reason": "Intuitionistic logic rejects/replaces the material conditional; a contrast/alternative link."
+ },
+ {
+  "pair_no": 75,
+  "code": "REL",
+  "reason": "Explosion explains why consistency (Godel II) matters; a supporting link."
+ },
+ {
+  "pair_no": 76,
+  "code": "REL",
+  "reason": "PL completeness is the contrast case to arithmetic incompleteness."
+ },
+ {
+  "pair_no": 77,
+  "code": "REL",
+  "reason": "Vacuous universal truth over an empty domain reduces to the material conditional with false antecedent under restricted quantification."
+ },
+ {
+  "pair_no": 78,
+  "code": "EQ",
+  "reason": "Both state the same completeness form: Gamma |= B iff Gamma |- B."
+ },
+ {
+  "pair_no": 79,
+  "code": "REL",
+  "reason": "Godel's double-negation translation relates the systems; a derivation link."
+ },
+ {
+  "pair_no": 80,
+  "code": "REL",
+  "reason": "PL counterexample search is SAT; an instance link."
+ },
+ {
+  "pair_no": 81,
+  "code": "MET",
+  "reason": "Truth preservation and channel capacity share only 'lossless'."
+ },
+ {
+  "pair_no": 82,
+  "code": "MET",
+  "reason": "A truth table and an entropy maximisation share only 'weakest commitment'."
+ },
+ {
+  "pair_no": 83,
+  "code": "REL",
+  "reason": "Curry-Howard links natural deduction to typed lambda calculus, one Church-Turing model; an indirect correspondence link."
+ },
+ {
+  "pair_no": 84,
+  "code": "MET",
+  "reason": "Inference rules and an entropy functional share only 'conservation'."
+ },
+ {
+  "pair_no": 85,
+  "code": "MET",
+  "reason": "Reductio and Fisher's dW/dt = Var(w) share only 'elimination'."
+ },
+ {
+  "pair_no": 86,
+  "code": "MET",
+  "reason": "Quantifier translation and shortest-program length share only 'compression'."
+ },
+ {
+  "pair_no": 87,
+  "code": "MET",
+  "reason": "Eigenvariable freshness and the LLN share only 'cannot generalise from dependent cases'."
+ },
+ {
+  "pair_no": 88,
+  "code": "MET",
+  "reason": "Empty domain and Bayes' theorem share only 'no base population'."
+ },
+ {
+  "pair_no": 89,
+  "code": "MET",
+  "reason": "Russell descriptions and K(x) share only 'minimal description'."
+ },
+ {
+  "pair_no": 90,
+  "code": "MET",
+  "reason": "Both merely contain hbar; the D_eff unification is speculative."
+ },
+ {
+  "pair_no": 91,
+  "code": "EQ",
+  "reason": "S = k ln Omega is -Tr(rho log rho) at the maximally mixed state; the SSA-as-second-law claim is not borne out."
+ },
+ {
+  "pair_no": 92,
+  "code": "MET",
+  "reason": "Chentsov uniqueness and the field equations share only 'unique metric'; different constructions."
+ },
+ {
+  "pair_no": 93,
+  "code": "REL",
+  "reason": "Horizon entanglement entropy contributes to S_BH only under renormalisation conditions; a conditional derivation link."
+ },
+ {
+  "pair_no": 94,
+  "code": "EQ",
+  "reason": "T_H = hbar kappa/(2 pi c k_B) has the same form as T_U = hbar a/(2 pi c k_B) with surface gravity for acceleration."
+ },
+ {
+  "pair_no": 95,
+  "code": "REL",
+  "reason": "Hawking radiation's spectrum is Planck's law at T_H; an application link."
+ },
+ {
+  "pair_no": 96,
+  "code": "EQ",
+  "reason": "The four laws of black-hole mechanics map term by term: dA >= 0 <-> dS >= 0, dM = (kappa/8piG) dA <-> dE = T dS."
+ },
+ {
+  "pair_no": 97,
+  "code": "MET",
+  "reason": "Area growth and mutual-information decrease share only 'monotonicity'."
+ },
+ {
+  "pair_no": 98,
+  "code": "REL",
+  "reason": "Sakharov's induced G supplies the entropy-area input Jacobson uses; a derivation link, different constructions."
+ },
+ {
+  "pair_no": 99,
+  "code": "REL",
+  "reason": "The equivalence principle builds on F = ma via m_i = m_g; an extends link."
+ },
+ {
+  "pair_no": 100,
+  "code": "REL",
+  "reason": "Integrating out modes is marginalisation, a channel to which the DPI applies; an application link."
+ },
+ {
+  "pair_no": 101,
+  "code": "REL",
+  "reason": "Majority-rule block spin is a deterministic map to which the DPI applies; an application link."
+ },
+ {
+  "pair_no": 102,
+  "code": "MET",
+  "reason": "dc/dt <= 0 and the DPI share only 'monotonicity'; the c-theorem does not follow from the classical DPI."
+ },
+ {
+  "pair_no": 103,
+  "code": "MET",
+  "reason": "Central charge decrease and area increase share only 'monotonicity'."
+ },
+ {
+  "pair_no": 104,
+  "code": "MET",
+  "reason": "a_UV >= a_IR and dS >= 0 share only 'irreversibility'."
+ },
+ {
+  "pair_no": 105,
+  "code": "BND",
+  "reason": "Both state the same explicit bound: total entropy production is non-negative (dS_total >= 0; <dS_tot> = <W_diss>/T >= 0)."
+ },
+ {
+  "pair_no": 106,
+  "code": "REL",
+  "reason": "GSL proofs use monotonicity of quantum relative entropy, the generalisation of KL; a uses link."
+ },
+ {
+  "pair_no": 107,
+  "code": "BND",
+  "reason": "Both state the explicit entropy-production bound (sigma >= 0 in dQ = T(dS - sigma); W_diss/T >= 0)."
+ },
+ {
+  "pair_no": 108,
+  "code": "MET",
+  "reason": "A hypothetical gravitational Crooks theorem; GT07 has no fluctuation theorem on the page."
+ },
+ {
+  "pair_no": 109,
+  "code": "BND",
+  "reason": "Both state the explicit entropy-production bound (sigma >= 0; <s_tot> = D_KL >= 0)."
+ },
+ {
+  "pair_no": 110,
+  "code": "CON",
+  "reason": "Both universal exponents come from a renormalisation fixed point with one unstable mode (gamma = 1/lambda_1; delta = relevant eigenvalue of the doubling operator)."
+ },
+ {
+  "pair_no": 111,
+  "code": "REL",
+  "reason": "Sibling extensions of Jacobson 1995 by different constructions; a related-extensions link."
+ },
+ {
+  "pair_no": 112,
+  "code": "CON",
+  "reason": "Both use the same construction, the eigen-spectrum of a covariance/correlation matrix, though the laws read from it differ."
+ },
+ {
+  "pair_no": 113,
+  "code": "REL",
+  "reason": "The TUR reduces to the linear-response (FDT) result near equilibrium and extends it; a generalisation link."
+ },
+ {
+  "pair_no": 114,
+  "code": "MET",
+  "reason": "A log-accuracy cost (model-specific) and a 1/eps^2 bound are different forms; 'precision-dissipation trade-off' is the shared idea."
+ },
+ {
+  "pair_no": 115,
+  "code": "MET",
+  "reason": "MVT's marginal = average condition g'(t*) = R* differs from vB's gain = upkeep stationary point; 'stop where gain meets cost' is the shared idea."
+ }
+]

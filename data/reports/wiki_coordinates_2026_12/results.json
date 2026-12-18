@@ -1,0 +1,81 @@
+{
+ "population": 239,
+ "n_pos": 77,
+ "n_neg": 14801,
+ "auc": {
+  "map2a_form_features": [
+   0.6323787353785327,
+   0.5676578649038281,
+   0.6978447621562951
+  ],
+  "map2b_archetype (circular)": [
+   0.6329288912560314,
+   0.5804707386391057,
+   0.6865347703779229
+  ],
+  "map1_diffusion (sim = -dist)": [
+   0.5871681186862594,
+   0.5095090648490757,
+   0.6644855735440831
+  ],
+  "map1_hops (sim = -hops)": [
+   0.6230203820907152,
+   0.5473816155805549,
+   0.6965834398693664
+  ]
+ },
+ "map2a_pass": false,
+ "features": [
+  "time_derivative",
+  "laplacian",
+  "divergence_flux",
+  "curl",
+  "loop_integral",
+  "integral",
+  "sum",
+  "exponential",
+  "logarithm",
+  "inverse_square",
+  "fractional_or_symbolic_power",
+  "proportional",
+  "inequality_bound",
+  "extremum",
+  "conservation",
+  "threshold_critical",
+  "oscillation_wave",
+  "matrix_operator",
+  "partition_function",
+  "stochastic_noise",
+  "probability",
+  "boltzmann",
+  "entropy",
+  "rate_kinetics"
+ ],
+ "feature_prevalence": {
+  "time_derivative": 33,
+  "laplacian": 11,
+  "divergence_flux": 11,
+  "curl": 5,
+  "loop_integral": 4,
+  "integral": 16,
+  "sum": 45,
+  "exponential": 26,
+  "logarithm": 49,
+  "inverse_square": 3,
+  "fractional_or_symbolic_power": 8,
+  "proportional": 10,
+  "inequality_bound": 48,
+  "extremum": 11,
+  "conservation": 13,
+  "threshold_critical": 17,
+  "oscillation_wave": 26,
+  "matrix_operator": 16,
+  "partition_function": 3,
+  "stochastic_noise": 12,
+  "probability": 36,
+  "boltzmann": 13,
+  "entropy": 23,
+  "rate_kinetics": 22
+ },
+ "candidates": []
+}

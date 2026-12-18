@@ -1,0 +1,718 @@
+[
+ {
+  "score": 9.44,
+  "a": "IT09",
+  "b": "STAT5",
+  "a_title": "IT09: Sloppy Models and Parameter-Space Compression (Machta et al. 2013)",
+  "b_title": "STAT5: Correlation-Matrix Spectra at Criticality (Vinayak et al. 2014; Borgs–Chayes 1996)",
+  "shared": [
+   "fractional_or_symbolic_power",
+   "matrix_operator",
+   "probability",
+   "sum"
+  ]
+ },
+ {
+  "score": 8.91,
+  "a": "EWS1",
+  "b": "IT06",
+  "a_title": "EWS1: Critical Slowing Down and Classical Early-Warning Signals (Scheffer et al. 2009; Dakos et al. 2012)",
+  "b_title": "IT06: Seifert Stochastic Thermodynamics",
+  "shared": [
+   "exponential",
+   "probability",
+   "stochastic_noise",
+   "time_derivative"
+  ]
+ },
+ {
+  "score": 8.91,
+  "a": "EWS1",
+  "b": "HB09",
+  "a_title": "EWS1: Critical Slowing Down and Classical Early-Warning Signals (Scheffer et al. 2009; Dakos et al. 2012)",
+  "b_title": "HB09: Generalised Second Law",
+  "shared": [
+   "exponential",
+   "probability",
+   "stochastic_noise",
+   "time_derivative"
+  ]
+ },
+ {
+  "score": 8.61,
+  "a": "IT06",
+  "b": "NET1",
+  "a_title": "IT06: Seifert Stochastic Thermodynamics",
+  "b_title": "NET1: Relative, Local and Global Dimension of Networks from Diffusion (Peach, Arnaudon & Barahona 2022)",
+  "shared": [
+   "exponential",
+   "logarithm",
+   "stochastic_noise",
+   "time_derivative"
+  ]
+ },
+ {
+  "score": 8.61,
+  "a": "HB09",
+  "b": "NET1",
+  "a_title": "HB09: Generalised Second Law",
+  "b_title": "NET1: Relative, Local and Global Dimension of Networks from Diffusion (Peach, Arnaudon & Barahona 2022)",
+  "shared": [
+   "exponential",
+   "logarithm",
+   "stochastic_noise",
+   "time_derivative"
+  ]
+ },
+ {
+  "score": 7.74,
+  "a": "IT11",
+  "b": "STAT5",
+  "a_title": "IT11: Quantum Fisher Information and the Quantum Cramér–Rao Bound (Braunstein–Caves 1994)",
+  "b_title": "STAT5: Correlation-Matrix Spectra at Criticality (Vinayak et al. 2014; Borgs–Chayes 1996)",
+  "shared": [
+   "inequality_bound",
+   "matrix_operator",
+   "probability",
+   "sum"
+  ]
+ },
+ {
+  "score": 7.5,
+  "a": "CS13",
+  "b": "GT10",
+  "a_title": "Perron-Frobenius Theorem",
+  "b_title": "GT10: Jacobson Entanglement Equilibrium",
+  "shared": [
+   "extremum",
+   "matrix_operator",
+   "probability"
+  ]
+ },
+ {
+  "score": 7.26,
+  "a": "BIO16",
+  "b": "STAT7",
+  "a_title": "BIO16: Natural Selection and Fisher Information (Frank 2009)",
+  "b_title": "STAT7: Spectral Dimension, Dimension Measured from Inside by Diffusion (Alexander & Orbach 1982; Rammal & Toulouse 1983)",
+  "shared": [
+   "logarithm",
+   "oscillation_wave",
+   "probability",
+   "sum"
+  ]
+ },
+ {
+  "score": 7.22,
+  "a": "CS13",
+  "b": "ML1",
+  "a_title": "Perron-Frobenius Theorem",
+  "b_title": "ML1: Double Descent, Benign and Tempered Overfitting — When Fitting the Noise Is Cheap",
+  "shared": [
+   "extremum",
+   "inequality_bound",
+   "matrix_operator"
+  ]
+ },
+ {
+  "score": 7.2,
+  "a": "ML1",
+  "b": "NET1",
+  "a_title": "ML1: Double Descent, Benign and Tempered Overfitting — When Fitting the Noise Is Cheap",
+  "b_title": "NET1: Relative, Local and Global Dimension of Networks from Diffusion (Peach, Arnaudon & Barahona 2022)",
+  "shared": [
+   "matrix_operator",
+   "stochastic_noise",
+   "sum"
+  ]
+ },
+ {
+  "score": 7.02,
+  "a": "CHEM5",
+  "b": "GT09",
+  "a_title": "Law of Mass Action and Reaction Rate Law",
+  "b_title": "GT09: Choptuik Critical Collapse",
+  "shared": [
+   "exponential",
+   "fractional_or_symbolic_power",
+   "logarithm"
+  ]
+ },
+ {
+  "score": 6.96,
+  "a": "EWS1",
+  "b": "NE04",
+  "a_title": "EWS1: Critical Slowing Down and Classical Early-Warning Signals (Scheffer et al. 2009; Dakos et al. 2012)",
+  "b_title": "Crooks Fluctuation Theorem",
+  "shared": [
+   "exponential",
+   "probability",
+   "stochastic_noise"
+  ]
+ },
+ {
+  "score": 6.69,
+  "a": "B1",
+  "b": "IT06",
+  "a_title": "B1: Radioactive Decay (Gamow Tunneling)",
+  "b_title": "IT06: Seifert Stochastic Thermodynamics",
+  "shared": [
+   "exponential",
+   "integral",
+   "probability"
+  ]
+ },
+ {
+  "score": 6.66,
+  "a": "GT07",
+  "b": "IT11",
+  "a_title": "GT07: Non-Equilibrium Spacetime Thermodynamics",
+  "b_title": "IT11: Quantum Fisher Information and the Quantum Cramér–Rao Bound (Braunstein–Caves 1994)",
+  "shared": [
+   "inequality_bound",
+   "logarithm",
+   "probability",
+   "sum"
+  ]
+ },
+ {
+  "score": 6.44,
+  "a": "CS13",
+  "b": "INFO5",
+  "a_title": "Perron-Frobenius Theorem",
+  "b_title": "Kolmogorov Complexity",
+  "shared": [
+   "extremum",
+   "inequality_bound",
+   "probability"
+  ]
+ },
+ {
+  "score": 6.39,
+  "a": "NET1",
+  "b": "RG01",
+  "a_title": "NET1: Relative, Local and Global Dimension of Networks from Diffusion (Peach, Arnaudon & Barahona 2022)",
+  "b_title": "Wilson's Renormalisation Group",
+  "shared": [
+   "exponential",
+   "logarithm",
+   "matrix_operator"
+  ]
+ },
+ {
+  "score": 6.39,
+  "a": "GT09",
+  "b": "NET1",
+  "a_title": "GT09: Choptuik Critical Collapse",
+  "b_title": "NET1: Relative, Local and Global Dimension of Networks from Diffusion (Peach, Arnaudon & Barahona 2022)",
+  "shared": [
+   "exponential",
+   "logarithm",
+   "matrix_operator"
+  ]
+ },
+ {
+  "score": 6.39,
+  "a": "B1",
+  "b": "EWS1",
+  "a_title": "B1: Radioactive Decay (Gamow Tunneling)",
+  "b_title": "EWS1: Critical Slowing Down and Classical Early-Warning Signals (Scheffer et al. 2009; Dakos et al. 2012)",
+  "shared": [
+   "exponential",
+   "probability",
+   "rate_kinetics"
+  ]
+ },
+ {
+  "score": 6.24,
+  "a": "CM10",
+  "b": "NET1",
+  "a_title": "Conservation of Momentum",
+  "b_title": "NET1: Relative, Local and Global Dimension of Networks from Diffusion (Peach, Arnaudon & Barahona 2022)",
+  "shared": [
+   "matrix_operator",
+   "sum",
+   "time_derivative"
+  ]
+ },
+ {
+  "score": 6.16,
+  "a": "CM10",
+  "b": "IT11",
+  "a_title": "Conservation of Momentum",
+  "b_title": "IT11: Quantum Fisher Information and the Quantum Cramér–Rao Bound (Braunstein–Caves 1994)",
+  "shared": [
+   "matrix_operator",
+   "probability",
+   "sum"
+  ]
+ },
+ {
+  "score": 6.09,
+  "a": "CS13",
+  "b": "STAT5",
+  "a_title": "Perron-Frobenius Theorem",
+  "b_title": "STAT5: Correlation-Matrix Spectra at Criticality (Vinayak et al. 2014; Borgs–Chayes 1996)",
+  "shared": [
+   "inequality_bound",
+   "matrix_operator",
+   "probability"
+  ]
+ },
+ {
+  "score": 6.09,
+  "a": "CS13",
+  "b": "IT11",
+  "a_title": "Perron-Frobenius Theorem",
+  "b_title": "IT11: Quantum Fisher Information and the Quantum Cramér–Rao Bound (Braunstein–Caves 1994)",
+  "shared": [
+   "inequality_bound",
+   "matrix_operator",
+   "probability"
+  ]
+ },
+ {
+  "score": 5.94,
+  "a": "EWS1",
+  "b": "NE01",
+  "a_title": "EWS1: Critical Slowing Down and Classical Early-Warning Signals (Scheffer et al. 2009; Dakos et al. 2012)",
+  "b_title": "Prigogine Dissipative Structures",
+  "shared": [
+   "rate_kinetics",
+   "sum",
+   "time_derivative"
+  ]
+ },
+ {
+  "score": 5.88,
+  "a": "ML1",
+  "b": "STAT5",
+  "a_title": "ML1: Double Descent, Benign and Tempered Overfitting — When Fitting the Noise Is Cheap",
+  "b_title": "STAT5: Correlation-Matrix Spectra at Criticality (Vinayak et al. 2014; Borgs–Chayes 1996)",
+  "shared": [
+   "inequality_bound",
+   "matrix_operator",
+   "sum"
+  ]
+ },
+ {
+  "score": 5.88,
+  "a": "IT11",
+  "b": "ML1",
+  "a_title": "IT11: Quantum Fisher Information and the Quantum Cramér–Rao Bound (Braunstein–Caves 1994)",
+  "b_title": "ML1: Double Descent, Benign and Tempered Overfitting — When Fitting the Noise Is Cheap",
+  "shared": [
+   "inequality_bound",
+   "matrix_operator",
+   "sum"
+  ]
+ },
+ {
+  "score": 5.88,
+  "a": "IT02",
+  "b": "STAT5",
+  "a_title": "Von Neumann Entropy",
+  "b_title": "STAT5: Correlation-Matrix Spectra at Criticality (Vinayak et al. 2014; Borgs–Chayes 1996)",
+  "shared": [
+   "inequality_bound",
+   "matrix_operator",
+   "sum"
+  ]
+ },
+ {
+  "score": 5.88,
+  "a": "IT02",
+  "b": "ML1",
+  "a_title": "Von Neumann Entropy",
+  "b_title": "ML1: Double Descent, Benign and Tempered Overfitting — When Fitting the Noise Is Cheap",
+  "shared": [
+   "inequality_bound",
+   "matrix_operator",
+   "sum"
+  ]
+ },
+ {
+  "score": 5.88,
+  "a": "EWS7",
+  "b": "ML1",
+  "a_title": "EWS7: Covariance-Eigenvalue and Dominant-Mode Early-Warning Indicators (Held & Kleinen 2004; Brock & Carpenter 2006; Chen et al. 2012, 2019)",
+  "b_title": "ML1: Double Descent, Benign and Tempered Overfitting — When Fitting the Noise Is Cheap",
+  "shared": [
+   "inequality_bound",
+   "matrix_operator",
+   "sum"
+  ]
+ },
+ {
+  "score": 5.88,
+  "a": "EWS7",
+  "b": "IT11",
+  "a_title": "EWS7: Covariance-Eigenvalue and Dominant-Mode Early-Warning Indicators (Held & Kleinen 2004; Brock & Carpenter 2006; Chen et al. 2012, 2019)",
+  "b_title": "IT11: Quantum Fisher Information and the Quantum Cramér–Rao Bound (Braunstein–Caves 1994)",
+  "shared": [
+   "inequality_bound",
+   "matrix_operator",
+   "sum"
+  ]
+ },
+ {
+  "score": 5.88,
+  "a": "EWS7",
+  "b": "IT02",
+  "a_title": "EWS7: Covariance-Eigenvalue and Dominant-Mode Early-Warning Indicators (Held & Kleinen 2004; Brock & Carpenter 2006; Chen et al. 2012, 2019)",
+  "b_title": "Von Neumann Entropy",
+  "shared": [
+   "inequality_bound",
+   "matrix_operator",
+   "sum"
+  ]
+ },
+ {
+  "score": 5.86,
+  "a": "IT11",
+  "b": "NET1",
+  "a_title": "IT11: Quantum Fisher Information and the Quantum Cramér–Rao Bound (Braunstein–Caves 1994)",
+  "b_title": "NET1: Relative, Local and Global Dimension of Networks from Diffusion (Peach, Arnaudon & Barahona 2022)",
+  "shared": [
+   "logarithm",
+   "matrix_operator",
+   "sum"
+  ]
+ },
+ {
+  "score": 5.86,
+  "a": "IT09",
+  "b": "NET1",
+  "a_title": "IT09: Sloppy Models and Parameter-Space Compression (Machta et al. 2013)",
+  "b_title": "NET1: Relative, Local and Global Dimension of Networks from Diffusion (Peach, Arnaudon & Barahona 2022)",
+  "shared": [
+   "logarithm",
+   "matrix_operator",
+   "sum"
+  ]
+ },
+ {
+  "score": 5.86,
+  "a": "IT02",
+  "b": "NET1",
+  "a_title": "Von Neumann Entropy",
+  "b_title": "NET1: Relative, Local and Global Dimension of Networks from Diffusion (Peach, Arnaudon & Barahona 2022)",
+  "shared": [
+   "logarithm",
+   "matrix_operator",
+   "sum"
+  ]
+ },
+ {
+  "score": 5.85,
+  "a": "EWS1",
+  "b": "GT07",
+  "a_title": "EWS1: Critical Slowing Down and Classical Early-Warning Signals (Scheffer et al. 2009; Dakos et al. 2012)",
+  "b_title": "GT07: Non-Equilibrium Spacetime Thermodynamics",
+  "shared": [
+   "probability",
+   "rate_kinetics",
+   "sum"
+  ]
+ },
+ {
+  "score": 5.82,
+  "a": "BIO21",
+  "b": "STAT5",
+  "a_title": "BIO21: Energy Cost of Sensing and Adaptation (Lan et al. 2012; Govern & ten Wolde 2014)",
+  "b_title": "STAT5: Correlation-Matrix Spectra at Criticality (Vinayak et al. 2014; Borgs–Chayes 1996)",
+  "shared": [
+   "inequality_bound",
+   "sum",
+   "threshold_critical"
+  ]
+ },
+ {
+  "score": 5.82,
+  "a": "BIO21",
+  "b": "EWS7",
+  "a_title": "BIO21: Energy Cost of Sensing and Adaptation (Lan et al. 2012; Govern & ten Wolde 2014)",
+  "b_title": "EWS7: Covariance-Eigenvalue and Dominant-Mode Early-Warning Indicators (Held & Kleinen 2004; Brock & Carpenter 2006; Chen et al. 2012, 2019)",
+  "shared": [
+   "inequality_bound",
+   "sum",
+   "threshold_critical"
+  ]
+ },
+ {
+  "score": 5.69,
+  "a": "EWS1",
+  "b": "STAT1",
+  "a_title": "EWS1: Critical Slowing Down and Classical Early-Warning Signals (Scheffer et al. 2009; Dakos et al. 2012)",
+  "b_title": "Maximum Entropy Principle",
+  "shared": [
+   "exponential",
+   "probability",
+   "sum"
+  ]
+ },
+ {
+  "score": 5.46,
+  "a": "CM10",
+  "b": "EWS1",
+  "a_title": "Conservation of Momentum",
+  "b_title": "EWS1: Critical Slowing Down and Classical Early-Warning Signals (Scheffer et al. 2009; Dakos et al. 2012)",
+  "shared": [
+   "probability",
+   "sum",
+   "time_derivative"
+  ]
+ },
+ {
+  "score": 5.46,
+  "a": "BIO16",
+  "b": "EWS1",
+  "a_title": "BIO16: Natural Selection and Fisher Information (Frank 2009)",
+  "b_title": "EWS1: Critical Slowing Down and Classical Early-Warning Signals (Scheffer et al. 2009; Dakos et al. 2012)",
+  "shared": [
+   "probability",
+   "sum",
+   "time_derivative"
+  ]
+ },
+ {
+  "score": 5.39,
+  "a": "NET1",
+  "b": "STAT1",
+  "a_title": "NET1: Relative, Local and Global Dimension of Networks from Diffusion (Peach, Arnaudon & Barahona 2022)",
+  "b_title": "Maximum Entropy Principle",
+  "shared": [
+   "exponential",
+   "logarithm",
+   "sum"
+  ]
+ },
+ {
+  "score": 5.39,
+  "a": "CS6",
+  "b": "STAT7",
+  "a_title": "Nyquist-Shannon Sampling Theorem",
+  "b_title": "STAT7: Spectral Dimension, Dimension Measured from Inside by Diffusion (Alexander & Orbach 1982; Rammal & Toulouse 1983)",
+  "shared": [
+   "logarithm",
+   "oscillation_wave",
+   "sum"
+  ]
+ },
+ {
+  "score": 5.39,
+  "a": "BIO21",
+  "b": "STAT7",
+  "a_title": "BIO21: Energy Cost of Sensing and Adaptation (Lan et al. 2012; Govern & ten Wolde 2014)",
+  "b_title": "STAT7: Spectral Dimension, Dimension Measured from Inside by Diffusion (Alexander & Orbach 1982; Rammal & Toulouse 1983)",
+  "shared": [
+   "logarithm",
+   "oscillation_wave",
+   "sum"
+  ]
+ },
+ {
+  "score": 5.39,
+  "a": "BIO21",
+  "b": "NET1",
+  "a_title": "BIO21: Energy Cost of Sensing and Adaptation (Lan et al. 2012; Govern & ten Wolde 2014)",
+  "b_title": "NET1: Relative, Local and Global Dimension of Networks from Diffusion (Peach, Arnaudon & Barahona 2022)",
+  "shared": [
+   "exponential",
+   "logarithm",
+   "sum"
+  ]
+ },
+ {
+  "score": 5.33,
+  "a": "CS15",
+  "b": "IT06",
+  "a_title": "Time Hierarchy Theorem",
+  "b_title": "IT06: Seifert Stochastic Thermodynamics",
+  "shared": [
+   "exponential",
+   "inequality_bound",
+   "logarithm"
+  ]
+ },
+ {
+  "score": 5.33,
+  "a": "CS15",
+  "b": "HB09",
+  "a_title": "Time Hierarchy Theorem",
+  "b_title": "HB09: Generalised Second Law",
+  "shared": [
+   "exponential",
+   "inequality_bound",
+   "logarithm"
+  ]
+ },
+ {
+  "score": 5.33,
+  "a": "BIO21",
+  "b": "CS5",
+  "a_title": "BIO21: Energy Cost of Sensing and Adaptation (Lan et al. 2012; Govern & ten Wolde 2014)",
+  "b_title": "Master Theorem — Divide and Conquer Recurrences",
+  "shared": [
+   "inequality_bound",
+   "logarithm",
+   "oscillation_wave"
+  ]
+ },
+ {
+  "score": 5.33,
+  "a": "BIO21",
+  "b": "CS15",
+  "a_title": "BIO21: Energy Cost of Sensing and Adaptation (Lan et al. 2012; Govern & ten Wolde 2014)",
+  "b_title": "Time Hierarchy Theorem",
+  "shared": [
+   "exponential",
+   "inequality_bound",
+   "logarithm"
+  ]
+ },
+ {
+  "score": 5.16,
+  "a": "BIO16",
+  "b": "NET1",
+  "a_title": "BIO16: Natural Selection and Fisher Information (Frank 2009)",
+  "b_title": "NET1: Relative, Local and Global Dimension of Networks from Diffusion (Peach, Arnaudon & Barahona 2022)",
+  "shared": [
+   "logarithm",
+   "sum",
+   "time_derivative"
+  ]
+ },
+ {
+  "score": 5.1,
+  "a": "IT03",
+  "b": "STAT5",
+  "a_title": "Kullback-Leibler Divergence",
+  "b_title": "STAT5: Correlation-Matrix Spectra at Criticality (Vinayak et al. 2014; Borgs–Chayes 1996)",
+  "shared": [
+   "inequality_bound",
+   "probability",
+   "sum"
+  ]
+ },
+ {
+  "score": 5.1,
+  "a": "INFO1",
+  "b": "STAT5",
+  "a_title": "Shannon Entropy",
+  "b_title": "STAT5: Correlation-Matrix Spectra at Criticality (Vinayak et al. 2014; Borgs–Chayes 1996)",
+  "shared": [
+   "inequality_bound",
+   "probability",
+   "sum"
+  ]
+ },
+ {
+  "score": 5.08,
+  "a": "STAT1",
+  "b": "STAT7",
+  "a_title": "Maximum Entropy Principle",
+  "b_title": "STAT7: Spectral Dimension, Dimension Measured from Inside by Diffusion (Alexander & Orbach 1982; Rammal & Toulouse 1983)",
+  "shared": [
+   "logarithm",
+   "probability",
+   "sum"
+  ]
+ },
+ {
+  "score": 5.08,
+  "a": "MATH1",
+  "b": "STAT7",
+  "a_title": "Bayes' Theorem",
+  "b_title": "STAT7: Spectral Dimension, Dimension Measured from Inside by Diffusion (Alexander & Orbach 1982; Rammal & Toulouse 1983)",
+  "shared": [
+   "logarithm",
+   "probability",
+   "sum"
+  ]
+ },
+ {
+  "score": 5.08,
+  "a": "IT11",
+  "b": "STAT7",
+  "a_title": "IT11: Quantum Fisher Information and the Quantum Cramér–Rao Bound (Braunstein–Caves 1994)",
+  "b_title": "STAT7: Spectral Dimension, Dimension Measured from Inside by Diffusion (Alexander & Orbach 1982; Rammal & Toulouse 1983)",
+  "shared": [
+   "logarithm",
+   "probability",
+   "sum"
+  ]
+ },
+ {
+  "score": 5.08,
+  "a": "IT11",
+  "b": "MATH1",
+  "a_title": "IT11: Quantum Fisher Information and the Quantum Cramér–Rao Bound (Braunstein–Caves 1994)",
+  "b_title": "Bayes' Theorem",
+  "shared": [
+   "logarithm",
+   "probability",
+   "sum"
+  ]
+ },
+ {
+  "score": 5.08,
+  "a": "IT09",
+  "b": "STAT7",
+  "a_title": "IT09: Sloppy Models and Parameter-Space Compression (Machta et al. 2013)",
+  "b_title": "STAT7: Spectral Dimension, Dimension Measured from Inside by Diffusion (Alexander & Orbach 1982; Rammal & Toulouse 1983)",
+  "shared": [
+   "logarithm",
+   "probability",
+   "sum"
+  ]
+ },
+ {
+  "score": 5.08,
+  "a": "IT03",
+  "b": "STAT7",
+  "a_title": "Kullback-Leibler Divergence",
+  "b_title": "STAT7: Spectral Dimension, Dimension Measured from Inside by Diffusion (Alexander & Orbach 1982; Rammal & Toulouse 1983)",
+  "shared": [
+   "logarithm",
+   "probability",
+   "sum"
+  ]
+ },
+ {
+  "score": 5.08,
+  "a": "INFO1",
+  "b": "STAT7",
+  "a_title": "Shannon Entropy",
+  "b_title": "STAT7: Spectral Dimension, Dimension Measured from Inside by Diffusion (Alexander & Orbach 1982; Rammal & Toulouse 1983)",
+  "shared": [
+   "logarithm",
+   "probability",
+   "sum"
+  ]
+ },
+ {
+  "score": 5.01,
+  "a": "HB09",
+  "b": "IT11",
+  "a_title": "HB09: Generalised Second Law",
+  "b_title": "IT11: Quantum Fisher Information and the Quantum Cramér–Rao Bound (Braunstein–Caves 1994)",
+  "shared": [
+   "inequality_bound",
+   "logarithm",
+   "probability"
+  ]
+ },
+ {
+  "score": 4.8,
+  "a": "BIO21",
+  "b": "IT11",
+  "a_title": "BIO21: Energy Cost of Sensing and Adaptation (Lan et al. 2012; Govern & ten Wolde 2014)",
+  "b_title": "IT11: Quantum Fisher Information and the Quantum Cramér–Rao Bound (Braunstein–Caves 1994)",
+  "shared": [
+   "inequality_bound",
+   "logarithm",
+   "sum"
+  ]
+ }
+]

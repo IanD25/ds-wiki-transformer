@@ -1,0 +1,776 @@
+{
+ "population": 239,
+ "n_pos": 15,
+ "n_neg": 14863,
+ "auc": {
+  "map2a_form_features": [
+   0.7894794680302317,
+   0.6501021552400816,
+   0.9217812689228284
+  ],
+  "map2b_archetype (circular)": [
+   0.7571755365673148,
+   0.6236740003139788,
+   0.889005976810424
+  ],
+  "map1_diffusion (sim = -dist)": [
+   0.5334185561461346,
+   0.35660482405974564,
+   0.7105621341586488
+  ],
+  "map1_hops (sim = -hops)": [
+   0.533813272331741,
+   0.36246355603399943,
+   0.7041020206777456
+  ]
+ },
+ "map2a_pass": true,
+ "features": [
+  "time_derivative",
+  "laplacian",
+  "divergence_flux",
+  "curl",
+  "loop_integral",
+  "integral",
+  "sum",
+  "exponential",
+  "logarithm",
+  "inverse_square",
+  "fractional_or_symbolic_power",
+  "proportional",
+  "inequality_bound",
+  "extremum",
+  "conservation",
+  "threshold_critical",
+  "oscillation_wave",
+  "matrix_operator",
+  "partition_function",
+  "stochastic_noise",
+  "probability",
+  "boltzmann",
+  "entropy",
+  "rate_kinetics"
+ ],
+ "feature_prevalence": {
+  "time_derivative": 33,
+  "laplacian": 11,
+  "divergence_flux": 11,
+  "curl": 5,
+  "loop_integral": 4,
+  "integral": 16,
+  "sum": 45,
+  "exponential": 26,
+  "logarithm": 49,
+  "inverse_square": 3,
+  "fractional_or_symbolic_power": 8,
+  "proportional": 10,
+  "inequality_bound": 48,
+  "extremum": 11,
+  "conservation": 13,
+  "threshold_critical": 17,
+  "oscillation_wave": 26,
+  "matrix_operator": 16,
+  "partition_function": 3,
+  "stochastic_noise": 12,
+  "probability": 36,
+  "boltzmann": 13,
+  "entropy": 23,
+  "rate_kinetics": 22
+ },
+ "candidate_rule": {
+  "form_sim_cut": 1.0,
+  "diffusion_median": 6.826370957219236
+ },
+ "candidates": [
+  {
+   "a": "A2",
+   "a_title": "A2: Richardson Effect (Fractal Measurement)",
+   "a_domain": "geometry",
+   "b": "CHEM4",
+   "b_title": "Henderson–Hasselbalch Equation",
+   "b_domain": "chemistry",
+   "form_sim": 1.0,
+   "diffusion_dist": 6.985,
+   "hops": 6,
+   "embed_sim": null,
+   "shared_features": [
+    "logarithm"
+   ]
+  },
+  {
+   "a": "A2",
+   "a_title": "A2: Richardson Effect (Fractal Measurement)",
+   "a_domain": "geometry",
+   "b": "KC1",
+   "b_title": "Le Chatelier's Principle",
+   "b_domain": "chemistry",
+   "form_sim": 1.0,
+   "diffusion_dist": 7.366,
+   "hops": 6,
+   "embed_sim": null,
+   "shared_features": [
+    "logarithm"
+   ]
+  },
+  {
+   "a": "AM2",
+   "a_title": "Euler–Lagrange Equations",
+   "a_domain": "physics",
+   "b": "F3",
+   "b_title": "F3: Gause's Competitive Exclusion Principle",
+   "b_domain": "biology",
+   "form_sim": 1.0,
+   "diffusion_dist": 13.985,
+   "hops": 11,
+   "embed_sim": null,
+   "shared_features": [
+    "time_derivative"
+   ]
+  },
+  {
+   "a": "AM3",
+   "a_title": "Hamilton's Equations",
+   "a_domain": "physics",
+   "b": "F3",
+   "b_title": "F3: Gause's Competitive Exclusion Principle",
+   "b_domain": "biology",
+   "form_sim": 1.0,
+   "diffusion_dist": 15.004,
+   "hops": 12,
+   "embed_sim": null,
+   "shared_features": [
+    "time_derivative"
+   ]
+  },
+  {
+   "a": "AM4",
+   "a_title": "Hamilton–Jacobi Equation",
+   "a_domain": "physics",
+   "b": "F3",
+   "b_title": "F3: Gause's Competitive Exclusion Principle",
+   "b_domain": "biology",
+   "form_sim": 1.0,
+   "diffusion_dist": 15.004,
+   "hops": 12,
+   "embed_sim": null,
+   "shared_features": [
+    "time_derivative"
+   ]
+  },
+  {
+   "a": "BIO5",
+   "a_title": "Central Dogma of Molecular Biology",
+   "a_domain": "biology",
+   "b": "CS9",
+   "b_title": "Little's Law",
+   "b_domain": "computer science",
+   "form_sim": 1.0,
+   "diffusion_dist": 36.485,
+   "hops": null,
+   "embed_sim": null,
+   "shared_features": [
+    "rate_kinetics"
+   ]
+  },
+  {
+   "a": "CM6",
+   "a_title": "Euler's Laws of Motion (Rigid Body)",
+   "a_domain": "physics",
+   "b": "F3",
+   "b_title": "F3: Gause's Competitive Exclusion Principle",
+   "b_domain": "biology",
+   "form_sim": 1.0,
+   "diffusion_dist": 12.968,
+   "hops": 12,
+   "embed_sim": null,
+   "shared_features": [
+    "time_derivative"
+   ]
+  },
+  {
+   "a": "CM9",
+   "a_title": "Hooke's Law",
+   "a_domain": "physics",
+   "b": "ES6",
+   "b_title": "Byerlee's Law",
+   "b_domain": "earth sciences",
+   "form_sim": 1.0,
+   "diffusion_dist": 36.485,
+   "hops": null,
+   "embed_sim": null,
+   "shared_features": [
+    "sum"
+   ]
+  },
+  {
+   "a": "CM9",
+   "a_title": "Hooke's Law",
+   "a_domain": "physics",
+   "b": "KC4",
+   "b_title": "Hess's Law",
+   "b_domain": "chemistry",
+   "form_sim": 1.0,
+   "diffusion_dist": 8.598,
+   "hops": 5,
+   "embed_sim": null,
+   "shared_features": [
+    "sum"
+   ]
+  },
+  {
+   "a": "CM9",
+   "a_title": "Hooke's Law",
+   "a_domain": "physics",
+   "b": "TD11",
+   "b_title": "Kopp's Law",
+   "b_domain": "chemistry",
+   "form_sim": 1.0,
+   "diffusion_dist": 15.607,
+   "hops": 8,
+   "embed_sim": null,
+   "shared_features": [
+    "sum"
+   ]
+  },
+  {
+   "a": "CS12",
+   "a_title": "FLP Impossibility Theorem",
+   "a_domain": "computer science",
+   "b": "FL21",
+   "b_title": "Identity, Descriptions, and Functions",
+   "b_domain": "formal logic",
+   "form_sim": 1.0,
+   "diffusion_dist": 7.793,
+   "hops": 5,
+   "embed_sim": null,
+   "shared_features": [
+    "inequality_bound"
+   ]
+  },
+  {
+   "a": "CS12",
+   "a_title": "FLP Impossibility Theorem",
+   "a_domain": "computer science",
+   "b": "QM2",
+   "b_title": "Heisenberg Uncertainty Principle",
+   "b_domain": "physics",
+   "form_sim": 1.0,
+   "diffusion_dist": 10.361,
+   "hops": 8,
+   "embed_sim": null,
+   "shared_features": [
+    "inequality_bound"
+   ]
+  },
+  {
+   "a": "CS14",
+   "a_title": "Byzantine Fault Tolerance",
+   "a_domain": "computer science",
+   "b": "FL21",
+   "b_title": "Identity, Descriptions, and Functions",
+   "b_domain": "formal logic",
+   "form_sim": 1.0,
+   "diffusion_dist": 7.303,
+   "hops": 4,
+   "embed_sim": null,
+   "shared_features": [
+    "inequality_bound"
+   ]
+  },
+  {
+   "a": "CS14",
+   "a_title": "Byzantine Fault Tolerance",
+   "a_domain": "computer science",
+   "b": "QM2",
+   "b_title": "Heisenberg Uncertainty Principle",
+   "b_domain": "physics",
+   "form_sim": 1.0,
+   "diffusion_dist": 9.972,
+   "hops": 7,
+   "embed_sim": null,
+   "shared_features": [
+    "inequality_bound"
+   ]
+  },
+  {
+   "a": "CS3",
+   "a_title": "Rice's Theorem",
+   "a_domain": "computer science",
+   "b": "QM2",
+   "b_title": "Heisenberg Uncertainty Principle",
+   "b_domain": "physics",
+   "form_sim": 1.0,
+   "diffusion_dist": 7.803,
+   "hops": 6,
+   "embed_sim": null,
+   "shared_features": [
+    "inequality_bound"
+   ]
+  },
+  {
+   "a": "CS4",
+   "a_title": "Cook-Levin Theorem — NP-Completeness",
+   "a_domain": "computer science",
+   "b": "FL21",
+   "b_title": "Identity, Descriptions, and Functions",
+   "b_domain": "formal logic",
+   "form_sim": 1.0,
+   "diffusion_dist": 8.639,
+   "hops": 4,
+   "embed_sim": null,
+   "shared_features": [
+    "inequality_bound"
+   ]
+  },
+  {
+   "a": "CS4",
+   "a_title": "Cook-Levin Theorem — NP-Completeness",
+   "a_domain": "computer science",
+   "b": "QM2",
+   "b_title": "Heisenberg Uncertainty Principle",
+   "b_domain": "physics",
+   "form_sim": 1.0,
+   "diffusion_dist": 11.37,
+   "hops": 6,
+   "embed_sim": null,
+   "shared_features": [
+    "inequality_bound"
+   ]
+  },
+  {
+   "a": "CS7",
+   "a_title": "CAP Theorem",
+   "a_domain": "computer science",
+   "b": "FL21",
+   "b_title": "Identity, Descriptions, and Functions",
+   "b_domain": "formal logic",
+   "form_sim": 1.0,
+   "diffusion_dist": 7.303,
+   "hops": 4,
+   "embed_sim": null,
+   "shared_features": [
+    "inequality_bound"
+   ]
+  },
+  {
+   "a": "EM10",
+   "a_title": "Kirchhoff's Laws",
+   "a_domain": "physics",
+   "b": "ES6",
+   "b_title": "Byerlee's Law",
+   "b_domain": "earth sciences",
+   "form_sim": 1.0,
+   "diffusion_dist": 36.485,
+   "hops": null,
+   "embed_sim": null,
+   "shared_features": [
+    "sum"
+   ]
+  },
+  {
+   "a": "EM10",
+   "a_title": "Kirchhoff's Laws",
+   "a_domain": "physics",
+   "b": "KC4",
+   "b_title": "Hess's Law",
+   "b_domain": "chemistry",
+   "form_sim": 1.0,
+   "diffusion_dist": 9.811,
+   "hops": 10,
+   "embed_sim": null,
+   "shared_features": [
+    "sum"
+   ]
+  },
+  {
+   "a": "EM10",
+   "a_title": "Kirchhoff's Laws",
+   "a_domain": "physics",
+   "b": "TD11",
+   "b_title": "Kopp's Law",
+   "b_domain": "chemistry",
+   "form_sim": 1.0,
+   "diffusion_dist": 16.29,
+   "hops": 13,
+   "embed_sim": null,
+   "shared_features": [
+    "sum"
+   ]
+  },
+  {
+   "a": "EM8",
+   "a_title": "Lenz's Law",
+   "a_domain": "physics",
+   "b": "F3",
+   "b_title": "F3: Gause's Competitive Exclusion Principle",
+   "b_domain": "biology",
+   "form_sim": 1.0,
+   "diffusion_dist": 12.458,
+   "hops": 11,
+   "embed_sim": null,
+   "shared_features": [
+    "time_derivative"
+   ]
+  },
+  {
+   "a": "EM9",
+   "a_title": "Ohm's Law",
+   "a_domain": "physics",
+   "b": "ES6",
+   "b_title": "Byerlee's Law",
+   "b_domain": "earth sciences",
+   "form_sim": 1.0,
+   "diffusion_dist": 36.485,
+   "hops": null,
+   "embed_sim": null,
+   "shared_features": [
+    "sum"
+   ]
+  },
+  {
+   "a": "EM9",
+   "a_title": "Ohm's Law",
+   "a_domain": "physics",
+   "b": "KC4",
+   "b_title": "Hess's Law",
+   "b_domain": "chemistry",
+   "form_sim": 1.0,
+   "diffusion_dist": 9.452,
+   "hops": 9,
+   "embed_sim": null,
+   "shared_features": [
+    "sum"
+   ]
+  },
+  {
+   "a": "EM9",
+   "a_title": "Ohm's Law",
+   "a_domain": "physics",
+   "b": "TD11",
+   "b_title": "Kopp's Law",
+   "b_domain": "chemistry",
+   "form_sim": 1.0,
+   "diffusion_dist": 16.078,
+   "hops": 12,
+   "embed_sim": null,
+   "shared_features": [
+    "sum"
+   ]
+  },
+  {
+   "a": "ES6",
+   "a_title": "Byerlee's Law",
+   "a_domain": "earth sciences",
+   "b": "HB05",
+   "b_title": "Unruh Effect",
+   "b_domain": "physics",
+   "form_sim": 1.0,
+   "diffusion_dist": 36.485,
+   "hops": null,
+   "embed_sim": null,
+   "shared_features": [
+    "sum"
+   ]
+  },
+  {
+   "a": "ES6",
+   "a_title": "Byerlee's Law",
+   "a_domain": "earth sciences",
+   "b": "KC4",
+   "b_title": "Hess's Law",
+   "b_domain": "chemistry",
+   "form_sim": 1.0,
+   "diffusion_dist": 36.485,
+   "hops": null,
+   "embed_sim": null,
+   "shared_features": [
+    "sum"
+   ]
+  },
+  {
+   "a": "ES6",
+   "a_title": "Byerlee's Law",
+   "a_domain": "earth sciences",
+   "b": "MS1",
+   "b_title": "Young's Modulus",
+   "b_domain": "physics",
+   "form_sim": 1.0,
+   "diffusion_dist": 36.485,
+   "hops": null,
+   "embed_sim": null,
+   "shared_features": [
+    "sum"
+   ]
+  },
+  {
+   "a": "ES6",
+   "a_title": "Byerlee's Law",
+   "a_domain": "earth sciences",
+   "b": "RD2",
+   "b_title": "Stefan–Boltzmann Law",
+   "b_domain": "physics",
+   "form_sim": 1.0,
+   "diffusion_dist": 36.485,
+   "hops": null,
+   "embed_sim": null,
+   "shared_features": [
+    "sum"
+   ]
+  },
+  {
+   "a": "ES6",
+   "a_title": "Byerlee's Law",
+   "a_domain": "earth sciences",
+   "b": "TD11",
+   "b_title": "Kopp's Law",
+   "b_domain": "chemistry",
+   "form_sim": 1.0,
+   "diffusion_dist": 36.485,
+   "hops": null,
+   "embed_sim": null,
+   "shared_features": [
+    "sum"
+   ]
+  },
+  {
+   "a": "ES6",
+   "a_title": "Byerlee's Law",
+   "a_domain": "earth sciences",
+   "b": "TD2",
+   "b_title": "First Law of Thermodynamics",
+   "b_domain": "physics",
+   "form_sim": 1.0,
+   "diffusion_dist": 36.485,
+   "hops": null,
+   "embed_sim": null,
+   "shared_features": [
+    "sum"
+   ]
+  },
+  {
+   "a": "ES6",
+   "a_title": "Byerlee's Law",
+   "a_domain": "earth sciences",
+   "b": "TD5",
+   "b_title": "Fundamental Thermodynamic Relation",
+   "b_domain": "physics",
+   "form_sim": 1.0,
+   "diffusion_dist": 36.485,
+   "hops": null,
+   "embed_sim": null,
+   "shared_features": [
+    "sum"
+   ]
+  },
+  {
+   "a": "ES6",
+   "a_title": "Byerlee's Law",
+   "a_domain": "earth sciences",
+   "b": "TD6",
+   "b_title": "Onsager Reciprocal Relations",
+   "b_domain": "physics",
+   "form_sim": 1.0,
+   "diffusion_dist": 36.485,
+   "hops": null,
+   "embed_sim": null,
+   "shared_features": [
+    "sum"
+   ]
+  },
+  {
+   "a": "F3",
+   "a_title": "F3: Gause's Competitive Exclusion Principle",
+   "a_domain": "biology",
+   "b": "FM3",
+   "b_title": "Euler's Fluid Equations",
+   "b_domain": "physics",
+   "form_sim": 1.0,
+   "diffusion_dist": 13.098,
+   "hops": 12,
+   "embed_sim": null,
+   "shared_features": [
+    "time_derivative"
+   ]
+  },
+  {
+   "a": "FL21",
+   "a_title": "Identity, Descriptions, and Functions",
+   "a_domain": "formal logic",
+   "b": "QM2",
+   "b_title": "Heisenberg Uncertainty Principle",
+   "b_domain": "physics",
+   "form_sim": 1.0,
+   "diffusion_dist": 7.724,
+   "hops": 6,
+   "embed_sim": null,
+   "shared_features": [
+    "inequality_bound"
+   ]
+  },
+  {
+   "a": "FM2",
+   "a_title": "Bernoulli's Principle",
+   "a_domain": "physics",
+   "b": "GL5",
+   "b_title": "Avogadro's Law",
+   "b_domain": "chemistry",
+   "form_sim": 1.0,
+   "diffusion_dist": 9.236,
+   "hops": 11,
+   "embed_sim": null,
+   "shared_features": [
+    "conservation"
+   ]
+  },
+  {
+   "a": "FM2",
+   "a_title": "Bernoulli's Principle",
+   "a_domain": "physics",
+   "b": "KC8",
+   "b_title": "Law of Definite Composition",
+   "b_domain": "chemistry",
+   "form_sim": 1.0,
+   "diffusion_dist": 10.721,
+   "hops": 10,
+   "embed_sim": null,
+   "shared_features": [
+    "conservation"
+   ]
+  },
+  {
+   "a": "HB05",
+   "a_title": "Unruh Effect",
+   "a_domain": "physics",
+   "b": "TD11",
+   "b_title": "Kopp's Law",
+   "b_domain": "chemistry",
+   "form_sim": 1.0,
+   "diffusion_dist": 13.754,
+   "hops": 7,
+   "embed_sim": null,
+   "shared_features": [
+    "sum"
+   ]
+  },
+  {
+   "a": "KC4",
+   "a_title": "Hess's Law",
+   "a_domain": "chemistry",
+   "b": "MS1",
+   "b_title": "Young's Modulus",
+   "b_domain": "physics",
+   "form_sim": 1.0,
+   "diffusion_dist": 9.77,
+   "hops": 6,
+   "embed_sim": null,
+   "shared_features": [
+    "sum"
+   ]
+  },
+  {
+   "a": "KC4",
+   "a_title": "Hess's Law",
+   "a_domain": "chemistry",
+   "b": "TD6",
+   "b_title": "Onsager Reciprocal Relations",
+   "b_domain": "physics",
+   "form_sim": 1.0,
+   "diffusion_dist": 36.485,
+   "hops": null,
+   "embed_sim": null,
+   "shared_features": [
+    "sum"
+   ]
+  },
+  {
+   "a": "MATH4",
+   "a_title": "Gödel's Incompleteness Theorems",
+   "a_domain": "mathematics",
+   "b": "OP3",
+   "b_title": "Snell's Law of Refraction",
+   "b_domain": "physics",
+   "form_sim": 1.0,
+   "diffusion_dist": 9.426,
+   "hops": 9,
+   "embed_sim": null,
+   "shared_features": [
+    "oscillation_wave"
+   ]
+  },
+  {
+   "a": "MS1",
+   "a_title": "Young's Modulus",
+   "a_domain": "physics",
+   "b": "TD11",
+   "b_title": "Kopp's Law",
+   "b_domain": "chemistry",
+   "form_sim": 1.0,
+   "diffusion_dist": 16.23,
+   "hops": 9,
+   "embed_sim": null,
+   "shared_features": [
+    "sum"
+   ]
+  },
+  {
+   "a": "RD2",
+   "a_title": "Stefan–Boltzmann Law",
+   "a_domain": "physics",
+   "b": "TD11",
+   "b_title": "Kopp's Law",
+   "b_domain": "chemistry",
+   "form_sim": 1.0,
+   "diffusion_dist": 13.35,
+   "hops": 4,
+   "embed_sim": null,
+   "shared_features": [
+    "sum"
+   ]
+  },
+  {
+   "a": "TD11",
+   "a_title": "Kopp's Law",
+   "a_domain": "chemistry",
+   "b": "TD2",
+   "b_title": "First Law of Thermodynamics",
+   "b_domain": "physics",
+   "form_sim": 1.0,
+   "diffusion_dist": 13.337,
+   "hops": 4,
+   "embed_sim": null,
+   "shared_features": [
+    "sum"
+   ]
+  },
+  {
+   "a": "TD11",
+   "a_title": "Kopp's Law",
+   "a_domain": "chemistry",
+   "b": "TD5",
+   "b_title": "Fundamental Thermodynamic Relation",
+   "b_domain": "physics",
+   "form_sim": 1.0,
+   "diffusion_dist": 13.328,
+   "hops": 4,
+   "embed_sim": null,
+   "shared_features": [
+    "sum"
+   ]
+  },
+  {
+   "a": "TD11",
+   "a_title": "Kopp's Law",
+   "a_domain": "chemistry",
+   "b": "TD6",
+   "b_title": "Onsager Reciprocal Relations",
+   "b_domain": "physics",
+   "form_sim": 1.0,
+   "diffusion_dist": 36.485,
+   "hops": null,
+   "embed_sim": null,
+   "shared_features": [
+    "sum"
+   ]
+  }
+ ]
+}
