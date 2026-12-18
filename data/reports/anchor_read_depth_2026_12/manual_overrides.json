@@ -1,0 +1,482 @@
+{
+ "793": {
+  "read_depth": "metadata",
+  "reader": "unknown",
+  "why": "record or citation checked; content not read"
+ },
+ "852": {
+  "read_depth": "abstract",
+  "reader": "session",
+  "why": "'read by this session (abstract)' phrasing"
+ },
+ "902": {
+  "read_depth": "full_text",
+  "reader": "session",
+  "why": "full text read by this session"
+ },
+ "912": {
+  "read_depth": "not_read",
+  "reader": "unknown",
+  "why": "record says the text was not read (secondary sources, search or press summary)"
+ },
+ "923": {
+  "read_depth": "partial_text",
+  "reader": "subagent",
+  "why": "abstract, introduction and Theorem 3.5 by a research agent"
+ },
+ "925": {
+  "read_depth": "full_text",
+  "reader": "subagent",
+  "why": "page images checked by a research agent; reader set to sub-agent (conservative)"
+ },
+ "927": {
+  "read_depth": "abstract",
+  "reader": "subagent",
+  "why": "abstract read by a sub-agent"
+ },
+ "929": {
+  "read_depth": "full_text",
+  "reader": "session",
+  "why": "full text read by this session"
+ },
+ "935": {
+  "read_depth": "full_text",
+  "reader": "session",
+  "why": "full text of a 2012 manuscript, not the version of record"
+ },
+ "938": {
+  "read_depth": "full_text",
+  "reader": "session",
+  "why": "read in full from the authors' draft; version of record not accessible"
+ },
+ "939": {
+  "read_depth": "full_text",
+  "reader": "session",
+  "why": "read from the authors' preprint"
+ },
+ "941": {
+  "read_depth": "full_text",
+  "reader": "session",
+  "why": "'body definitions included' is not a restriction"
+ },
+ "943": {
+  "read_depth": "full_text",
+  "reader": "session",
+  "why": "read in full from the authors' draft; version of record not accessible"
+ },
+ "944": {
+  "read_depth": "partial_text",
+  "reader": "session",
+  "why": "abstract plus named parts (methods, set-up, synthesis box, model list)"
+ },
+ "945": {
+  "read_depth": "partial_text",
+  "reader": "session",
+  "why": "abstract plus named parts (methods, set-up, synthesis box, model list)"
+ },
+ "947": {
+  "read_depth": "partial_text",
+  "reader": "session",
+  "why": "abstract plus named parts (methods, set-up, synthesis box, model list)"
+ },
+ "955": {
+  "read_depth": "abstract",
+  "reader": "session",
+  "why": "paper not read; abstract read via a reference index"
+ },
+ "956": {
+  "read_depth": "not_read",
+  "reader": "unknown",
+  "why": "record says the text was not read (secondary sources, search or press summary)"
+ },
+ "958": {
+  "read_depth": "partial_text",
+  "reader": "session",
+  "why": "named parts read (equations, pages, sections, passages, introduction)"
+ },
+ "978": {
+  "read_depth": "partial_text",
+  "reader": "session",
+  "why": "main session read named equations; sub-agent named sections"
+ },
+ "982": {
+  "read_depth": "partial_text",
+  "reader": "session",
+  "why": "named parts read (equations, pages, sections, passages, introduction)"
+ },
+ "983": {
+  "read_depth": "not_read",
+  "reader": "unknown",
+  "why": "record says the text was not read (secondary sources, search or press summary)"
+ },
+ "989": {
+  "read_depth": "partial_text",
+  "reader": "session",
+  "why": "named parts read (equations, pages, sections, passages, introduction)"
+ },
+ "995": {
+  "read_depth": "full_text",
+  "reader": "session",
+  "why": "percentages in the note are results, not a fraction read"
+ },
+ "1003": {
+  "read_depth": "partial_text",
+  "reader": "session",
+  "why": "named parts read (equations, pages, sections, passages, introduction)"
+ },
+ "1006": {
+  "read_depth": "full_text",
+  "reader": "subagent",
+  "why": "'~80% at 2 pN' is a result, not a fraction read"
+ },
+ "1010": {
+  "read_depth": "metadata",
+  "reader": "unknown",
+  "why": "record or citation checked; content not read"
+ },
+ "1011": {
+  "read_depth": "partial_text",
+  "reader": "session",
+  "why": "named parts read (equations, pages, sections, passages, introduction)"
+ },
+ "1012": {
+  "read_depth": "partial_text",
+  "reader": "session",
+  "why": "named parts read (equations, pages, sections, passages, introduction)"
+ },
+ "1013": {
+  "read_depth": "abstract",
+  "reader": "session",
+  "why": "'read by this session (abstract)' phrasing"
+ },
+ "1014": {
+  "read_depth": "abstract",
+  "reader": "subagent",
+  "why": "abstract read by a sub-agent"
+ },
+ "1015": {
+  "read_depth": "abstract",
+  "reader": "session",
+  "why": "'read by this session (abstract)' phrasing"
+ },
+ "1016": {
+  "read_depth": "abstract",
+  "reader": "session",
+  "why": "'read by this session (abstract)' phrasing"
+ },
+ "1017": {
+  "read_depth": "abstract",
+  "reader": "session",
+  "why": "'read by this session (abstract)' phrasing"
+ },
+ "1018": {
+  "read_depth": "abstract",
+  "reader": "session",
+  "why": "'read by this session (abstract)' phrasing"
+ },
+ "1019": {
+  "read_depth": "abstract",
+  "reader": "session",
+  "why": "'read by this session (abstract)' phrasing"
+ },
+ "1020": {
+  "read_depth": "abstract",
+  "reader": "session",
+  "why": "'read by this session (abstract)' phrasing"
+ },
+ "1021": {
+  "read_depth": "abstract",
+  "reader": "session",
+  "why": "'read by this session (abstract)' phrasing"
+ },
+ "1022": {
+  "read_depth": "abstract",
+  "reader": "session",
+  "why": "'read by this session (abstract)' phrasing"
+ },
+ "1023": {
+  "read_depth": "abstract",
+  "reader": "session",
+  "why": "'read by this session (abstract)' phrasing"
+ },
+ "1024": {
+  "read_depth": "partial_text",
+  "reader": "session",
+  "why": "named parts read (equations, pages, sections, passages, introduction)"
+ },
+ "1025": {
+  "read_depth": "abstract",
+  "reader": "session",
+  "why": "'read by this session (abstract)' phrasing"
+ },
+ "1026": {
+  "read_depth": "abstract",
+  "reader": "session",
+  "why": "'read by this session (abstract)' phrasing"
+ },
+ "1027": {
+  "read_depth": "full_text",
+  "reader": "session",
+  "why": "full text read by this session"
+ },
+ "1028": {
+  "read_depth": "full_text",
+  "reader": "session",
+  "why": "full text read by this session"
+ },
+ "1029": {
+  "read_depth": "abstract",
+  "reader": "session",
+  "why": "'read by this session (abstract)' phrasing"
+ },
+ "1030": {
+  "read_depth": "abstract",
+  "reader": "session",
+  "why": "'read by this session (abstract)' phrasing"
+ },
+ "1031": {
+  "read_depth": "not_read",
+  "reader": "unknown",
+  "why": "record says the text was not read (secondary sources, search or press summary)"
+ },
+ "1032": {
+  "read_depth": "not_read",
+  "reader": "unknown",
+  "why": "record says the text was not read (secondary sources, search or press summary)"
+ },
+ "1034": {
+  "read_depth": "full_text",
+  "reader": "session",
+  "why": "full text read by this session"
+ },
+ "1035": {
+  "read_depth": "partial_text",
+  "reader": "session",
+  "why": "named parts read (equations, pages, sections, passages, introduction)"
+ },
+ "1036": {
+  "read_depth": "abstract",
+  "reader": "session",
+  "why": "'read by this session (abstract)' phrasing"
+ },
+ "1037": {
+  "read_depth": "partial_text",
+  "reader": "session",
+  "why": "named parts read (equations, pages, sections, passages, introduction)"
+ },
+ "1038": {
+  "read_depth": "not_read",
+  "reader": "unknown",
+  "why": "record says the text was not read (secondary sources, search or press summary)"
+ },
+ "1039": {
+  "read_depth": "abstract",
+  "reader": "session",
+  "why": "'read by this session (abstract)' phrasing"
+ },
+ "1040": {
+  "read_depth": "abstract",
+  "reader": "session",
+  "why": "'read by this session (abstract)' phrasing"
+ },
+ "1041": {
+  "read_depth": "partial_text",
+  "reader": "session",
+  "why": "named parts read (equations, pages, sections, passages, introduction)"
+ },
+ "1042": {
+  "read_depth": "abstract",
+  "reader": "session",
+  "why": "'read by this session (abstract)' phrasing"
+ },
+ "1043": {
+  "read_depth": "partial_text",
+  "reader": "session",
+  "why": "named parts read (equations, pages, sections, passages, introduction)"
+ },
+ "1044": {
+  "read_depth": "partial_text",
+  "reader": "session",
+  "why": "named parts read (equations, pages, sections, passages, introduction)"
+ },
+ "1048": {
+  "read_depth": "abstract",
+  "reader": "subagent",
+  "why": "abstract read by a sub-agent"
+ },
+ "1049": {
+  "read_depth": "full_text",
+  "reader": "subagent",
+  "why": "'whole letter' read by a sub-agent"
+ },
+ "1050": {
+  "read_depth": "partial_text",
+  "reader": "subagent",
+  "why": "named parts read by a sub-agent"
+ },
+ "1051": {
+  "read_depth": "abstract",
+  "reader": "session",
+  "why": "'read by this session (abstract)' phrasing"
+ },
+ "1052": {
+  "read_depth": "abstract",
+  "reader": "session",
+  "why": "'read by this session (abstract)' phrasing"
+ },
+ "1053": {
+  "read_depth": "partial_text",
+  "reader": "subagent",
+  "why": "named parts read by a sub-agent"
+ },
+ "1056": {
+  "read_depth": "abstract",
+  "reader": "session",
+  "why": "'read by this session (abstract)' phrasing"
+ },
+ "1057": {
+  "read_depth": "metadata",
+  "reader": "unknown",
+  "why": "record or citation checked; content not read"
+ },
+ "1058": {
+  "read_depth": "partial_text",
+  "reader": "session",
+  "why": "named parts read (equations, pages, sections, passages, introduction)"
+ },
+ "1059": {
+  "read_depth": "partial_text",
+  "reader": "subagent",
+  "why": "named parts read by a sub-agent"
+ },
+ "1060": {
+  "read_depth": "partial_text",
+  "reader": "subagent",
+  "why": "named parts read by a sub-agent"
+ },
+ "1061": {
+  "read_depth": "abstract",
+  "reader": "session",
+  "why": "'read by this session (abstract)' phrasing"
+ },
+ "1062": {
+  "read_depth": "abstract",
+  "reader": "session",
+  "why": "'read by this session (abstract)' phrasing"
+ },
+ "1063": {
+  "read_depth": "abstract",
+  "reader": "session",
+  "why": "'read by this session (abstract)' phrasing"
+ },
+ "1064": {
+  "read_depth": "abstract",
+  "reader": "session",
+  "why": "'read by this session (abstract)' phrasing"
+ },
+ "1065": {
+  "read_depth": "abstract",
+  "reader": "session",
+  "why": "'read by this session (abstract)' phrasing"
+ },
+ "1067": {
+  "read_depth": "abstract",
+  "reader": "session",
+  "why": "'read by this session (abstract)' phrasing"
+ },
+ "1068": {
+  "read_depth": "abstract",
+  "reader": "session",
+  "why": "'read by this session (abstract)' phrasing"
+ },
+ "1069": {
+  "read_depth": "abstract",
+  "reader": "session",
+  "why": "'read by this session (abstract)' phrasing"
+ },
+ "1070": {
+  "read_depth": "abstract",
+  "reader": "session",
+  "why": "'read by this session (abstract)' phrasing"
+ },
+ "1072": {
+  "read_depth": "abstract",
+  "reader": "session",
+  "why": "'read by this session (abstract)' phrasing"
+ },
+ "1073": {
+  "read_depth": "abstract",
+  "reader": "session",
+  "why": "'read by this session (abstract)' phrasing"
+ },
+ "1074": {
+  "read_depth": "metadata",
+  "reader": "unknown",
+  "why": "record or citation checked; content not read"
+ },
+ "1084": {
+  "read_depth": "abstract",
+  "reader": "unknown",
+  "why": "abstract read; reader (G3 or scan) not recorded"
+ },
+ "1086": {
+  "read_depth": "abstract",
+  "reader": "unknown",
+  "why": "abstract read; reader (G3 or scan) not recorded"
+ },
+ "1091": {
+  "read_depth": "full_text",
+  "reader": "session",
+  "why": "Wikipedia article text read"
+ },
+ "1098": {
+  "read_depth": "not_read",
+  "reader": "unknown",
+  "why": "record says the text was not read (secondary sources, search or press summary)"
+ },
+ "1101": {
+  "read_depth": "abstract",
+  "reader": "unknown",
+  "why": "abstract read; reader (G3 or scan) not recorded"
+ },
+ "1102": {
+  "read_depth": "abstract",
+  "reader": "unknown",
+  "why": "abstract read; reader (G3 or scan) not recorded"
+ },
+ "1103": {
+  "read_depth": "abstract",
+  "reader": "unknown",
+  "why": "abstract read; reader (G3 or scan) not recorded"
+ },
+ "1105": {
+  "read_depth": "partial_text",
+  "reader": "subagent",
+  "why": "seen only through a web-fetch summary by a helper agent"
+ },
+ "1107": {
+  "read_depth": "partial_text",
+  "reader": "subagent",
+  "why": "seen only through a web-fetch summary by a helper agent"
+ },
+ "1117": {
+  "read_depth": "full_text",
+  "reader": "unknown",
+  "why": "full text read for the owner's scoping report; reader not recorded"
+ },
+ "1120": {
+  "read_depth": "full_text",
+  "reader": "session",
+  "why": "percentages in the note are results, not a fraction read"
+ },
+ "1121": {
+  "read_depth": "full_text",
+  "reader": "session",
+  "why": "percentages in the note are results, not a fraction read"
+ },
+ "1122": {
+  "read_depth": "full_text",
+  "reader": "session",
+  "why": "percentages in the note are results, not a fraction read"
+ }
+}

@@ -37,6 +37,7 @@ There are 77 positive pairs: unique `analogous to` pairs with both ends in the p
      - Young's modulus ~ Fick (linear response);
      - Raoult ~ Henry;
      - marginal value theorem ~ BIO26 (gain meets cost).
+   > **Note 2026-12-18 (after the blind audit).** Three of these ten were read too generously here. The two blind raters agreed on all three: Young's modulus ~ Fick is MET (elastic stress–strain vs dissipative flux–gradient; only linearity is shared), Kolmogorov ~ Shannon is REL (a related result, not the same form), and marginal value theorem ~ BIO26 is MET. The audit codes in `docs/audits/ANALOGY_LINK_AUDIT_2026_12_18.md` take precedence over this informal read. Flagged by the side-chat knowledge-base review.
    - **About 14 are loose metaphors or plain relatedness**, not shared mathematics: reductio ad absurdum ~ natural selection; Byzantine fault tolerance ~ homeostasis; Amdahl ~ Carnot ("both are ceilings"); time hierarchy ~ second law; Ashby ~ Liebig; Liebig ~ fundamental thermodynamic relation; Lotka–Volterra ~ Feigenbaum; and others.
 
    The link type is defined as "same mathematical structure, different domain". Many links don't meet that definition: they are the `vocabulary-stacking-analogy` pattern at link level. No rule-based map of equations can recover a metaphor, so a mixed answer key caps every map's score.
