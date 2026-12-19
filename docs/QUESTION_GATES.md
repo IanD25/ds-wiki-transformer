@@ -7,6 +7,10 @@
 >
 > Order: Gate 1, then Gate 2. Gate 2 runs whenever Gate 1 does not return a clean RESTATEMENT — that is, after a verdict of NO PRIOR ART FOUND, ADJACENT / narrow-novel, or "open in the literature, but we see a new angle". A question reaches **PROCEED** only if it survives both.
 
+> **When the gates run (clarified 2026-12-18, owner-approved).** The gates run when an idea is about to be **promoted**: into the wiki, the Questions Raised Log, a conjecture, or a Mode B test. They do **not** run on brainstorming or Mode C sketches (charter § Working Modes). Generate widely first, pick two or three ideas to develop, and gate only those.
+>
+> **FOLD is a launch pad.** Every FOLD verdict must also offer at least one next step: the most interesting open edge of the answer, a combination with something else in the wiki, or an unusual application or toy version to build. That next step becomes a Mode C sketch or a proposal to the owner.
+
 ---
 
 ## Gate 2 — the worth-asking gate

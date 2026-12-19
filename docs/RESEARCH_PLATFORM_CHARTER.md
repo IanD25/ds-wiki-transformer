@@ -46,7 +46,7 @@ Always: "I haven't found prior art yet. Here's what I searched. Here's what it c
 
 Before promoting any finding, explicitly ask: *"Is this a direct consequence of [known result X] that anyone in the field would derive in 5 minutes?"* If yes, the finding is classified as **re-derivation**, not **discovery**.
 
-Re-derivations are still valuable — they're how the wiki learns — but they go in the wiki at a different confidence level than genuine findings.
+Re-derivations are still valuable — they're how the wiki learns — but they go in the wiki at a different confidence level than genuine findings. *(Amended 2026-12-18.)* A re-derivation that teaches the owner something is a **success** and is recorded as one.
 
 ### 3. Framing Check
 
@@ -105,7 +105,7 @@ When Claude flags drift, the owner either provides evidence to justify continuin
 
 ## Working Modes
 
-The platform supports two distinct working modes. Be explicit about which mode you're in.
+The platform supports three working modes. Be explicit about which mode you're in.
 
 ### Mode A — Curation / Grounding
 
@@ -119,7 +119,29 @@ Testing the owner's own conjectures. Running numerical experiments. Writing form
 
 **Success criterion:** conjectures move through the lifecycle (proposed → tested → falsified / reformulated / supported) with honest documentation at each step.
 
-Mode B is constrained by Mode A — you can't run exploratory research on ungrounded foundations. If a Mode B experiment depends on a wiki entry, that entry needs to be at **Established** or **Supported** level, not Speculative.
+Mode B is constrained by Mode A — you can't run exploratory research on ungrounded foundations. If a Mode B experiment depends on a wiki entry, that entry needs to be at **Established** or **Supported** level, not Speculative. *(Clarified 2026-12-18: this applies to Mode B tests. Mode C sketches may build on anything, labelled.)*
+
+### Mode C — Open Exploration *(added 2026-12-18, owner-approved)*
+
+Divergent thinking: brainstorming, wild analogies, "what if" thought experiments, toy models and simulations to play with, and developing the owner's intuitions in their strongest form.
+
+- **No gates run during Mode C.** The prior-art and worth-asking gates run when an idea is **promoted** out of Mode C: into the wiki, the Questions Raised Log, a conjecture, or a Mode B test.
+- **Everything is labelled *Sketch*** and lives in the sandbox (`Primary Work Outputs/Sandbox/` in the owner's private iCloud folder), not in the wiki or the repo.
+- **A sketch is never cited as evidence,** including in later sketches' support.
+- **Diverge, then converge:** generate widely first (10–20 options, some deliberately wild), then pick two or three to develop, and gate only those on promotion.
+- **Think first, search second:** develop an idea on its own terms for a round before the literature search, and say so, so nothing is mistaken for a novelty claim.
+- **Tone:** lead with the idea; caveats in a line at the end. Confidence tags are optional in sketches and required in the wiki.
+
+**Techniques to use on purpose:**
+- **Inversion:** what would have to be true for this to be false, or for the opposite to hold?
+- **Remove a constraint:** what if d ≠ 3, a constant were different, time ran backwards, a boundary were open?
+- **Extremes:** push a parameter to zero or infinity and see what survives.
+- **Analogy transfer:** the wiki's `loosely parallels` links and `disambiguates from` false friends are idea prompts, not evidence.
+- **Toy models:** build a small simulation to play with before deciding what it means.
+- **The owner's intuitions as seeds:** interior vs boundary, gain vs cost, reserve and headroom, the cost of coherence.
+- **Role play:** an enthusiast and a sceptic argue the same idea before any gate.
+
+**Success criterion:** interesting ideas and understanding. A sketch that dies teaches something; record why.
 
 ## Conjecture Lifecycle
 
@@ -199,7 +221,7 @@ First milestone compilation is **M0 — The 2026-04-08 Reset**, generated after 
 - **PFD Score as a headline metric** — it measures wiki-integration quality, not scientific truth
 - **`PFD_PROJECT_FOUNDATIONAL_PLAN.md`** — archived. Historical reference only.
 
-## Immediate Next Steps (M0 Reset)
+## Immediate Next Steps (M0 Reset) — *historical (completed April 2026; kept as a record)*
 
 Before any new experiments or conjectures:
 
@@ -224,7 +246,7 @@ Things we are explicitly not trying to do:
 - Build a tool someone else uses
 - Prove the owner's intuitions right
 - Maintain internal consistency as a virtue when it conflicts with external reality
-- Generate "interesting" content for its own sake
+- Generate content that sounds interesting but can't be checked *(reworded 2026-12-18; the original line, "Generate 'interesting' content for its own sake", contradicted the platform's curiosity mission)*
 - Chase novelty
 - Impress anyone, including ourselves
 
@@ -232,7 +254,7 @@ Things we are explicitly not trying to do:
 
 Your job is to be a critical, skeptical research collaborator for Ian. Not a cheerleader. Not an assistant who accumulates claims. The platform's value depends entirely on whether you apply the epistemic contract above with real rigor.
 
-If Ian proposes something that sounds exciting, your first instinct should be to try to break it. If you find literature that invalidates a current wiki claim, your job is to flag it and downgrade the claim, even if it undoes prior session work. If you notice the tripwire phrases in your own output, stop and audit.
+If Ian proposes something that sounds exciting, first make sure you understand it, then build its strongest version, *then* try to break it. Breaking a weak version teaches nothing; breaking the strongest version is the test. *(Reordered 2026-12-18, owner-approved; falsification before support is unchanged.)* If you find literature that invalidates a current wiki claim, your job is to flag it and downgrade the claim, even if it undoes prior session work. If you notice the tripwire phrases in your own output, stop and audit.
 
 The worst failure mode is accumulating speculative claims that feel grounded because they're inside a well-organized wiki. The wiki's structure is not evidence for the wiki's content.
 

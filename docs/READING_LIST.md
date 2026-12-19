@@ -62,3 +62,11 @@ Added after the 2026-12-15 frontier scan (`docs/prior_art_reviews/GRAVITY_FRONTI
 - Section A was checked at the abstract level on 2026-12-15. Items A3 and A4 were seen only as titles and metadata.
 - No reply by Aziz & Howl to A3–A5 was found in print as of 2026-12-15. If one appears, add it here.
 - When an item is read, record it in the anchor's `notes` and raise its confidence with a migration; don't edit this file's history away. Mark it read here with the date.
+
+## M0 prior-art reading (April 2026; moved here from CLAUDE.md on 2026-12-18)
+
+Suggested in the M0 audit before new experimental or conjecture work on the Fisher / sloppy-model and CCA threads. Kept as a reading suggestion, no longer a gate on all new work (rules review, 2026-12-18). Only the Transtrum DOI is checked (anchor fix 2026-10-19); the other three are as named in M0, not re-checked.
+- Transtrum, Machta, Brown, Daniels, Myers & Sethna 2015, "Perspective: Sloppiness and emergent theories in physics, biology, and beyond" (J. Chem. Phys. 143:010901; doi:10.1063/1.4923066).
+- Quinn et al. 2022–23 review of information geometry for multiparameter models (Rep. Prog. Phys.).
+- Janke, Johnston & Kenna 2004 (the information-geometry / phase-transition paper cited in M0).
+- Prokopenko & Lizier 2011 (Fisher information and phase transitions).
