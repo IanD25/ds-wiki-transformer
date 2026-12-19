@@ -293,7 +293,10 @@ class ResultValidator:
         if self._chroma_col is None:
             import chromadb
             client = chromadb.PersistentClient(path=str(self._chroma_dir))
-            self._chroma_col = client.get_collection(self._collection)
+            from index_guard import check_index
+            col = client.get_collection(self._collection)
+            check_index(col, self._model_name)   # refuse a model/index mismatch (2026-12-19)
+            self._chroma_col = col
         return self._chroma_col
 
     def _embed(self, text: str) -> np.ndarray:

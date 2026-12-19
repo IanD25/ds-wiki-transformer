@@ -80,14 +80,22 @@ TOP_K_NEIGHBORS  = 5    # stored in history per chunk
 DEFAULT_SEARCH_K = 5    # default n_results for search queries
 DRIFT_THRESHOLD  = 0.05 # cosine distance — flag as "changed" if above this
 
-# ── Link confidence tiers (derived from cosine similarity, not subjective) ────
-# "1"   ≥ 0.90  — definitionally certain (structural, high-signal)
-# "1.5" 0.85–0.89 — strong semantic bond, not definitional (half-tier)
-# "2"   0.82–0.84 — plausible transitional connection, needs review
+# ── Link similarity tiers (stored in links.confidence_tier) ───────────────────
+# These bands record how close two entries' TEXT EMBEDDINGS are. They are a
+# retrieval / candidate-ranking signal, NOT scientific confidence: the 2026-12-18
+# analogy benchmark showed embedding similarity cannot reliably tell shared
+# mathematics from shared names (false friends). A link's scientific standing
+# rests on its stated basis and its anchors, reviewed by the owner.
+# (Reworded 2026-12-19; earlier text described tier 1 as definitional certainty.)
+# "1"   ≥ 0.90      — very close in embedding space
+# "1.5" 0.85–0.89   — close in embedding space
+# "2"   0.82–0.84   — moderately close; below 0.82 also maps to "2"
+# The column keeps its historical name; the thresholds are unchanged.
 TIER_THRESHOLDS = [(0.90, "1"), (0.85, "1.5"), (0.82, "2")]
+TIER_MEANING = "embedding-similarity band (retrieval proximity), not scientific confidence"
 
 def score_to_tier(score: float) -> str:
-    """Map a cosine similarity score to an objective confidence tier."""
+    """Map a cosine similarity score to a similarity band. Not a confidence judgement."""
     for threshold, tier in TIER_THRESHOLDS:
         if score >= threshold:
             return tier

@@ -19,6 +19,7 @@ from config import (
     HISTORY_DB, TOP_K_NEIGHBORS, DRIFT_THRESHOLD,
 )
 from extractor import Chunk
+from index_guard import build_index_metadata
 from snapshot_retention import prune_snapshots
 
 
@@ -194,6 +195,101 @@ def _find_isolated(chunk_ids: list[str], distances: list[float]) -> list[str]:
     return [cid for cid, d in zip(chunk_ids, distances) if d > threshold]
 
 
+# ── Staged index replacement (2026-12-19) ─────────────────────────────────────
+
+def _drop_collection(client, name: str) -> None:
+    try:
+        client.delete_collection(name)
+    except Exception:
+        pass
+
+
+def _collection_exists(client, name: str) -> bool:
+    try:
+        client.get_collection(name)
+        return True
+    except Exception:
+        return False
+
+
+def replace_collection(
+    client,
+    name: str,
+    ids: list[str],
+    embeddings,
+    documents: list[str],
+    metadatas: list[dict],
+    collection_metadata: dict,
+    batch_size: int = 1000,
+):
+    """
+    Build the new index beside the old one and swap only after it checks out.
+
+    1. refuse empty, ragged, non-finite or wrong-dimension input (old index untouched)
+    2. build `<name>__staging` and verify its count and a self-query
+    3. rename old → `<name>__previous`, staging → `<name>`, then drop previous
+       (if the second rename fails, the old index is renamed back)
+
+    A failure at any step before the swap leaves the last good index in place.
+    Returns the new collection.
+    """
+    n = len(ids)
+    if n == 0:
+        raise ValueError("Refusing to build an empty index; the existing index was left in place.")
+    emb = np.asarray(embeddings, dtype=np.float32)
+    if emb.ndim != 2 or emb.shape[0] != n or len(documents) != n or len(metadatas) != n:
+        raise ValueError(
+            f"Index inputs disagree in length (ids {n}, embeddings {emb.shape}, "
+            f"documents {len(documents)}, metadatas {len(metadatas)}); existing index left in place."
+        )
+    if len(set(ids)) != n:
+        raise ValueError("Duplicate chunk ids; existing index left in place.")
+    if not np.isfinite(emb).all():
+        raise ValueError("Embeddings contain NaN or inf; existing index left in place.")
+    want_dim = collection_metadata.get("embed_dim")
+    if want_dim and emb.shape[1] != int(want_dim):
+        raise ValueError(
+            f"Embeddings are {emb.shape[1]}-dimensional but the index metadata says {want_dim}; "
+            "existing index left in place."
+        )
+
+    staging, previous = f"{name}__staging", f"{name}__previous"
+    _drop_collection(client, staging)
+    col = client.create_collection(
+        name=staging, metadata={"hnsw:space": "cosine", **collection_metadata},
+    )
+    try:
+        for i in range(0, n, batch_size):
+            col.add(
+                ids=ids[i:i + batch_size],
+                embeddings=emb[i:i + batch_size].tolist(),
+                documents=documents[i:i + batch_size],
+                metadatas=metadatas[i:i + batch_size],
+            )
+        if col.count() != n:
+            raise RuntimeError(f"Staging index holds {col.count()} vectors, expected {n}.")
+        probe = col.query(query_embeddings=[emb[0].tolist()], n_results=1, include=["distances"])
+        if not probe["distances"][0] or probe["distances"][0][0] > 1e-3:
+            raise RuntimeError("Staging index failed its self-query check.")
+    except Exception:
+        _drop_collection(client, staging)
+        raise
+
+    _drop_collection(client, previous)
+    had_old = _collection_exists(client, name)
+    if had_old:
+        client.get_collection(name).modify(name=previous)
+    try:
+        col.modify(name=name)
+    except Exception:
+        if had_old:
+            client.get_collection(previous).modify(name=name)
+        raise
+    if had_old:
+        _drop_collection(client, previous)
+    return client.get_collection(name)
+
+
 # ── Main entry point ──────────────────────────────────────────────────────────
 
 def embed_and_store(
@@ -203,6 +299,9 @@ def embed_and_store(
 ) -> str:
     """Embed all chunks, update ChromaDB, write snapshot to wiki_history.db.
     Returns snapshot_id."""
+
+    if not chunks:
+        raise ValueError("No chunks extracted; refusing to rebuild (existing index left in place).")
 
     print(f"Loading embedding model: {EMBED_MODEL}")
     model = SentenceTransformer(EMBED_MODEL)
@@ -220,26 +319,21 @@ def embed_and_store(
     )
     embeddings = np.array(embeddings_raw, dtype=np.float32)  # (N, EMBED_DIM)
 
-    # ── ChromaDB (full rebuild) ───────────────────────────────────────────────
+    # ── ChromaDB (staged rebuild: the old index survives any failure) ────────
+    snapshot_id = f"snap_{datetime.now(timezone.utc).strftime('%Y%m%d_%H%M%S')}"
+    created_at  = datetime.now(timezone.utc).isoformat()
+
     CHROMA_DIR.mkdir(parents=True, exist_ok=True)
     client = chromadb.PersistentClient(path=str(CHROMA_DIR))
-
-    try:
-        client.delete_collection(CHROMA_COLLECTION)
-    except Exception:
-        pass
-
-    collection = client.create_collection(
-        name=CHROMA_COLLECTION,
-        metadata={"hnsw:space": "cosine"},
+    replace_collection(
+        client, CHROMA_COLLECTION, ids, embeddings, texts, [c.metadata for c in chunks],
+        collection_metadata=build_index_metadata(
+            chunk_count=len(chunks), built_at=created_at, snapshot_id=snapshot_id,
+            model_name=EMBED_MODEL, dim=embeddings.shape[1] if embeddings.ndim == 2 else EMBED_DIM,
+        ),
     )
-    collection.add(
-        ids=ids,
-        embeddings=embeddings.tolist(),
-        documents=texts,
-        metadatas=[c.metadata for c in chunks],
-    )
-    print(f"ChromaDB updated: {len(chunks)} vectors in collection '{CHROMA_COLLECTION}'")
+    print(f"ChromaDB updated: {len(chunks)} vectors in collection '{CHROMA_COLLECTION}' "
+          f"(model {EMBED_MODEL}, staged swap)")
 
     # ── History DB ────────────────────────────────────────────────────────────
     HISTORY_DB.parent.mkdir(parents=True, exist_ok=True)
@@ -251,9 +345,6 @@ def embed_and_store(
 
     per_chunk, metrics = _compute_topology(ids, embeddings, previous)
 
-    snapshot_id = f"snap_{datetime.now(timezone.utc).strftime('%Y%m%d_%H%M%S')}"
-    created_at  = datetime.now(timezone.utc).isoformat()
-
     hconn.execute(
         "INSERT INTO wiki_snapshots VALUES (?,?,?,?,?,?)",
         (snapshot_id, created_at, trigger, len(chunks), notes or None, EMBED_MODEL),
@@ -262,13 +353,15 @@ def embed_and_store(
     # Build content_hash for each chunk
     hash_map = {c.chunk_id: sha256(c.embed_text.encode()).hexdigest() for c in chunks}
 
+    entry_of = {c.chunk_id: c.entry_id for c in chunks}
+    row_of   = {cid: i for i, cid in enumerate(ids)}
     rows = [
         (
             snapshot_id,
             p["chunk_id"],
-            next(c.entry_id for c in chunks if c.chunk_id == p["chunk_id"]),
+            entry_of[p["chunk_id"]],
             hash_map[p["chunk_id"]],
-            embeddings[ids.index(p["chunk_id"])].tobytes(),
+            embeddings[row_of[p["chunk_id"]]].tobytes(),
             json.dumps(p["top5_neighbors"]),
             p["centroid_distance"],
         )

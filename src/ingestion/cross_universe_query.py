@@ -158,7 +158,10 @@ class CrossUniverseQuery:
         if self._coll is None:
             import chromadb
             client = chromadb.PersistentClient(path=str(self.chroma_dir))
-            self._coll = client.get_collection(self.collection)
+            from index_guard import check_index
+            coll = client.get_collection(self.collection)
+            check_index(coll, self.model_name)   # refuse a model/index mismatch (2026-12-19)
+            self._coll = coll
             print(f"  DS Wiki ChromaDB: {self._coll.count()} chunks in '{self.collection}'")
         return self._coll
 

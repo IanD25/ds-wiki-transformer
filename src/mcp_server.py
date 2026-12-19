@@ -2,8 +2,9 @@
 mcp_server.py — MCP server exposing the DS Wiki knowledge base to Claude (or any
 MCP-capable LLM). Run via: python src/mcp_server.py
 
-All query embeddings use BGE-Small-EN-v1.5 (same model as the stored vectors)
-for consistent semantic similarity scores.
+Queries are embedded with config.EMBED_MODEL. Before any semantic query the
+server checks that this is the model the ChromaDB index was built with
+(index_guard.check_index) and refuses with a rebuild instruction otherwise.
 """
 import json
 import sqlite3
@@ -20,8 +21,9 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 from config import (
     CHROMA_COLLECTION, CHROMA_DIR, DEFAULT_SEARCH_K,
-    EMBED_MODEL, HISTORY_DB, SOURCE_DB, score_to_tier,
+    EMBED_MODEL, HISTORY_DB, SOURCE_DB, TIER_MEANING, score_to_tier,
 )
+from index_guard import check_index, index_status
 import topology as topo
 
 # ── Singletons (lazy-loaded on first tool call) ───────────────────────────────
@@ -39,8 +41,10 @@ def _get_model() -> SentenceTransformer:
 def _get_collection() -> chromadb.Collection:
     global _collection
     if _collection is None:
-        client      = chromadb.PersistentClient(path=str(CHROMA_DIR))
-        _collection = client.get_collection(CHROMA_COLLECTION)
+        client = chromadb.PersistentClient(path=str(CHROMA_DIR))
+        col    = client.get_collection(CHROMA_COLLECTION)
+        check_index(col, EMBED_MODEL)     # raises IndexMismatchError on a model/index mismatch
+        _collection = col
     return _collection
 
 
@@ -51,7 +55,7 @@ def _source_conn() -> sqlite3.Connection:
 
 
 def _embed_query(text: str) -> list[float]:
-    """Embed a query string with BGE-Small (same space as stored vectors)."""
+    """Embed a query string with config.EMBED_MODEL (checked against the index)."""
     vec = _get_model().encode([text], normalize_embeddings=True)[0]
     return vec.tolist()
 
@@ -75,19 +79,37 @@ def _build_where(
 
 # ── MCP Server ────────────────────────────────────────────────────────────────
 
-mcp = FastMCP(
-    "DS Wiki",
-    instructions=(
-        "Semantic knowledge base for the Dimensional Scaling (DS) 2.x Wiki, "
-        "expanded with 43 cross-domain reference_law entries spanning mathematics, "
-        "computer science, biology, chemistry, and information theory. "
-        "199 entries total (139 reference_law + 60 DS-native), 1562 indexed chunks, "
-        "16 conjectures (P1-P16), 10 gates (G1-G10). "
-        "Use search_semantic for concept queries, get_entry for full content, "
-        "get_connections to explore the idea graph, and the trajectory/drift tools "
-        "to understand how the knowledge base has evolved semantically over time."
-    ),
-)
+def _build_instructions(db_path: Path = SOURCE_DB) -> str:
+    """Server instructions with counts read live from ds_wiki.db (no hard-coded totals)."""
+    rules = (
+        "Rules: similarity scores rank candidates; they are not evidence that two entries share "
+        "mathematics. Link tiers are embedding-similarity bands, not scientific confidence. "
+        "Claim labels (Established / Supported / Speculative / Falsified / Retired) come from the "
+        "wiki's calibration records, never from similarity. Write tools change the canonical "
+        "record: use dry_run=True first and write only with the owner's approval. "
+        "Call get_index_status to check the index matches the current database."
+    )
+    try:
+        conn = sqlite3.connect(f"file:{db_path}?mode=ro", uri=True)
+        n_entries = conn.execute("SELECT COUNT(*) FROM entries").fetchone()[0]
+        n_links   = conn.execute("SELECT COUNT(*) FROM links").fetchone()[0]
+        n_conj    = conn.execute("SELECT COUNT(*) FROM conjectures").fetchone()[0]
+        n_gates   = conn.execute("SELECT COUNT(*) FROM gates").fetchone()[0]
+        conn.close()
+        counts = (f"Currently {n_entries} entries, {n_links} links, "
+                  f"{n_conj} conjectures and {n_gates} gates (read from ds_wiki.db at server start). ")
+    except sqlite3.Error:
+        counts = ""
+    return (
+        "DS Wiki research platform: a curated knowledge base of established science across fields, "
+        "plus the owner's own conjectures, each carrying an explicit status label. " + counts +
+        "Use search_semantic for concept queries, get_entry for full content, get_connections to "
+        "explore the link graph, and the trajectory/drift tools for how the embedding space has "
+        "changed over time. " + rules
+    )
+
+
+mcp = FastMCP("DS Wiki", instructions=_build_instructions())
 
 
 # ══════════════════════════════════════════════════════════════════════════════
@@ -104,7 +126,8 @@ def search_semantic(
     type_group:  str | None = None,
 ) -> list[dict]:
     """
-    Semantic search across all wiki chunks using BGE-Small embeddings.
+    Semantic search across all wiki chunks (embedding model checked against the index).
+    Scores are retrieval proximity, not evidence that two ideas share mathematics.
 
     Args:
         query:      Natural language query (e.g. "emergent threshold behavior")
@@ -571,6 +594,120 @@ def trigger_sync(notes: str = "", milestone: bool = False) -> dict:
     }
 
 
+_FALLBACK_LINK_TYPES = {
+    "tests", "implements", "generalizes", "derives from", "analogous to",
+    "loosely parallels", "disambiguates from", "couples to", "constrains",
+    "predicts for", "tensions with",
+}
+MIN_DESCRIPTION_CHARS = 20
+
+
+def _valid_link_types(conn: sqlite3.Connection) -> set[str]:
+    """Link types are governed by the link_type_definitions table (fallback: built-in list)."""
+    try:
+        rows = conn.execute("SELECT link_type FROM link_type_definitions").fetchall()
+        types = {r[0] for r in rows if r[0]}
+        return types or set(_FALLBACK_LINK_TYPES)
+    except sqlite3.Error:
+        return set(_FALLBACK_LINK_TYPES)
+
+
+def _endpoint_exists(conn: sqlite3.Connection, node_id: str, allow_external: bool = False) -> bool:
+    """An endpoint must be an entry, a gate or a conjecture (conj_/gate_ prefixes accepted)."""
+    if not node_id:
+        return False
+    if allow_external and node_id.endswith("(external)"):
+        return True
+    candidates = [node_id]
+    for prefix in ("conj_", "gate_"):
+        if node_id.startswith(prefix):
+            candidates.append(node_id[len(prefix):])
+    for cid in candidates:
+        for table in ("entries", "gates", "conjectures"):
+            if conn.execute(f"SELECT 1 FROM {table} WHERE id = ?", (cid,)).fetchone():
+                return True
+    return False
+
+
+def _validate_link(conn: sqlite3.Connection, lnk: dict, valid_types: set[str],
+                   pending: set | None = None) -> tuple[dict | None, str]:
+    """
+    Check one proposed link. Returns (row, "") if valid, else (None, reason).
+    Nothing is written here.
+    """
+    sid  = (lnk.get("source_id") or "").strip()
+    tid  = (lnk.get("target_id") or "").strip()
+    lt   = (lnk.get("link_type") or "").strip()
+    desc = (lnk.get("description") or "").strip()
+    allow_ext = bool(lnk.get("allow_external", False))
+
+    if lt not in valid_types:
+        return None, f"Invalid link_type '{lt}'. Must be one of: {sorted(valid_types)}"
+    if not sid or not tid:
+        return None, "Missing source_id or target_id."
+    if sid == tid:
+        return None, "Source and target are the same."
+    for role, nid in (("source", sid), ("target", tid)):
+        if not _endpoint_exists(conn, nid, allow_ext):
+            return None, (f"Unknown {role} '{nid}': not an entry, gate or conjecture id. "
+                          "Check the id (or pass allow_external=True for an '(external)' node).")
+    if len(desc) < MIN_DESCRIPTION_CHARS:
+        return None, ("Description must state the mathematical or scientific basis of the link "
+                      f"(at least {MIN_DESCRIPTION_CHARS} characters).")
+    if conn.execute(
+        "SELECT 1 FROM links WHERE source_id = ? AND target_id = ? AND link_type = ?",
+        (sid, tid, lt),
+    ).fetchone() or (pending is not None and (sid, tid, lt) in pending):
+        return None, f"Link {sid} —[{lt}]→ {tid} already exists."
+
+    tier = lnk.get("confidence_tier")
+    if tier not in ("1", "1.5", "2"):
+        score = float(lnk.get("similarity_score") or 0.0)
+        tier  = score_to_tier(score) if score > 0 else None
+
+    row = {
+        "link_type":       lt,
+        "source_id":       sid,
+        "source_label":    (lnk.get("source_label") or sid),
+        "target_id":       tid,
+        "target_label":    (lnk.get("target_label") or tid),
+        "description":     desc,
+        "confidence_tier": tier,
+    }
+    return row, ""
+
+
+def _backup_source_db(tag: str) -> Path:
+    import shutil
+    from datetime import datetime, timezone
+    ts   = datetime.now(timezone.utc).strftime("%Y%m%d_%H%M%S_%f")
+    bdir = Path(__file__).resolve().parent.parent / "backups" / f"backup_{ts}_{tag}"
+    bdir.mkdir(parents=True, exist_ok=True)
+    backup_path = bdir / "ds_wiki.db"
+    shutil.copy2(SOURCE_DB, backup_path)
+    return backup_path
+
+
+def _insert_links(rows: list[dict]) -> list[int]:
+    wconn = sqlite3.connect(SOURCE_DB)
+    try:
+        max_order = wconn.execute("SELECT COALESCE(MAX(link_order), 0) FROM links").fetchone()[0]
+        ids = []
+        for i, r in enumerate(rows):
+            wconn.execute(
+                "INSERT INTO links "
+                "(link_type, source_id, source_label, target_id, target_label, description, "
+                "link_order, confidence_tier) VALUES (?, ?, ?, ?, ?, ?, ?, ?)",
+                (r["link_type"], r["source_id"], r["source_label"], r["target_id"],
+                 r["target_label"], r["description"], max_order + i + 1, r["confidence_tier"]),
+            )
+            ids.append(wconn.execute("SELECT last_insert_rowid()").fetchone()[0])
+        wconn.commit()
+        return ids
+    finally:
+        wconn.close()
+
+
 @mcp.tool()
 def add_link(
     source_id:       str,
@@ -581,175 +718,144 @@ def add_link(
     target_label:    str = "",
     confidence_tier: str = "",
     similarity_score: float = 0.0,
+    dry_run:         bool = True,
+    allow_external:  bool = False,
 ) -> dict:
     """
     Add a new typed link to the wiki link graph (links table in ds_wiki.db).
-    Automatically backs up the DB before writing and triggers a full resync.
 
-    Valid link_types:
-        tests          — source provides evidence for/against target
-        implements     — source is the mathematical method used by target
-        generalizes    — target is a special case of source
-        derives from   — source is logically derived from target
-        analogous to   — same mathematical structure, different domain
-        loosely parallels — shared idea or theme, not shared maths (added 2026-12-18)
-        couples to     — source and target share a state variable
-        constrains     — source sets a boundary condition on target
-        predicts for   — source generates a testable claim about target
-        tensions with  — source and target offer competing explanations
+    DEFAULT IS A DRY RUN: it validates and returns the exact row it would insert,
+    writing nothing. Call again with dry_run=False, after the owner approves, to
+    back up the DB, insert the row and resync the index.
 
-    Confidence tiers (objective — derived from cosine similarity, not subjective):
-        "1"   ≥ 0.90  — definitionally certain (structural, high-signal)
-        "1.5" 0.85–0.89 — strong semantic bond, not definitional (half-tier)
-        "2"   0.82–0.84 — plausible transitional connection
+    Valid link_types: read from the link_type_definitions table (e.g. tests,
+    implements, generalizes, derives from, analogous to = same mathematical
+    structure, loosely parallels = shared idea but not shared maths,
+    disambiguates from, couples to, constrains, predicts for, tensions with).
 
-    Args:
-        source_id:        e.g. "T4", "H1", "Ax2", "conj_P1", "gate_G1"
-        target_id:        e.g. "conj_P1", "X3", "Q1"
-        link_type:        one of the valid types above
-        description:      one sentence explaining the relationship in DS terms
-        source_label:     display label (defaults to source_id if omitted)
-        target_label:     display label (defaults to target_id if omitted)
-        confidence_tier:  "1", "1.5", or "2" — auto-computed from similarity_score if omitted
-        similarity_score: cosine similarity (0–1) — used to auto-compute tier if confidence_tier omitted
+    Checks: both endpoints must be existing entry, gate or conjecture ids;
+    the description must state the mathematical or scientific basis
+    (>= 20 characters); duplicates (same source, target and type) are refused.
 
-    Returns: {success, link_id, confidence_tier, backup_path, snapshot_id, message}
+    confidence_tier (column name kept for history) is an EMBEDDING-SIMILARITY
+    BAND, not scientific confidence: "1" >= 0.90, "1.5" 0.85-0.89, "2" below.
+    It is computed from similarity_score if not given, and left empty if neither is.
+
+    Returns: {success, dry_run, proposed_row | link_id, backup_path, snapshot_id, message}
     """
-    import shutil
-    from datetime import datetime, timezone
-
-    valid_types = {
-        "tests", "implements", "generalizes", "derives from",
-        "analogous to", "loosely parallels", "couples to", "constrains", "predicts for", "tensions with",
-    }
-    if link_type not in valid_types:
+    lnk = dict(source_id=source_id, target_id=target_id, link_type=link_type,
+               description=description, source_label=source_label, target_label=target_label,
+               confidence_tier=confidence_tier, similarity_score=similarity_score,
+               allow_external=allow_external)
+    conn = _source_conn()
+    try:
+        row, reason = _validate_link(conn, lnk, _valid_link_types(conn))
+    finally:
+        conn.close()
+    if row is None:
+        return {"success": False, "dry_run": dry_run, "message": reason}
+    if dry_run:
         return {
-            "success": False,
-            "message": f"Invalid link_type '{link_type}'. Must be one of: {sorted(valid_types)}",
+            "success": True, "dry_run": True, "proposed_row": row, "tier_meaning": TIER_MEANING,
+            "message": f"DRY RUN — would add {row['source_id']} —[{row['link_type']}]→ "
+                       f"{row['target_id']}. Nothing written. Re-run with dry_run=False to write.",
         }
 
-    # Resolve tier
-    tier = confidence_tier if confidence_tier in ("1", "1.5", "2") \
-        else (score_to_tier(similarity_score) if similarity_score > 0 else None)
-
-    # Backup before write
-    ts      = datetime.now(timezone.utc).strftime("%Y%m%d_%H%M%S")
-    bdir    = Path(__file__).resolve().parent.parent / "backups" / f"backup_{ts}_addlink_{source_id}_{target_id}"
-    bdir.mkdir(parents=True, exist_ok=True)
-    backup_path = bdir / "ds_wiki.db"
-    shutil.copy2(SOURCE_DB, backup_path)
-
-    wconn     = sqlite3.connect(SOURCE_DB)
-    max_order = wconn.execute("SELECT COALESCE(MAX(link_order), 0) FROM links").fetchone()[0]
-    wconn.execute(
-        "INSERT INTO links "
-        "(link_type, source_id, source_label, target_id, target_label, description, link_order, confidence_tier) "
-        "VALUES (?, ?, ?, ?, ?, ?, ?, ?)",
-        (link_type, source_id, source_label or source_id,
-         target_id, target_label or target_id, description, max_order + 1, tier),
-    )
-    link_id = wconn.execute("SELECT last_insert_rowid()").fetchone()[0]
-    wconn.commit()
-    wconn.close()
+    backup_path = _backup_source_db(f"addlink_{row['source_id']}_{row['target_id']}")
+    link_id = _insert_links([row])[0]
 
     from sync import sync
     snapshot_id = sync(
-        trigger=f"add_link:{source_id}→{target_id}",
-        notes=f"Added '{link_type}' T{tier} link: {source_id} → {target_id}",
+        trigger=f"add_link:{row['source_id']}→{row['target_id']}",
+        notes=f"Added '{row['link_type']}' link: {row['source_id']} → {row['target_id']}",
         backup=False,
     )
-
     return {
         "success":         True,
+        "dry_run":         False,
         "link_id":         link_id,
-        "confidence_tier": tier,
+        "confidence_tier": row["confidence_tier"],
+        "tier_meaning":    TIER_MEANING,
         "backup_path":     str(backup_path),
         "snapshot_id":     snapshot_id,
-        "message":         f"Link added: {source_id} —[{link_type}]→ {target_id}  (T{tier}). Snapshot: {snapshot_id}.",
+        "message":         f"Link added: {row['source_id']} —[{row['link_type']}]→ {row['target_id']}. "
+                           f"Snapshot: {snapshot_id}.",
     }
 
 
 @mcp.tool()
-def add_links_batch(links: list[dict]) -> dict:
+def add_links_batch(links: list[dict], dry_run: bool = True) -> dict:
     """
-    Add multiple links in a single operation with one backup and one resync.
-    More efficient than calling add_link repeatedly.
+    Add several links with one backup and one resync.
 
-    Each link dict must have:
-        source_id, target_id, link_type, description
-    Optionally: source_label, target_label
+    DEFAULT IS A DRY RUN: validates every link and returns the exact rows that
+    would be inserted, writing nothing. Re-run with dry_run=False after approval.
 
-    Returns: {success_count, failed, snapshot_id, backup_path}
+    Each link dict needs source_id, target_id, link_type, description; optional
+    source_label, target_label, confidence_tier, similarity_score, allow_external.
+    Same checks as add_link. Invalid links are reported and skipped; if none are
+    valid nothing is written and no resync runs.
+
+    Returns: {dry_run, valid_count, failed, proposed_rows | link_ids, snapshot_id, backup_path}
     """
-    import shutil
-    from datetime import datetime, timezone
+    conn = _source_conn()
+    try:
+        valid_types = _valid_link_types(conn)
+        rows, failed, pending = [], [], set()
+        for lnk in links:
+            row, reason = _validate_link(conn, lnk, valid_types, pending)
+            if row is None:
+                failed.append({"link": lnk, "reason": reason})
+            else:
+                rows.append(row)
+                pending.add((row["source_id"], row["target_id"], row["link_type"]))
+    finally:
+        conn.close()
 
-    valid_types = {
-        "tests", "implements", "generalizes", "derives from",
-        "analogous to", "loosely parallels", "couples to", "constrains", "predicts for", "tensions with",
-    }
+    if dry_run or not rows:
+        return {
+            "dry_run":       dry_run,
+            "valid_count":   len(rows),
+            "failed":        failed,
+            "proposed_rows": rows,
+            "tier_meaning":  TIER_MEANING,
+            "message":       (f"{'DRY RUN — ' if dry_run else ''}{len(rows)} valid, {len(failed)} invalid. "
+                              "Nothing written." + (" Re-run with dry_run=False to write." if dry_run and rows else "")),
+        }
 
-    # Single backup for the whole batch
-    ts      = datetime.now(timezone.utc).strftime("%Y%m%d_%H%M%S")
-    bdir    = Path(__file__).resolve().parent.parent / "backups" / f"backup_{ts}_addlinks_batch"
-    bdir.mkdir(parents=True, exist_ok=True)
-    backup_path = bdir / "ds_wiki.db"
-    shutil.copy2(SOURCE_DB, backup_path)
-
-    wconn     = sqlite3.connect(SOURCE_DB)
-    max_order = wconn.execute("SELECT COALESCE(MAX(link_order), 0) FROM links").fetchone()[0]
-
-    success_count = 0
-    failed        = []
-
-    for i, lnk in enumerate(links):
-        sid  = lnk.get("source_id", "")
-        tid  = lnk.get("target_id", "")
-        lt   = lnk.get("link_type", "")
-        desc = lnk.get("description", "")
-
-        if lt not in valid_types:
-            failed.append({"link": lnk, "reason": f"Invalid link_type '{lt}'"})
-            continue
-        if not sid or not tid or not desc:
-            failed.append({"link": lnk, "reason": "Missing source_id, target_id, or description"})
-            continue
-
-        try:
-            # Resolve confidence tier
-            tier = lnk.get("confidence_tier")
-            if tier not in ("1", "1.5", "2"):
-                score = lnk.get("similarity_score", 0.0)
-                tier  = score_to_tier(score) if score > 0 else None
-
-            wconn.execute(
-                "INSERT INTO links "
-                "(link_type, source_id, source_label, target_id, target_label, description, link_order, confidence_tier) "
-                "VALUES (?, ?, ?, ?, ?, ?, ?, ?)",
-                (lt, sid, lnk.get("source_label", sid), tid, lnk.get("target_label", tid),
-                 desc, max_order + i + 1, tier),
-            )
-            success_count += 1
-        except Exception as e:
-            failed.append({"link": lnk, "reason": str(e)})
-
-    wconn.commit()
-    wconn.close()
+    backup_path = _backup_source_db("addlinks_batch")
+    link_ids = _insert_links(rows)
 
     from sync import sync
     snapshot_id = sync(
-        trigger=f"add_links_batch:{success_count}",
-        notes=f"Batch added {success_count} links",
+        trigger=f"add_links_batch:{len(rows)}",
+        notes=f"Batch added {len(rows)} links",
         backup=False,
     )
-
     return {
-        "success_count": success_count,
+        "dry_run":       False,
+        "valid_count":   len(rows),
+        "link_ids":      link_ids,
         "failed":        failed,
         "snapshot_id":   snapshot_id,
         "backup_path":   str(backup_path),
-        "message":       f"{success_count} links added. {len(failed)} failed. Snapshot: {snapshot_id}.",
+        "message":       f"{len(rows)} links added. {len(failed)} failed. Snapshot: {snapshot_id}.",
     }
+
+
+@mcp.tool()
+def get_index_status() -> dict:
+    """
+    Report whether the semantic index can be trusted right now: which embedding
+    model built it, whether this machine's query model matches, when it was
+    built, and whether ds_wiki.db has changed since (stale index).
+    """
+    client = chromadb.PersistentClient(path=str(CHROMA_DIR))
+    try:
+        col = client.get_collection(CHROMA_COLLECTION)
+    except Exception as e:
+        return {"compatible": False, "problem": f"No index found ({e}). Run `python3 -m src.sync`."}
+    return index_status(col, EMBED_MODEL)
 
 
 # ══════════════════════════════════════════════════════════════════════════════

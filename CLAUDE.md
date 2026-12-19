@@ -138,7 +138,7 @@ Prior-art reading suggested in April (M0) is in [`docs/READING_LIST.md`](docs/RE
   - The reference_law count includes recent fold-ins: on 2026-10-18, 12 prior-art entries, 10 early-warning-signal entries (EWS1–EWS10) and 13 QR-004 thermodynamic-limits entries (NE07–NE10, BIO17–BIO25); on 2026-10-19, 6 QR-005 gravity-test entries (GT12–GT17) and 3 QR-010 machine-learning entries (ML1, ML2, ML5; the wiki's first ML generalisation entries).
 - **1,024 links** (2026-12-18), **1,322 property rows**, **2,356 ChromaDB chunks**
 - **23 conjectures (P1–P23)**, **12 gates (G1–G12)**
-- **594 tests** — all pass (2026-12-18)
+- **617 tests** — all pass (2026-12-19)
 
 **Provenance (2026-12-18):**
 - **1,125 external anchors over 330 entities** (2026-12-18; was 1,070 over 320 on 2026-10-19), plus **48 internal constructions**
@@ -173,7 +173,7 @@ bash setup.sh
 
 # 3. Verify
 source .venv/bin/activate
-python3 -m pytest tests/ -v --tb=short   # 594 tests, all passing
+python3 -m pytest tests/ -v --tb=short   # 617 tests, all passing
 
 # 4. Optional: start MCP server (for Claude tool access)
 python3 src/mcp_server.py
@@ -241,7 +241,8 @@ ds_wiki.db (SQLite, READ-ONLY)           RRP bundles (rrp_*.db, per-dataset)
 | `src/config.py` | Paths, model, thresholds |
 | `src/sync.py` | Rebuild chroma_db + wiki_history.db from ds_wiki.db |
 | `src/mcp_server.py` | FastMCP server exposing tools to Claude |
-| `src/embedder.py` | BGE embedding, ChromaDB operations |
+| `src/embedder.py` | BGE embedding, ChromaDB operations; staged index rebuild (`replace_collection`) |
+| `src/index_guard.py` | Index records its embedding model; queries refuse a mismatch; `index_status` (2026-12-19) |
 | `src/analysis/fisher_diagnostics.py` | FIM math, `analyze_node`, `sweep_graph`, `build_bridge_graph` |
 | `src/analysis/fisher_bridge_filter.py` | Per-bridge quality scoring |
 | `src/analysis/fisher_report.py` | Two-tier diagnostic report (wiki health tool) |
@@ -294,7 +295,7 @@ PYTHONUTF8=1 .venv\Scripts\python.exe scripts\run_entity_catalog_pass.py ...
 python3 -m src.sync
 
 # Run all tests
-python3 -m pytest tests/ -v   # 594 tests
+python3 -m pytest tests/ -v   # 617 tests
 
 # Wiki self-analysis (check wiki health)
 python3 scripts/run_fisher_suite.py --mode ds_wiki --wiki-db data/ds_wiki.db
@@ -387,7 +388,7 @@ Labels are the latest calibration rows (`claim_status_latest`); `conjectures.thr
 │   ├── run_entity_catalog_pass.py
 │   ├── ising_fim_*.py, potts_fim_test.py, cca1b_*.py   ← CCA experiments
 │   └── migrations/        ← one-time DB insert scripts
-├── tests/                 ← pytest suite (594 tests, all passing)
+├── tests/                 ← pytest suite (617 tests, all passing)
 ├── data/
 │   ├── ds_wiki.db         ← READ ONLY
 │   ├── chroma_db/, wiki_history.db

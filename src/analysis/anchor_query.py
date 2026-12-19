@@ -45,8 +45,11 @@ def _get_model() -> SentenceTransformer:
 def _get_collection() -> chromadb.Collection:
     global _collection
     if _collection is None:
+        from index_guard import check_index
         client = chromadb.PersistentClient(path=str(CHROMA_DIR))
-        _collection = client.get_collection(CHROMA_COLLECTION)
+        col = client.get_collection(CHROMA_COLLECTION)
+        check_index(col, EMBED_MODEL)   # refuse a model/index mismatch (2026-12-19)
+        _collection = col
     return _collection
 
 
